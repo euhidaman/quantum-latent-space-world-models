@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T10:02:25.556255+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_filter_audit_20261020T100110Z_d4c7314b",
+  "manifest_sha256": "3f6948f3e9e2e71733fca1b3e90eef6b8e43e8c12bd905bbd8ebcb3893b2f00f",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_filter_audit_accept_20261020T100225Z.md",
+  "review_sha256": "33e8e72ddd467cc65d9c7bbb7821e6cd71894d9f7a7ef360c6b57205c1ebfb3c",
+  "scope": "F1 60-second CPU output audit only; F2 retention advice is prospective design, not executable acceptance."
+}

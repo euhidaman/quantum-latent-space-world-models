@@ -1,0 +1,63 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-21T14:08:29.257137+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_local_dynamics_audit_cpu_20261021T140747Z_e200523e",
+  "manifest_sha256": "e1324f19cb74d5724e85f7dcf5f44db163c770072b8b55a5e572acbdaab878ea",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/d1_cpu_audit_exact_accept_20261021T140829Z.md",
+  "review_sha256": "12e19829a47962d287c66ea726eed269e9173f489821d86d244a05bff0f6ba87",
+  "milestone": "portfolio_local_dynamics_v2",
+  "task": "audit_cpu",
+  "protocol_sha256": "12f4e65e4a5b54ae83127854f32663a8cb8a798d56782c2862ebb67d172fdd6c",
+  "authorization_sha256": "f30d81fb6b71e1218ca2c69a3dd1485fc8d79f87907ce929e0667722ef74e8d5",
+  "request": {
+    "account": "rrg-lajoiepy_cpu",
+    "partition": "cpubase_bycore_b1",
+    "cpus": 1,
+    "gpus": 0,
+    "wall_seconds": 120,
+    "memory_gib": 8
+  },
+  "source_sha256": {
+    "AUTHORIZATION_ADDENDUM.md": "7542a70e7f07e83665655290356ac0f984672a64c2c65a5cca5c21c8d844bc51",
+    "HARDWARE_ADDENDUM.md": "7abc29cb9f9f40d49b35413670db85123aac500ed5870611c59790e19eb31ae4",
+    "PROTOCOL.md": "12f4e65e4a5b54ae83127854f32663a8cb8a798d56782c2862ebb67d172fdd6c",
+    "adaptive_coordinator.py": "90647dae34ce23bcaafbb6b089d04b1cf63a7e5c6f9b3fae4676fe6c9406cc70",
+    "adaptive_round_contract.py": "f9df353c045ce61e121db82836f0379cb598ae1f9df40d64e7535e859e9f7bad",
+    "approved_routing.py": "99a321a67ae7445b08e6f515058da40eb3107ec2807950b53bea4e278d8a0833",
+    "audit.py": "7e2325ed5e5fe4023ddc6692586b40e3acabafcb0b8704e474e6e66a69a0752b",
+    "auditor.py": "90027748bdc29e5e1874314de8914efa5038cb515e29698e5801fe6ea885a36e",
+    "budget_scopes.py": "0f6bb9be33fc874792af77033d8786e00ba102042512cf12244f107c8cb9ecfb",
+    "build.py": "ae5f5540d5d3e3402b1879a73fde4d4f6f186966432cab5ad14ccbfac0547c98",
+    "checks.py": "164fb47b48c01525c64f4d62cbdb20388fd42f2919e85792e5b6c82149bec619",
+    "data.py": "068b3cd719c3b354a185d7eade4c4df184de4065c674b02c407a5ffdf350f869",
+    "evidence.py": "2a7c243f8ee2c135d3cb37e1416830e53f612258d1658f7111d57c67aa8a6c11",
+    "fit.py": "b2e13f75c4cb4bd894dced60702dfb8efac6e374620c5012cfcc189dc30e49f2",
+    "independent.py": "5666d6eb2df623cdb63db48e3c1095b5bbb886c8d3936fb313fee3573c9bb761",
+    "installed_client_evidence.json": "eb148cee0252ec45b383c6ae504327c3a78051c955599a29db862be9843d3523",
+    "job.sh": "2381611516f824ce894b3bb8b1a48b86497e0c9ea9de47beb870d071a07aa11a",
+    "learning.py": "bd434b8e84f0bb71cb966d18b8fd7bc416a463f2968d852664cef206dc76f9c7",
+    "metrics.py": "221bac7d4957f970c69d2ca54e81a1647e74354291c70a484368c3d80e1ba327",
+    "model.py": "adc72be47de8c0a27888287a20c04db49cfeabbba60a207d33e84c2df32f078e",
+    "portfolio_contract.py": "90e10fcdea9ef68d01a6e399e150d0d0647653d654fec8fcf7dec4794fd308f3",
+    "profile_dynamics.py": "07f532004804ed9a8e1b1d747d0bd11015b8730c5684cdf00f63bb3f20ef22b1",
+    "register.py": "acd60c9ecbd0567e0fbee7d9c0b835bacf77b5b1168c082319f35188179b1da3",
+    "runtime.py": "bcab782dccb0faa3c8f23cfda1ae0eeaf772c316a0df373abd9b3995d7c6ce7f",
+    "scheduler_preflight.py": "1399078929cc583845929eddbc90b51d36f3fb152e1ea56f7edcd76bcabf7446",
+    "verify_allocation.py": "7cdde7707386581cacfd687c1e4cb2d2989564e3aad4ff4f5170b608cf1d3f49"
+  },
+  "prerequisite_reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_local_dynamics_checks_20261021T103853Z_acfb7f79/report.json",
+      "sha256": "37a37b2d90768523981d44ab2963c564cb05178f29c1ee362dd92dfa5b904b4c"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_local_dynamics_profile_cpu_20261021T134424Z_9bea8758/report.json",
+      "sha256": "483c9748606aca7490aab120b5c06e7bee4a752718743df833057a203d8fe315"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_local_dynamics_fit_cpu_20261021T134808Z_e0bcb7e9/report.json",
+      "sha256": "bf7731604065e8ef419e222979dd1ac684e8edf2189354be0438ac1a462b44d5"
+    }
+  ],
+  "scope": "Exact independent CPU audit of fixed completed D1 comparison; scientific result review follows terminal evidence."
+}

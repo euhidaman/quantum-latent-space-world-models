@@ -1,0 +1,222 @@
+{
+  "authorization": "archive/adaptive_authorization_20261020T064319Z/authorization.md",
+  "head_stage": {
+    "status": "audited_accepted",
+    "milestone": "adaptive_head_v1",
+    "fit_job": "24645699",
+    "fit_run": "runs/adaptive_head_fit_20261020T064832Z_10d3e91e",
+    "review": "reviews/adaptive_head_retry_accept_20261020T065715Z.md",
+    "next_review_due": null,
+    "failed_job": "24645699",
+    "failure_cpu_seconds": 17,
+    "retry_package": "runs/adaptive_head_fit_20261020T065605Z_b5254950",
+    "retry_job": "24645905",
+    "audit_job": "24646176",
+    "audit_run": "runs/adaptive_head_audit_20261020T065958Z_cb93748d",
+    "actual_cpu_core_hours": 0.01138888888888889,
+    "actual_gpu_hours": 0,
+    "result_review": "/home/euhid/qiwm_nibi/research_revision/reviews/adaptive_head_final_result_accept_20261020T070855Z.json"
+  },
+  "maximum_subsequent_rounds": 3,
+  "rounds": [
+    {
+      "number": 1,
+      "milestone": "adaptive_round1_v1",
+      "state": "audited_accepted",
+      "hypothesis": "fixed additional optimization at unchanged architecture/data resolves classical competence",
+      "protocol_sha256": "d8c9e6f8afd53c58450a561f77efb55cee4f6afc765f49c49c40e0711585a618",
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_head_fit_20261020T065605Z_b5254950/report.json",
+          "sha256": "f3bf5b1044fb5b60016e43e2143dfa834c290bb43bc2db70cd63f909c8cd43ab"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_head_audit_20261020T065958Z_cb93748d/report.json",
+          "sha256": "18bdcdfdba940a5cc7a3b01f76545934713bb18d5ec05804aa262b575200def8"
+        }
+      ],
+      "permitted_tasks": [
+        "recorded",
+        "blind",
+        "audit",
+        "recorded_retry1",
+        "blind_retry1",
+        "audit_gpu"
+      ],
+      "planned_request": {
+        "gpu_hours": 0.1,
+        "cpu_core_hours": 0.25
+      },
+      "cap": {
+        "gpu_hours": 0.15,
+        "cpu_core_hours": 0.4
+      },
+      "jobs": {
+        "recorded": "24646793",
+        "blind": "24646798",
+        "recorded_retry1": "24647264",
+        "blind_retry1": "24647267",
+        "audit": "24647607",
+        "audit_gpu": "24647965"
+      },
+      "execution_status": "complete_negative",
+      "next_review_due": null,
+      "audit_package": "runs/adaptive_r1_audit_20261020T072934Z_8d056421",
+      "result_acceptance": {
+        "verdict": "ACCEPT",
+        "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/adaptive_round1_final_result_accept_20261020T074351Z.json",
+        "review_sha256": "ab4a848c8d98f9c806130181c556e4db019b28f682ec6212e346b9a24113dbd9",
+        "reports": [
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r1_recorded_retry1_20261020T072145Z_7b6117d1/report.json",
+            "sha256": "bcd71c8a0294a615e4e863a799b51209a5210644b2bde7d2b984d13c790f441c"
+          },
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r1_blind_retry1_20261020T072146Z_8bcdfc9d/report.json",
+            "sha256": "5d8211d5f15615e1ec5251ea444666f22240c645ca99a53f978027e5c7ac45de"
+          },
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r1_audit_gpu_20261020T073621Z_d1269979/report.json",
+            "sha256": "d88e4e0a621cc071e4bf967d5ddaf88e2c47ce0d452512ce26f9eb9bfb9ebb79"
+          }
+        ]
+      },
+      "retry_record": "/home/euhid/qiwm_nibi/research_revision/adaptive_round1_v1/RETRY1.md"
+    },
+    {
+      "number": 2,
+      "milestone": "adaptive_round2_v1",
+      "state": "audited_accepted",
+      "hypothesis": "one train-only anchored state-conditioned readout can repair frozen classical visual forecasts; oracle query distinguishes conditional limitations without causal attribution",
+      "protocol_sha256": "1b7554477332b865763fa6b4769a61bb41889e2d4668232afb771a9870ec2fbe",
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r1_recorded_retry1_20261020T072145Z_7b6117d1/report.json",
+          "sha256": "bcd71c8a0294a615e4e863a799b51209a5210644b2bde7d2b984d13c790f441c"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r1_blind_retry1_20261020T072146Z_8bcdfc9d/report.json",
+          "sha256": "5d8211d5f15615e1ec5251ea444666f22240c645ca99a53f978027e5c7ac45de"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r1_audit_gpu_20261020T073621Z_d1269979/report.json",
+          "sha256": "d88e4e0a621cc071e4bf967d5ddaf88e2c47ce0d452512ce26f9eb9bfb9ebb79"
+        }
+      ],
+      "permitted_tasks": [
+        "fit",
+        "audit"
+      ],
+      "planned_request": {
+        "gpu_hours": 0,
+        "cpu_core_hours": 0.15
+      },
+      "cap": {
+        "gpu_hours": 0,
+        "cpu_core_hours": 0.3
+      },
+      "jobs": {
+        "fit": "24648710",
+        "audit": "24648911"
+      },
+      "execution_status": "complete_negative",
+      "next_review_due": null,
+      "result_acceptance": {
+        "verdict": "ACCEPT",
+        "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/adaptive_round2_final_result_accept_20261020T080708Z.json",
+        "review_sha256": "b0de508b6c0b1437402b6cfad93849e56aff70ee02e4e5d91c958283bc716df2",
+        "reports": [
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r2_fit_20261020T075154Z_fd7d2963/report.json",
+            "sha256": "13eba2b1588c63f97658876743e79787a711b75f5c113c35eed96ff0fa42fa8e"
+          },
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r2_audit_20261020T075756Z_5691cc68/report.json",
+            "sha256": "fca1d9ae773f6ca90c358dd2362ec3f68284fee35e55673e793e55ef36fdff72"
+          }
+        ]
+      }
+    },
+    {
+      "number": 3,
+      "milestone": "adaptive_round3_v1",
+      "state": "audited_accepted",
+      "hypothesis": "raw image/state/action timing or cache inconsistency explains identical-position visual discrepancies; diagnostic only",
+      "protocol_sha256": "ae7d709eeda04f8fb6b4c232ffa79c4aac655c5b9713b6d1946c86f717ad9223",
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r2_fit_20261020T075154Z_fd7d2963/report.json",
+          "sha256": "13eba2b1588c63f97658876743e79787a711b75f5c113c35eed96ff0fa42fa8e"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r2_audit_20261020T075756Z_5691cc68/report.json",
+          "sha256": "fca1d9ae773f6ca90c358dd2362ec3f68284fee35e55673e793e55ef36fdff72"
+        }
+      ],
+      "permitted_tasks": [
+        "extract",
+        "audit"
+      ],
+      "planned_request": {
+        "gpu_hours": 0,
+        "cpu_core_hours": 0.1
+      },
+      "cap": {
+        "gpu_hours": 0,
+        "cpu_core_hours": 0.2
+      },
+      "execution_status": "complete_negative",
+      "package": "runs/adaptive_r3_extract_20261020T081747Z_2ff332c3",
+      "preexecution_revision": "Reviewer corrections; original unsubmitted snapshot adaptive_r3_extract_20261020T081549Z_42ddba51 preserved",
+      "jobs": {
+        "extract": "24649938",
+        "audit": "24650337"
+      },
+      "next_review_due": null,
+      "audit_package": "runs/adaptive_r3_audit_20261020T082805Z_e27ece2d",
+      "result_acceptance": {
+        "verdict": "ACCEPT",
+        "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/adaptive_round3_final_result_accept_20261020T083536Z.json",
+        "review_sha256": "0e7b57bc290492820fac12ff52a5de35fc71ad9a526141b1b5aafb1f754720c5",
+        "reports": [
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r3_extract_20261020T081747Z_2ff332c3/report.json",
+            "sha256": "70aa703957552a21c6ba359034e79a4d764a5c2b4deef29baae6049751ac4199"
+          },
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r3_audit_20261020T082805Z_e27ece2d/report.json",
+            "sha256": "f58a90541737cd5e16cd3187fad73bea55be432a31f7b39a3f29e95d96325b1e"
+          }
+        ]
+      }
+    }
+  ],
+  "start_spent": {
+    "cpu_core_hours": 0.644722222222222,
+    "gpu_hours": 0.1686111111111111
+  },
+  "closure_allowance": {
+    "cpu_core_hours": 0.1,
+    "gpu_hours": 0.02
+  },
+  "completion": {
+    "utc": "2026-10-20T08:37:24.758769+00:00",
+    "status": "complete_three_rounds_exhausted",
+    "review": "/home/euhid/qiwm_nibi/research_revision/reviews/adaptive_round3_final_result_accept_20261020T083536Z.json",
+    "new_submissions_authorized": false,
+    "quantum_benefit_established": false,
+    "no_active_jobs": true
+  },
+  "final_totals": {
+    "cpu_core_hours": {
+      "spent": 0.9941666666666662,
+      "reserved": 0,
+      "remaining_unreserved": 11.005833333333333
+    },
+    "gpu_hours": {
+      "spent": 0.3005555555555556,
+      "reserved": 0,
+      "remaining_unreserved": 3.6994444444444445
+    }
+  }
+}

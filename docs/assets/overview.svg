@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Quantum Latent Space World Models</title>
+  <desc id="desc">A connected-state illustration beside the themes belief, dynamics, and memory.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c1528"/><stop offset="1" stop-color="#172f45"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#5eead4"/><stop offset="1" stop-color="#93c5fd"/></linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <g stroke="#29465f" stroke-width="1" opacity="0.5">
+    <path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200M60 0V300M120 0V300M180 0V300M240 0V300M300 0V300M360 0V300M420 0V300M480 0V300M540 0V300M600 0V300M660 0V300M720 0V300M780 0V300M840 0V300M900 0V300M960 0V300M1020 0V300M1080 0V300M1140 0V300"/>
+  </g>
+  <rect x="48" y="49" width="5" height="164" rx="2" fill="url(#accent)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="76" y="75" fill="#5eead4" font-size="14" letter-spacing="3">QUANTUM-INSPIRED WORLD MODEL RESEARCH</text>
+    <text x="74" y="132" fill="#f1f5f9" font-size="44" font-weight="700">Quantum Latent Space</text>
+    <text x="74" y="181" fill="#f1f5f9" font-size="44" font-weight="700">World Models</text>
+    <text x="77" y="225" fill="#b9c9da" font-size="18">Belief representations · Learned dynamics · Multiscale memory</text>
+  </g>
+  <g stroke="#5eead4" stroke-width="2" fill="none" opacity="0.7">
+    <path d="M859 102L965 70L1070 124L1020 219L903 225L859 102M859 102L1020 219M965 70L903 225M1070 124L903 225M965 70L1020 219"/>
+    <ellipse cx="966" cy="150" rx="146" ry="105" stroke="#365e78"/>
+  </g>
+  <g fill="#0c1528" stroke="#93c5fd" stroke-width="3">
+    <circle cx="859" cy="102" r="13"/><circle cx="965" cy="70" r="13"/><circle cx="1070" cy="124" r="13"/><circle cx="1020" cy="219" r="13"/><circle cx="903" cy="225" r="13"/>
+  </g>
+  <circle cx="966" cy="150" r="23" fill="#5eead4"/>
+  <circle cx="966" cy="150" r="7" fill="#0c1528"/>
+</svg>

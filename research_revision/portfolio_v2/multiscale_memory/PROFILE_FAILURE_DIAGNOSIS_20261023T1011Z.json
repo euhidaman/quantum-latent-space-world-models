@@ -1,0 +1,40 @@
+{
+  "utc": "2026-10-23T14:34:43.302761+00:00",
+  "method": "Lightweight metadata inspection of own saved checkpoint, CUDA hidden; no model replay or training",
+  "checkpoint": "/scratch/euhid/qiwm_nibi/runs/portfolio_multiscale_memory_v2_profile_20261023T093321Z_e932ba5d/q_tree_profile_checkpoint.pt",
+  "sha256": "02c167b81640708c2e0e9333d0901de10ecdaa1cc2ef785484a96f5b8ac27bdf",
+  "arm": "q_tree",
+  "seed": 92101,
+  "step": 7,
+  "torch_version": "2.7.0",
+  "cuda_rng_count": 1,
+  "cuda_rng": [
+    {
+      "dtype": "torch.uint8",
+      "shape": [
+        16
+      ],
+      "bytes": [
+        197,
+        103,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "cpu_rng_shape": [
+    5056
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "verdict": "REVISE",
+  "utc": "2026-10-21T06:35:23.180313+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_recurrent_compression_profile_20261021T063403Z_35e9d225",
+  "manifest_sha256": "cd66928a1d5e91b6a98ec2925cd0b9670b90d5d3f4ef30e3f1c67b89f0da542c",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/j7_retry_exact_revise_20261021T063523Z.md",
+  "review_sha256": "7c700be8712dddd63f9552ab147c3732cb7cc86bd345daa27f3595e9930c2efc",
+  "scope": "Unique task and frozen registration correction required"
+}

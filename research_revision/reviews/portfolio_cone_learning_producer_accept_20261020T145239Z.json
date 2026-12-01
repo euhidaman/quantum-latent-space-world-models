@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T14:52:39.650538+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22",
+  "manifest_sha256": "1b2bdd69f2f104177b3d62e01e2d385339064f62912e7b8310dbbe227c28f5f1",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_cone_learning_producer_accept_20261020T145239Z.md",
+  "review_sha256": "603a2b6842213512f3ee2ced68b2a21327b17d0ef7f71f6453b8f849e7d65a0d",
+  "scope": "Exact F12 fixed9x2000 CPU producer only; immutable gates and fail-close rule; independent audit and all further studies separately gated."
+}

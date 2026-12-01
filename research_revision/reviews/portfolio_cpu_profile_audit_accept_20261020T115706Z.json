@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T11:57:06.423132+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_cpu_profile_audit_20261020T115607Z_e25e35c6",
+  "manifest_sha256": "05ddcba8d5bd9f8fbdc9f0ad0b0c045b3cc3832a516c884d36a26bf3bb5a1470",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_cpu_profile_audit_accept_20261020T115706Z.md",
+  "review_sha256": "0b3715ccd3ec4b31ead27b92e3750cb74689f468886e84beaa69704bdd2928c5",
+  "scope": "F6 exact dependent no-training CPU audit only; result acceptance pending"
+}

@@ -1,0 +1,1 @@
+F3 unchanged tolerance failed1e-5KL at.0001187954627. Independent review032859Z identifies roundedbasis fidelity discrepancy as possible cause, not established. New immutable no-fit diagnosis; original outputs preserved.

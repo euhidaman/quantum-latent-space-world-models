@@ -1,0 +1,286 @@
+[
+  {
+    "path": "research_revision/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/PROTOCOL.md",
+    "matches": true
+  },
+  {
+    "path": "research_revision/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/adaptive_coordinator.py",
+    "matches": true
+  },
+  {
+    "path": "research_revision/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/adaptive_round_contract.py",
+    "matches": true
+  },
+  {
+    "path": "research_revision/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/approved_routing.py",
+    "matches": true
+  },
+  {
+    "path": "research_revision/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/audit.py",
+    "matches": true
+  },
+  {
+    "path": "research_revision/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/audit_learning.py",
+    "matches": true
+  },
+  {
+    "path": "research_revision/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/budget_scopes.py",
+    "matches": true
+  },
+  {
+    "path": "research_revision/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/build.py",
+    "matches": true
+  },
+  {
+    "path": "research_revision/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/common_models.py",
+    "matches": true
+  },
+  {
+    "path": "research_revision/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/diagnose_parity.py",
+    "matches": true
+  },
+  {
+    "path": "research_revision/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/independent.py",
+    "matches": true
+  },
+  {
+    "path": "research_revision/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/installed_client_evidence.json",
+    "matches": true
+  },
+  {
+    "path": "research_revision/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/job.sh",
+    "matches": true
+  },
+  {
+    "path": "research_revision/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/models.py",
+    "matches": true
+  },
+  {
+    "path": "research_revision/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/portfolio_contract.py",
+    "matches": true
+  },
+  {
+    "path": "research_revision/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/process.py",
+    "matches": true
+  },
+  {
+    "path": "research_revision/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/produce.py",
+    "matches": true
+  },
+  {
+    "path": "research_revision/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/profile_filter.py",
+    "matches": true
+  },
+  {
+    "path": "research_revision/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/scheduler_preflight.py",
+    "matches": true
+  },
+  {
+    "path": "research_revision/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/train_continuation.py",
+    "matches": true
+  },
+  {
+    "path": "research_revision/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/verify_allocation.py",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_filter_profile_20261020T095218Z_e5d57706/data.pt",
+    "matches": true
+  },
+  {
+    "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_common_law_produce_20261020T142651Z_0af6317f/report.json",
+    "matches": true
+  },
+  {
+    "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_common_em_produce_20261020T143803Z_22c5537e/report.json",
+    "matches": true
+  },
+  {
+    "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_common_em_audit_20261020T144403Z_e0d12815/report.json",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_common_em_produce_20261020T143803Z_22c5537e/seed17_final.npz",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_common_em_produce_20261020T143803Z_22c5537e/seed29_final.npz",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_common_em_produce_20261020T143803Z_22c5537e/seed43_final.npz",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_common_law_produce_20261020T142651Z_0af6317f/complex4_17_initial.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_common_law_produce_20261020T142651Z_0af6317f/real6_17_initial.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_common_law_produce_20261020T142651Z_0af6317f/classical8_17_initial.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_common_law_produce_20261020T142651Z_0af6317f/complex4_29_initial.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_common_law_produce_20261020T142651Z_0af6317f/real6_29_initial.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_common_law_produce_20261020T142651Z_0af6317f/classical8_29_initial.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_common_law_produce_20261020T142651Z_0af6317f/complex4_43_initial.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_common_law_produce_20261020T142651Z_0af6317f/real6_43_initial.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_common_law_produce_20261020T142651Z_0af6317f/classical8_43_initial.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_continuation_train_20261020T103302Z_debada98/batches_17.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_continuation_train_20261020T103302Z_debada98/batches_29.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_continuation_train_20261020T103302Z_debada98/batches_43.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/batches_17.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/batches_29.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/batches_43.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/classical8_17_final.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/classical8_17_initial.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/classical8_17_step500.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/classical8_29_final.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/classical8_29_initial.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/classical8_29_step500.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/classical8_43_final.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/classical8_43_initial.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/classical8_43_step500.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/complex4_17_final.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/complex4_17_initial.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/complex4_17_step500.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/complex4_29_final.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/complex4_29_initial.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/complex4_29_step500.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/complex4_43_final.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/complex4_43_initial.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/complex4_43_step500.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/dependencies.json",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/real6_17_final.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/real6_17_initial.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/real6_17_step500.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/real6_29_final.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/real6_29_initial.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/real6_29_step500.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/real6_43_final.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/real6_43_initial.pt",
+    "matches": true
+  },
+  {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/real6_43_step500.pt",
+    "matches": true
+  }
+]

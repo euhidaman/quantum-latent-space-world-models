@@ -1,0 +1,13 @@
+# F1 corrected correctness/profile package — ACCEPT
+
+UTC:2026-10-20T09:53:12.790858+00:00
+
+Exact run `/home/euhid/qiwm_nibi/research_revision/runs/portfolio_filter_profile_20261020T095218Z_e5d57706`; manifest `06a11503a84f3901a9853cda3c679c994ec6bf3f09ab1d7cd610b4d76df9dd7e`, all15 source hashes matched. profile_filter.py d7e1fe5e4fa3636244233005dfe40d7c9bc68dfb9a7b202af2b12c20862b7492 is byte-identical to previously inspected profile code, now with a nonconflicting module name. No local profile.py exists in this snapshot. Audit import, builder and job entrypoint correctly use profile_filter. Protocol1422db8fef6c7f315de567fc0e96faff84d7e609db83b924d4c89ad50594b3d1 unchanged. This resolves the blocking namespace issue in portfolio_filter_profile_revise_20261020T095235Z.md; older unsubmitted snapshot preserved.
+
+ACCEPT exactly one180second1H1002CPU8GiB job (.05GPU-hours/.10CPU-hours), against inclusive profile+audit/failure cap.10GPU/.25CPU and global remaining budget. Fresh actual-resource preflight/atomic reservation required. CPU double-precision completeness/PSD/realification/likelihood/causality/quotient/classical-lift/gradient checks must pass before GPU work. All four models receive same generated classical-process histories/masks/actions and25profileupdates (5warmup20timed),one seed;110srunner-loop stop preserves failures. Scheduled checks have not yet been executed or declared passed by this review.
+
+Scientific validity is limited to causal implementation, numerical differentiation and measured engineering cost. Masked-history predictive NLL is not observed-only sequence likelihood. The correctly specified Bayes oracle and expanded classical filter contextualize future learning; profile loss movement is not efficacy, novelty or quantum advantage. No Wall dependency or downloaded data introduced. Single-seed profiling does not replace paired learning experiments.
+
+Output destination inspected empty. Pinned approved allocation/routing/coordinator helpers remain intact, including CUBLAS_WORKSPACE_CONFIG export. Independent dependent audit remains a separately reviewed snapshot: strengthen exact arm/artifact/seed/shape/mask/generator/update-count and first-loss/outcome bindings noted in prior review before its submission. Do not label shared-code checkpoint replay independent HQMM implementation. Keep original1e-9crossbackend threshold and preserve any failure.
+
+Highest next action is this bounded correctness/profile job; later learning requires its own measured-cost protocol/executable review within current portfolio authority. Next reviewer gate promptly on result/failure, otherwise within30minutes active. No reviewer job or model execution performed.

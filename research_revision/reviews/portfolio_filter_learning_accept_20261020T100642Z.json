@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T10:06:42.836755+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_filter_learning_train_20261020T100521Z_d83df861",
+  "manifest_sha256": "7001bfaece22488683bf30c800bf529e26e2ea93d49fe46f2803f399cccfdc15",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_filter_learning_accept_20261020T100642Z.md",
+  "review_sha256": "741e20b1945096ae9f26dad48d46ff4541c07ffb1f47d0d9ca58a10b5dcd84e9",
+  "scope": "F2 exact 12-fit training package only; output audit and result interpretation require separate gates."
+}

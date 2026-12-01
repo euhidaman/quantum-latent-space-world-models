@@ -1,0 +1,25 @@
+# ACCEPT — corrected D2 prospective study design
+
+UTC: 2026-10-21T14:44:12Z. Bound protocol: portfolio_v2/multiscale_memory/PROTOCOL.md, SHA256 e7cc9d23a1a22e049e797cece610520af0232eba2f78ec2d971ab3f1d6bd4a2e. This supersedes the outstanding design corrections in d2_protocol_design_20261021T143857Z.md, preserving that earlier review. Acceptance covers implementation preparation only; scientific execution still requires material source, exact-package, correctness and resource gates. D1 remains closed.
+
+## Verified corrections
+
+1. **Task relevance.** The exact K=1/16/64 suffix references retain every action and marginalize earlier observations from the original initial law. Their two CAL KL thresholds and fixed-history fixture isolate observation-history information without conflating it with estimation error in the TRAIN-counted Markov baseline. Failure closes the selected task without an outcome-driven redesign. The 32-state joint reference correctly accommodates hidden intermediate y under dt=2.
+
+2. **Chronology and duration.** The classical recurrence now reads y_(t+1) after consuming y_t and a_t, with masked intermediate/future inputs. a63 first affects y64, and the final dummy action is unused. Removing the free constant-duration column resolves the stated identifiability issue. Integer powers of the quantum action unitary and repeated classical microsteps are fixed, different duration biases. The protocol correctly limits GAP to pipeline spacing transfer, rather than claiming this isolates memory quality or makes a macro-slot tree identical to the physical two-microstep process.
+
+3. **Initialization and probabilities.** The Cayley convention, all quantum initializations, classical default distributions, root-norm failure, copied paired initial tensors, and inverse-softplus timescales are explicit. The learned arms now share the same Bernoulli mixture floor. Initial/final fixed-history probes and CAL0 are recorded without selection. The true-scale classical initialization is disclosed as a strong design-informed control. Identical quantum initial parameter tensors do not imply identical tree/comb observable laws, and the descriptive probes are appropriate.
+
+4. **Complete workload.** The formula includes 26,000 updates,57 CAL passes,6 DEV passes,57 checkpoint writes,10 fixture evaluations and5 constructions per arm, hence104,000 updates,228 CAL passes/checkpoints,24 final DEV passes and20 fits overall. Reference/loading, metrics/bootstrap and hashing are included. Audit scaling covers five final CAL and six final DEV replays per arm plus228 checkpoint validations and the remaining work. Rebuilding differentiable Gamma is included in updates. This is an admission formula to be measured, not a claim that the full recipe will fit its ceilings.
+
+5. **Practical comparison and disposition.** Isolated sequential per-arm subprocesses fix the monotone peak-RSS attribution issue. Latency includes Gamma reconstruction and specifies reset, warm-up and repetitions. Host RSS and CUDA allocated memory are separate gates; reservation and explicit retained caches remain descriptive. Ongoing optimization does not erase a failed fixed-recipe criterion or authorize an extension. Threshold-straddling independent reductions cannot be resolved by choosing the favorable result.
+
+## Source-freeze details and remaining scope
+
+No material design blocker remains. Two notation constants should be made explicit in the imminent source freeze, before any task numerics: the initial-state w vector is the listed forcing coefficients (.4,.6,.8,1.0), and the fixed alternating action fixture must choose a definite starting sign (a_t=(-1)^t, beginning +1, is the natural convention). These are deterministic definitions, not parameters to select from outcomes. The parent has been notified; source review will check them.
+
+The full128-slot path must retain the future-action and last-dummy invariance assertions, not merely demonstrate small-tree normalization. The independent implementation must use the same declared inputs while rebuilding contractions and reductions separately. Profiling must exercise the complete comb as well as the balanced tree, all declared CAL/query lengths, and actual I/O. It may block fitting; there is no accepted shortcut or presumption that the maximum allocations are needed.
+
+The left-associated comb is a matched association control for this shared W family, not automatically a standard fixed-state quantum filter. Any positive result remains evidence about this finite recipe and controlled classical task. Any negative result leaves broader multiscale, dissipative, geometric and other quantum-inspired mechanisms unresolved. No new learned arm or study branch is requested.
+
+Next action: implement the frozen four-arm study and submit its material source and bounded correctness/profile package for review. No job, numerical workload, download, ledger/source change, new spending authority, or D1 extension occurred in this review.

@@ -1,0 +1,2185 @@
+{
+  "authorization_path": "/home/euhid/qiwm_nibi/research_revision/portfolio_v2/AUTHORIZATION.md",
+  "authorization_sha256": "f30d81fb6b71e1218ca2c69a3dd1485fc8d79f87907ce929e0667722ef74e8d5",
+  "state": "active",
+  "experiments": [
+    {
+      "milestone": "portfolio_gain_v1",
+      "state": "audited_accepted",
+      "hypothesis": "Initial-frame calibrated visual and recorded state displacements favor different action gains.",
+      "protocol_sha256": "fdaadaee7397b8e63e75951ebbeb52c0f729dfb52619b2ea727e3426ee529f64",
+      "permitted_tasks": [
+        "produce",
+        "audit"
+      ],
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r3_extract_20261020T081747Z_2ff332c3/report.json",
+          "sha256": "70aa703957552a21c6ba359034e79a4d764a5c2b4deef29baae6049751ac4199"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r3_audit_20261020T082805Z_e27ece2d/report.json",
+          "sha256": "f58a90541737cd5e16cd3187fad73bea55be432a31f7b39a3f29e95d96325b1e"
+        }
+      ],
+      "result_acceptances": [
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/adaptive_round3_final_result_accept_20261020T083536Z.json",
+          "review_sha256": "0e7b57bc290492820fac12ff52a5de35fc71ad9a526141b1b5aafb1f754720c5",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r3_extract_20261020T081747Z_2ff332c3/report.json",
+              "sha256": "70aa703957552a21c6ba359034e79a4d764a5c2b4deef29baae6049751ac4199"
+            },
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r3_audit_20261020T082805Z_e27ece2d/report.json",
+              "sha256": "f58a90541737cd5e16cd3187fad73bea55be432a31f7b39a3f29e95d96325b1e"
+            }
+          ]
+        }
+      ],
+      "result_acceptance": {
+        "verdict": "ACCEPT",
+        "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_gain_final_result_accept_20261020T095610Z.json",
+        "review_sha256": "8d55f99a6aa14590e88bc7f5aca9dc542ac65b276cdbabe4c9fcb04fc6777818",
+        "reports": [
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_gain_produce_20261020T094455Z_65bbe029/report.json",
+            "sha256": "659e2a373a4b38a5ec975688aeecd628ba4daebaf9270daea7b6f1aa644fa863"
+          },
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_gain_audit_20261020T094959Z_3c6d1fdc/report.json",
+            "sha256": "71772707065ae53c265540df67eb403a0ed31ce49c5c800f1d11cbbec60d9295"
+          }
+        ]
+      }
+    },
+    {
+      "milestone": "portfolio_filter_profile_v1",
+      "state": "audited_accepted",
+      "hypothesis": "Complete action/outcome instruments yield causal normalized predictions and finite trainable gradients under masked observations.",
+      "protocol_sha256": "1422db8fef6c7f315de567fc0e96faff84d7e609db83b924d4c89ad50594b3d1",
+      "permitted_tasks": [
+        "profile",
+        "audit"
+      ],
+      "prerequisite_reports": [],
+      "result_acceptances": [],
+      "result_acceptance": {
+        "verdict": "ACCEPT",
+        "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_filter_profile_result_accept_20261020T100455Z.json",
+        "review_sha256": "58706a68d6dd4f875b14b1ea6fe2253790a4d3df0f034cc4862f17c0b1d9f40d",
+        "reports": [
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_filter_profile_20261020T095218Z_e5d57706/report.json",
+            "sha256": "0abd93f5734e034acab7ff0bf7bc671be0f23d3f71b3c5b7fa9a87f24fc328c5"
+          },
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_filter_audit_20261020T100110Z_d4c7314b/report.json",
+            "sha256": "c7005c7054733ce66ae46f89670839af8c8bf9461c45a32057cf59db6a22ae17"
+          }
+        ]
+      }
+    },
+    {
+      "milestone": "portfolio_filter_learning_v1",
+      "state": "audited_accepted",
+      "hypothesis": "Establish controlled masked-history predictive competence and compare density filtering with classical controls, explicitly measuring initialization confounds.",
+      "protocol_sha256": "4858f1f85dcd760666ce9ff361480abc4d38cb655534fb772cf60cdf5941eec5",
+      "permitted_tasks": [
+        "train",
+        "audit"
+      ],
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_filter_profile_20261020T095218Z_e5d57706/report.json",
+          "sha256": "0abd93f5734e034acab7ff0bf7bc671be0f23d3f71b3c5b7fa9a87f24fc328c5"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_filter_audit_20261020T100110Z_d4c7314b/report.json",
+          "sha256": "c7005c7054733ce66ae46f89670839af8c8bf9461c45a32057cf59db6a22ae17"
+        }
+      ],
+      "result_acceptances": [
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_filter_profile_result_accept_20261020T100455Z.json",
+          "review_sha256": "58706a68d6dd4f875b14b1ea6fe2253790a4d3df0f034cc4862f17c0b1d9f40d",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_filter_profile_20261020T095218Z_e5d57706/report.json",
+              "sha256": "0abd93f5734e034acab7ff0bf7bc671be0f23d3f71b3c5b7fa9a87f24fc328c5"
+            },
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_filter_audit_20261020T100110Z_d4c7314b/report.json",
+              "sha256": "c7005c7054733ce66ae46f89670839af8c8bf9461c45a32057cf59db6a22ae17"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "milestone": "portfolio_parity_v1",
+      "state": "audited_accepted",
+      "hypothesis": "Ordinary parity prediction explains the saved HQMM-classical contrast; exact KL decomposition and parity-only distribution comparison.",
+      "protocol_sha256": "927ca8cfde208bb59af18950930e2f2e83c9b88e3af2890f6358f9bf7c9e4442",
+      "permitted_tasks": [
+        "produce",
+        "audit"
+      ],
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_filter_learning_train_20261020T100521Z_d83df861/report.json",
+          "sha256": "6b81f894d407b203f236f6925ef35edb197b1d704fa3817ec776de8271ef02fa"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_filter_learning_audit_20261020T101136Z_f27b3bc1/report.json",
+          "sha256": "4bc00699fd6cfea9344feed453f8ad2d75bdc7bcf3d5353b05a64fcdd439fd7d"
+        }
+      ],
+      "result_acceptances": [
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_filter_learning_result_accept_20261020T101727Z.json",
+          "review_sha256": "b9c71a1df250eee7a2676b46986e9c5bb11fa5a3d007b009af7711dceedab980",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_filter_learning_train_20261020T100521Z_d83df861/report.json",
+              "sha256": "6b81f894d407b203f236f6925ef35edb197b1d704fa3817ec776de8271ef02fa"
+            },
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_filter_learning_audit_20261020T101136Z_f27b3bc1/report.json",
+              "sha256": "4bc00699fd6cfea9344feed453f8ad2d75bdc7bcf3d5353b05a64fcdd439fd7d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "milestone": "portfolio_continuation_v1",
+      "state": "audited_accepted",
+      "hypothesis": "Longer unchanged optimization repairs classical predictive competence; only2000vs500update duration differs.",
+      "protocol_sha256": "7d8f08c092f2199157eaa8438f5954f7137da42b3086ce5e4b3ecfc4b7787b97",
+      "permitted_tasks": [
+        "train",
+        "audit"
+      ],
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_parity_produce_20261020T102302Z_9abeec05/report.json",
+          "sha256": "3e9a6f190573676401e8ffe2422ea79f79e58ac00f47d7727f812180afb85d2c"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_parity_audit_20261020T102503Z_a7f7aada/report.json",
+          "sha256": "b5431edbc4f80c2f78bdbe1de3924e467d66a4a1fc1f429ba442b4827a70a350"
+        }
+      ],
+      "result_acceptances": [
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_parity_result_accept_20261020T103121Z.json",
+          "review_sha256": "7a826b7bbd6585af390e1bdeeca48ba46ef2a124789528f7b4477cea702671f5",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_parity_produce_20261020T102302Z_9abeec05/report.json",
+              "sha256": "3e9a6f190573676401e8ffe2422ea79f79e58ac00f47d7727f812180afb85d2c"
+            },
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_parity_audit_20261020T102503Z_a7f7aada/report.json",
+              "sha256": "b5431edbc4f80c2f78bdbe1de3924e467d66a4a1fc1f429ba442b4827a70a350"
+            }
+          ]
+        }
+      ],
+      "result_acceptance": {
+        "verdict": "ACCEPT",
+        "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_continuation_final_result_accept_20261020T132950Z.json",
+        "review_sha256": "e41682f8367a31ceef44068438dab7f3dd68f0bca7463a623897c3ad2949bdd0",
+        "reports": [
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_continuation_train_20261020T103302Z_debada98/report.json",
+            "sha256": "5aa9de3fa7cb824bb5474985d314cb04cb6f55541ea7bd5b7d84693da190e64f"
+          },
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_continuation_audit_20261020T132606Z_698f3c77/report.json",
+            "sha256": "a391ac8bdd5e34c1af469395538bb215132b8d417f96487da7930b5eabed00a9"
+          }
+        ]
+      }
+    },
+    {
+      "milestone": "portfolio_capacity_v1",
+      "state": "audited_accepted",
+      "hypothesis": "A certified finite-block predictive-information lower bound excludes exact d3 realization of the declared controlled process; no finite masked-score bound inferred.",
+      "protocol_sha256": "cb191aaae9f62bc4832086c9e01b76ca334a98f5fe46bed25af89415cdc15e6f",
+      "permitted_tasks": [
+        "produce",
+        "audit"
+      ],
+      "prerequisite_reports": [],
+      "result_acceptances": [],
+      "planned_request": {
+        "gpu_hours": 0,
+        "cpu_core_hours": 0.03333333333333333
+      },
+      "audit_earmark_from_protected_closure_cpu_hours": 0.016666666666666666,
+      "registered_utc": "2026-10-20T10:51:24.053872+00:00",
+      "result_acceptance": {
+        "verdict": "ACCEPT",
+        "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_capacity_final_result_accept_20261020T105745Z.json",
+        "review_sha256": "e5be1d0f66d2257bb946a059b4e6259ec800bd585ef70e3d1497e6a134d6d98f",
+        "reports": [
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_capacity_produce_20261020T105124Z_f2c0a1b6/report.json",
+            "sha256": "04b0e7fc4cb66077d1d34e1749f09f3feac79efffb873c0d3a134805c6c3fcfa"
+          },
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_capacity_audit_20261020T105403Z_d1bde099/report.json",
+            "sha256": "275cf0ccf17ace25e9232ba8e003cc3cc041ac1a71198dc59e3873a0fb06c2fc"
+          }
+        ]
+      }
+    },
+    {
+      "milestone": "portfolio_cpu_profile_v1",
+      "state": "audited_accepted",
+      "hypothesis": "One CPU can reproduce the prior short filter training fixture with useful measured cost; no learning-performance claim.",
+      "protocol_sha256": "3369c2033dcc28547d9d9b3c609ae3cb294c57170d7bbb3584a782cadbf6466a",
+      "permitted_tasks": [
+        "produce",
+        "audit"
+      ],
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_filter_profile_20261020T095218Z_e5d57706/report.json",
+          "sha256": "0abd93f5734e034acab7ff0bf7bc671be0f23d3f71b3c5b7fa9a87f24fc328c5"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_filter_audit_20261020T100110Z_d4c7314b/report.json",
+          "sha256": "c7005c7054733ce66ae46f89670839af8c8bf9461c45a32057cf59db6a22ae17"
+        }
+      ],
+      "result_acceptances": [
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_filter_profile_result_accept_20261020T100455Z.json",
+          "review_sha256": "58706a68d6dd4f875b14b1ea6fe2253790a4d3df0f034cc4862f17c0b1d9f40d",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_filter_profile_20261020T095218Z_e5d57706/report.json",
+              "sha256": "0abd93f5734e034acab7ff0bf7bc671be0f23d3f71b3c5b7fa9a87f24fc328c5"
+            },
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_filter_audit_20261020T100110Z_d4c7314b/report.json",
+              "sha256": "c7005c7054733ce66ae46f89670839af8c8bf9461c45a32057cf59db6a22ae17"
+            }
+          ]
+        }
+      ],
+      "planned_request": {
+        "gpu_hours": 0.0,
+        "cpu_core_hours": 0.03333333333333333
+      },
+      "registered_utc": "2026-10-20T11:48:33.695383+00:00",
+      "result_acceptance": {
+        "verdict": "ACCEPT",
+        "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_cpu_profile_final_result_accept_20261020T120343Z.json",
+        "review_sha256": "286698f4427464fc0dfb6c9555bef43ca07c62dd3f5bd4d21480729daa6344c5",
+        "reports": [
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_cpu_profile_produce_20261020T115315Z_4d25340e/report.json",
+            "sha256": "144e56c6a67563d952afebe66f59f30fea70cb16fd89db68332806c788d37b3b"
+          },
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_cpu_profile_audit_20261020T115607Z_e25e35c6/report.json",
+            "sha256": "64d35fa1c16ce9f98f90ed950a5f979d62e4eecbac33293aa593ce79fa35b115"
+          }
+        ]
+      }
+    },
+    {
+      "milestone": "portfolio_classical_em_v1",
+      "state": "audited_accepted",
+      "hypothesis": "Same9state classical instrument learns competent masked predictions via full-output sequence EM; practical comparator, not isolated optimizer attribution.",
+      "protocol_sha256": "b2ae1c7995bb609acac1e52a90cd1bf361f54381e3e2f793418f00a8a1ad4198",
+      "permitted_tasks": [
+        "produce",
+        "audit"
+      ],
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_continuation_train_20261020T103302Z_debada98/report.json",
+          "sha256": "5aa9de3fa7cb824bb5474985d314cb04cb6f55541ea7bd5b7d84693da190e64f"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_continuation_audit_20261020T132606Z_698f3c77/report.json",
+          "sha256": "a391ac8bdd5e34c1af469395538bb215132b8d417f96487da7930b5eabed00a9"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_cpu_profile_produce_20261020T115315Z_4d25340e/report.json",
+          "sha256": "144e56c6a67563d952afebe66f59f30fea70cb16fd89db68332806c788d37b3b"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_cpu_profile_audit_20261020T115607Z_e25e35c6/report.json",
+          "sha256": "64d35fa1c16ce9f98f90ed950a5f979d62e4eecbac33293aa593ce79fa35b115"
+        }
+      ],
+      "result_acceptances": [
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_continuation_final_result_accept_20261020T132950Z.json",
+          "review_sha256": "e41682f8367a31ceef44068438dab7f3dd68f0bca7463a623897c3ad2949bdd0",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_continuation_train_20261020T103302Z_debada98/report.json",
+              "sha256": "5aa9de3fa7cb824bb5474985d314cb04cb6f55541ea7bd5b7d84693da190e64f"
+            },
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_continuation_audit_20261020T132606Z_698f3c77/report.json",
+              "sha256": "a391ac8bdd5e34c1af469395538bb215132b8d417f96487da7930b5eabed00a9"
+            }
+          ]
+        },
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_cpu_profile_final_result_accept_20261020T120343Z.json",
+          "review_sha256": "286698f4427464fc0dfb6c9555bef43ca07c62dd3f5bd4d21480729daa6344c5",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_cpu_profile_produce_20261020T115315Z_4d25340e/report.json",
+              "sha256": "144e56c6a67563d952afebe66f59f30fea70cb16fd89db68332806c788d37b3b"
+            },
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_cpu_profile_audit_20261020T115607Z_e25e35c6/report.json",
+              "sha256": "64d35fa1c16ce9f98f90ed950a5f979d62e4eecbac33293aa593ce79fa35b115"
+            }
+          ]
+        }
+      ],
+      "planned_request": {
+        "gpu_hours": 0.0,
+        "cpu_core_hours": 0.06666666666666667
+      },
+      "registered_utc": "2026-10-20T13:39:22.913155+00:00",
+      "protocol_review": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_classical_em_protocol_accept_20261020T133342Z.md",
+      "result_acceptance": {
+        "verdict": "ACCEPT",
+        "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_classical_em_final_result_accept_20261020T135207Z.json",
+        "review_sha256": "2215553ba4a236c6d5357f747cf902130bdecc3e281a4c085dcd776cc990bfdc",
+        "reports": [
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_classical_em_produce_20261020T133923Z_0f0e9613/report.json",
+            "sha256": "c250056745eff61d89a81e728350e31d17914256a6e37c355f40317f946dd12a"
+          },
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_classical_em_audit_20261020T134756Z_daa55405/report.json",
+            "sha256": "c8cce8eaba54da113828c822cfb4fef17bfe088c528971ac84613d7a09e7401f"
+          }
+        ]
+      }
+    },
+    {
+      "milestone": "portfolio_objective_v1",
+      "state": "audited_accepted_negative",
+      "hypothesis": "Changing only C9Adam training visibility/objective to fully observed history improves masked prediction; sameCPU controls.",
+      "protocol_sha256": "0a838a704751d19c168de6786f37cfed5fd504e7d85d88f1b77fb05a9521c87e",
+      "permitted_tasks": [
+        "produce",
+        "audit"
+      ],
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_classical_em_produce_20261020T133923Z_0f0e9613/report.json",
+          "sha256": "c250056745eff61d89a81e728350e31d17914256a6e37c355f40317f946dd12a"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_classical_em_audit_20261020T134756Z_daa55405/report.json",
+          "sha256": "c8cce8eaba54da113828c822cfb4fef17bfe088c528971ac84613d7a09e7401f"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_continuation_train_20261020T103302Z_debada98/report.json",
+          "sha256": "5aa9de3fa7cb824bb5474985d314cb04cb6f55541ea7bd5b7d84693da190e64f"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_continuation_audit_20261020T132606Z_698f3c77/report.json",
+          "sha256": "a391ac8bdd5e34c1af469395538bb215132b8d417f96487da7930b5eabed00a9"
+        }
+      ],
+      "result_acceptances": [
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_classical_em_final_result_accept_20261020T135207Z.json",
+          "review_sha256": "2215553ba4a236c6d5357f747cf902130bdecc3e281a4c085dcd776cc990bfdc",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_classical_em_produce_20261020T133923Z_0f0e9613/report.json",
+              "sha256": "c250056745eff61d89a81e728350e31d17914256a6e37c355f40317f946dd12a"
+            },
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_classical_em_audit_20261020T134756Z_daa55405/report.json",
+              "sha256": "c8cce8eaba54da113828c822cfb4fef17bfe088c528971ac84613d7a09e7401f"
+            }
+          ]
+        },
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_continuation_final_result_accept_20261020T132950Z.json",
+          "review_sha256": "e41682f8367a31ceef44068438dab7f3dd68f0bca7463a623897c3ad2949bdd0",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_continuation_train_20261020T103302Z_debada98/report.json",
+              "sha256": "5aa9de3fa7cb824bb5474985d314cb04cb6f55541ea7bd5b7d84693da190e64f"
+            },
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_continuation_audit_20261020T132606Z_698f3c77/report.json",
+              "sha256": "a391ac8bdd5e34c1af469395538bb215132b8d417f96487da7930b5eabed00a9"
+            }
+          ]
+        }
+      ],
+      "planned_request": {
+        "gpu_hours": 0.0,
+        "cpu_core_hours": 0.06666666666666667
+      },
+      "registered_utc": "2026-10-20T13:58:19.461938+00:00",
+      "protocol_review": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_objective_protocol_accept_20261020T135533Z.md",
+      "result_acceptance": {
+        "verdict": "ACCEPT",
+        "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_objective_final_result_accept_20261020T141635Z.json",
+        "review_sha256": "525dc4922f3749805ed170a70355d19fb02b7d960825c27f6d918e3148627bdc",
+        "reports": [
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_objective_produce_20261020T135819Z_87fd4b06/report.json",
+            "sha256": "c09174192d46da6c32c32f584f9ad7a6897370608e5a9ba03586ee24c281ffd3"
+          },
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_objective_audit_20261020T140331Z_1146313e/report.json",
+            "sha256": "ca11bdfb3a17f9f141bf7439e6f4445fe056415fdcd552ae99f23872df50c530"
+          }
+        ]
+      }
+    },
+    {
+      "milestone": "portfolio_common_law_v1",
+      "state": "audited_accepted",
+      "hypothesis": "Density and classical controls share an initial observable process and have usable directions beyond its two-state family.",
+      "protocol_sha256": "722aa5f078694efb2be42102fd085b69a3e788cea96f3425b2620a1a43e9bb0b",
+      "permitted_tasks": [
+        "produce",
+        "audit"
+      ],
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_objective_produce_20261020T135819Z_87fd4b06/report.json",
+          "sha256": "c09174192d46da6c32c32f584f9ad7a6897370608e5a9ba03586ee24c281ffd3"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_objective_audit_20261020T140331Z_1146313e/report.json",
+          "sha256": "ca11bdfb3a17f9f141bf7439e6f4445fe056415fdcd552ae99f23872df50c530"
+        }
+      ],
+      "result_acceptances": [
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_objective_final_result_accept_20261020T141635Z.json",
+          "review_sha256": "525dc4922f3749805ed170a70355d19fb02b7d960825c27f6d918e3148627bdc",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_objective_produce_20261020T135819Z_87fd4b06/report.json",
+              "sha256": "c09174192d46da6c32c32f584f9ad7a6897370608e5a9ba03586ee24c281ffd3"
+            },
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_objective_audit_20261020T140331Z_1146313e/report.json",
+              "sha256": "ca11bdfb3a17f9f141bf7439e6f4445fe056415fdcd552ae99f23872df50c530"
+            }
+          ]
+        }
+      ],
+      "planned_request": {
+        "gpu_hours": 0.0,
+        "cpu_core_hours": 0.05
+      },
+      "registered_utc": "2026-10-20T14:26:50.971271+00:00",
+      "protocol_review": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_common_law_profile_protocol_accept_20261020T142607Z.md",
+      "result_acceptance": {
+        "verdict": "ACCEPT",
+        "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_common_law_final_result_accept_20261020T143708Z.json",
+        "review_sha256": "8767747e8b88553425ec27c35b5d36e205ba45d6b31168b4fe634d5192fe37e3",
+        "reports": [
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_common_law_produce_20261020T142651Z_0af6317f/report.json",
+            "sha256": "921265cbe01cc2b249de78e6c6084a828f2ab8665c380e7ab286d865fc26a185"
+          },
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_common_law_audit_20261020T142947Z_272f57f0/report.json",
+            "sha256": "8cc52930c0ff606e51a53d32ce749747f55bf0ff3b6dba29833bce3d8ab2f30f"
+          }
+        ]
+      }
+    },
+    {
+      "milestone": "portfolio_common_em_v1",
+      "state": "audited_accepted",
+      "hypothesis": "The exact common-law classical8 initializer permits competent masked prediction under fixed500-update EM.",
+      "protocol_sha256": "83e5584f20951622fc3ff8b83a25f63fb9a7cda629e28dc56603d0d29c03f4dd",
+      "permitted_tasks": [
+        "produce",
+        "audit"
+      ],
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_common_law_produce_20261020T142651Z_0af6317f/report.json",
+          "sha256": "921265cbe01cc2b249de78e6c6084a828f2ab8665c380e7ab286d865fc26a185"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_common_law_audit_20261020T142947Z_272f57f0/report.json",
+          "sha256": "8cc52930c0ff606e51a53d32ce749747f55bf0ff3b6dba29833bce3d8ab2f30f"
+        }
+      ],
+      "result_acceptances": [
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_common_law_final_result_accept_20261020T143708Z.json",
+          "review_sha256": "8767747e8b88553425ec27c35b5d36e205ba45d6b31168b4fe634d5192fe37e3",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_common_law_produce_20261020T142651Z_0af6317f/report.json",
+              "sha256": "921265cbe01cc2b249de78e6c6084a828f2ab8665c380e7ab286d865fc26a185"
+            },
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_common_law_audit_20261020T142947Z_272f57f0/report.json",
+              "sha256": "8cc52930c0ff606e51a53d32ce749747f55bf0ff3b6dba29833bce3d8ab2f30f"
+            }
+          ]
+        }
+      ],
+      "planned_request": {
+        "gpu_hours": 0.0,
+        "cpu_core_hours": 0.03333333333333333
+      },
+      "registered_utc": "2026-10-20T14:38:02.527892+00:00",
+      "protocol_review": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_common_em_protocol_accept_20261020T143332Z.md",
+      "result_acceptance": {
+        "verdict": "ACCEPT",
+        "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_common_em_final_result_accept_20261020T144936Z.json",
+        "review_sha256": "da31f69da59178d087fbb8a2b0f24528530cbb35f5ae599aba0d3cbfac244a73",
+        "reports": [
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_common_em_produce_20261020T143803Z_22c5537e/report.json",
+            "sha256": "d7ca68fdd0b8f00cc6027b19260ef08973e121ff7398687aa7226191b7c60d65"
+          },
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_common_em_audit_20261020T144403Z_e0d12815/report.json",
+            "sha256": "c1a0da270d146128e42d6481fcb1b2ad3af89949229c8a34a374e4fed1e71acf"
+          }
+        ]
+      }
+    },
+    {
+      "milestone": "portfolio_cone_learning_v1",
+      "state": "audited_accepted_negative",
+      "hypothesis": "Complex4 meets predictive competence and improves realPSD6 and competentEM by0.01nats every pairedseed under near-classical raw operator budget.",
+      "protocol_sha256": "3f5be77983afeb90c3a9c783f8feb16a81bc128d1241458ca6fde96c434c924a",
+      "permitted_tasks": [
+        "produce",
+        "audit"
+      ],
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_common_em_produce_20261020T143803Z_22c5537e/report.json",
+          "sha256": "d7ca68fdd0b8f00cc6027b19260ef08973e121ff7398687aa7226191b7c60d65"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_common_em_audit_20261020T144403Z_e0d12815/report.json",
+          "sha256": "c1a0da270d146128e42d6481fcb1b2ad3af89949229c8a34a374e4fed1e71acf"
+        }
+      ],
+      "result_acceptances": [
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_common_em_final_result_accept_20261020T144936Z.json",
+          "review_sha256": "da31f69da59178d087fbb8a2b0f24528530cbb35f5ae599aba0d3cbfac244a73",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_common_em_produce_20261020T143803Z_22c5537e/report.json",
+              "sha256": "d7ca68fdd0b8f00cc6027b19260ef08973e121ff7398687aa7226191b7c60d65"
+            },
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_common_em_audit_20261020T144403Z_e0d12815/report.json",
+              "sha256": "c1a0da270d146128e42d6481fcb1b2ad3af89949229c8a34a374e4fed1e71acf"
+            }
+          ]
+        }
+      ],
+      "planned_request": {
+        "gpu_hours": 0.0,
+        "cpu_core_hours": 0.13333333333333333
+      },
+      "registered_utc": "2026-10-20T14:50:39.466699+00:00",
+      "protocol_review": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_cone_learning_protocol_accept_20261020T144643Z.md",
+      "result_acceptance": {
+        "verdict": "ACCEPT",
+        "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_cone_learning_final_result_accept_20261020T151034Z.json",
+        "review_sha256": "2991dcba470027ef08643791929e653f4bcf20a86f78b68dd21ae9a9f221ec09",
+        "reports": [
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/report.json",
+            "sha256": "295ec90ca481877fd5fc51e1d195b2e29b197ed768f8a9ce450bde59754514bf"
+          },
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_cone_learning_audit_20261020T145743Z_ff050d8b/report.json",
+            "sha256": "7320fe90493e40a19a42979e4c96c1d5e04a184ec8018e33998625f31936443f"
+          }
+        ]
+      }
+    },
+    {
+      "milestone": "portfolio_compression_regime_v2",
+      "state": "audited_accepted",
+      "hypothesis": "Positive square-root compression can offer a useful jointforecast/storage tradeoff across hidden-size,correlation,gap regimes; preliminary diagnostic of adaptation needs.",
+      "protocol_sha256": "2f9df15769a811fe13e39b346e1554dc6cc54cb499662df1797993154c5a1522",
+      "permitted_tasks": [
+        "produce",
+        "audit"
+      ],
+      "prerequisite_reports": [],
+      "result_acceptances": [],
+      "planned_request": {
+        "gpu_hours": 0.0,
+        "cpu_core_hours": 0.13333333333333333
+      },
+      "registered_utc": "2026-10-20T15:47:15.602942+00:00",
+      "protocol_review": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2a_source_protocol_accept_20261020T154638Z.md",
+      "result_acceptance": {
+        "verdict": "ACCEPT",
+        "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2a_final_result_accept_20261020T160440Z.json",
+        "review_sha256": "933ec4943dd009eda3dcf17dbc377d29414195dc29cc7c3e469765d61c2770c4",
+        "reports": [
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_compression_regime_produce_20261020T154719Z_076f0946/report.json",
+            "sha256": "5dad3bdbb8844e1e6bf5bb75a7e5e9cfc822703bd81abebf8a27c8379efdad31"
+          },
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_compression_regime_audit_20261020T155616Z_d3c093a5/report.json",
+            "sha256": "916334a83cb6133454994122299165761ee31482dea48ff09f35752e6797bccd"
+          }
+        ]
+      }
+    },
+    {
+      "milestone": "portfolio_observation_interface_v2",
+      "state": "audited_accepted",
+      "hypothesis": "Gaussian emission separation controls offdiagonal memory decay under the declared normalized missing-output map; exact real/Bloch equivalence holds.",
+      "protocol_sha256": "060bc76d71f94dba38206df4dea2e6ae496513ac1dc32700b5e1eb59cbd36834",
+      "permitted_tasks": [
+        "produce",
+        "audit"
+      ],
+      "prerequisite_reports": [],
+      "result_acceptances": [],
+      "planned_request": {
+        "gpu_hours": 0.0,
+        "cpu_core_hours": 0.03333333333333333
+      },
+      "registered_utc": "2026-10-20T15:58:27.277952+00:00",
+      "protocol_review": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f2a_source_protocol_accept_20261020T155747Z.md",
+      "result_acceptance": {
+        "verdict": "ACCEPT",
+        "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f2a_final_result_accept_20261020T161532Z.json",
+        "review_sha256": "e5af8f7c4d99f7a5347e0386002fca0d38a86dd0daf56856997141ad69f27cfc",
+        "reports": [
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_observation_interface_produce_20261020T155828Z_80ef8e03/report.json",
+            "sha256": "781b6f8092c275d5a21f1113a7568bad6b5ce83ff0f10618c15b60d43cb8380c"
+          },
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_observation_interface_audit_20261020T160648Z_80a99ff5/report.json",
+            "sha256": "4c2706a980b73086436551695a37b49cb68ef49c50c550d34037d46e8999138f"
+          }
+        ]
+      }
+    },
+    {
+      "milestone": "portfolio_contact_range_v2",
+      "state": "audited_accepted",
+      "hypothesis": "Nonlocal contacts create a more informative fixed-rank compression regime than serial-local contacts under matched within-size exposure.",
+      "protocol_sha256": "0cf259cf2b5cb03e2de970ce032333e7853fb15409a53fdf599fbdb96b92bdeb",
+      "permitted_tasks": [
+        "produce",
+        "audit"
+      ],
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_compression_regime_produce_20261020T154719Z_076f0946/report.json",
+          "sha256": "5dad3bdbb8844e1e6bf5bb75a7e5e9cfc822703bd81abebf8a27c8379efdad31"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_compression_regime_audit_20261020T155616Z_d3c093a5/report.json",
+          "sha256": "916334a83cb6133454994122299165761ee31482dea48ff09f35752e6797bccd"
+        }
+      ],
+      "result_acceptances": [
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2a_final_result_accept_20261020T160440Z.json",
+          "review_sha256": "933ec4943dd009eda3dcf17dbc377d29414195dc29cc7c3e469765d61c2770c4",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_compression_regime_produce_20261020T154719Z_076f0946/report.json",
+              "sha256": "5dad3bdbb8844e1e6bf5bb75a7e5e9cfc822703bd81abebf8a27c8379efdad31"
+            },
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_compression_regime_audit_20261020T155616Z_d3c093a5/report.json",
+              "sha256": "916334a83cb6133454994122299165761ee31482dea48ff09f35752e6797bccd"
+            }
+          ]
+        }
+      ],
+      "planned_request": {
+        "gpu_hours": 0.0,
+        "cpu_core_hours": 0.13333333333333333
+      },
+      "registered_utc": "2026-10-20T16:12:12.460632+00:00",
+      "protocol_review": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2b_source_protocol_accept_20261020T161141Z.md",
+      "result_acceptance": {
+        "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2b_final_result_accept_20261020T162658Z.json",
+        "review_sha256": "8d8e2edc645e58dd89d6c1be54b14113af2ba61b268601ee4a41901c814f03fe",
+        "verdict": "ACCEPT",
+        "utc": "2026-10-20T16:26:58.113077+00:00",
+        "reports": [
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_contact_range_produce_20261020T161214Z_6c5b3a56/report.json",
+            "sha256": "3c8e1e277280c3abe87cc232058bb57dbfd4a1110891af3bdbd2ac2c48915e45"
+          },
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_contact_range_audit_20261020T161859Z_a851c5c1/report.json",
+            "sha256": "a8f7500b5368be5a90e1294068f1f67edee9f584a6531aa755b0b1d3ff504f82"
+          }
+        ],
+        "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2b_final_result_accept_20261020T162658Z.md",
+        "scope": "J2b verified contact-range diagnostic; no scalability, quantum advantage or next-job acceptance"
+      }
+    },
+    {
+      "milestone": "portfolio_tree_control_v2",
+      "state": "audited_accepted",
+      "hypothesis": "A compact adaptive classical pairwise correlation tree may explain root-tensor predictive retention under nonlocal contacts.",
+      "protocol_sha256": "96ab524b1c488e80266c25f9559d3a40a0d57767bc49416fb5413ec5d7a093f1",
+      "permitted_tasks": [
+        "produce",
+        "audit"
+      ],
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_contact_range_produce_20261020T161214Z_6c5b3a56/report.json",
+          "sha256": "3c8e1e277280c3abe87cc232058bb57dbfd4a1110891af3bdbd2ac2c48915e45"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_contact_range_audit_20261020T161859Z_a851c5c1/report.json",
+          "sha256": "a8f7500b5368be5a90e1294068f1f67edee9f584a6531aa755b0b1d3ff504f82"
+        }
+      ],
+      "result_acceptances": [
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2b_final_result_accept_20261020T162658Z.json",
+          "review_sha256": "c2fff1a2a46ec41b35fdca9084185eb1ca9e3e3e493df1f845bed6c8947da2c8",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_contact_range_produce_20261020T161214Z_6c5b3a56/report.json",
+              "sha256": "3c8e1e277280c3abe87cc232058bb57dbfd4a1110891af3bdbd2ac2c48915e45"
+            },
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_contact_range_audit_20261020T161859Z_a851c5c1/report.json",
+              "sha256": "a8f7500b5368be5a90e1294068f1f67edee9f584a6531aa755b0b1d3ff504f82"
+            }
+          ]
+        }
+      ],
+      "planned_request": {
+        "gpu_hours": 0.0,
+        "cpu_core_hours": 0.1
+      },
+      "registered_utc": "2026-10-20T16:33:15.886498+00:00",
+      "protocol_review": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2c_source_accept_20261020T163233Z.md",
+      "result_acceptance": {
+        "verdict": "ACCEPT",
+        "utc": "2026-10-20T16:48:30.680756+00:00",
+        "reports": [
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_tree_control_produce_20261020T163316Z_ad1e3841/report.json",
+            "sha256": "a1a9a7fb31b2485cc79f3e7e09f24886d8adf6d8ec620193c16d9b956d1d7b41"
+          },
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_tree_control_audit_20261020T163959Z_57d11003/report.json",
+            "sha256": "57ebe837ac37794c96211c17727a7dc8c76abc59f9bec431569e421977c7a05d"
+          }
+        ],
+        "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2c_final_result_accept_20261020T164830Z.md",
+        "review_sha256": "9edbaf6fcd6736d9f2a9c41c53546d5e8d6cf611224a0002751c1084f4160301",
+        "scope": "J2c audited structured-classical-control result; no broad superiority or next-experiment execution acceptance",
+        "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2c_final_result_accept_20261020T164830Z.json",
+        "review_sidecar_sha256": "b4d698d5d879d2b62e93f1efe6e3b49d01ee4e8fb657e51f89dd70cc5e9ce07f"
+      }
+    },
+    {
+      "milestone": "portfolio_predictive_refinement_v2",
+      "state": "closed_failed_validation",
+      "hypothesis": "Prediction-directed rank2 squared-TT refinement improves held-out forecasts versus equal-work Hellinger refinement; tree is classical context.",
+      "protocol_sha256": "c9d0ebb803935d9de00748d5b38b420482b390eb0c7717b3bb708dd1778fca80",
+      "permitted_tasks": [
+        "checks",
+        "produce",
+        "audit",
+        "diagnose",
+        "checks_repaired",
+        "audit_diagnose",
+        "audit_isolate"
+      ],
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_tree_control_produce_20261020T163316Z_ad1e3841/report.json",
+          "sha256": "a1a9a7fb31b2485cc79f3e7e09f24886d8adf6d8ec620193c16d9b956d1d7b41"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_tree_control_audit_20261020T163959Z_57d11003/report.json",
+          "sha256": "57ebe837ac37794c96211c17727a7dc8c76abc59f9bec431569e421977c7a05d"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_predictive_refinement_checks_repaired_20261020T172321Z_02c8e124/report.json",
+          "sha256": "26a6a57a49195668776e98f27d507991c1a03580873da3c01eab254773acde4c"
+        }
+      ],
+      "result_acceptances": [
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2c_final_result_accept_20261020T164830Z.json",
+          "review_sha256": "b4d698d5d879d2b62e93f1efe6e3b49d01ee4e8fb657e51f89dd70cc5e9ce07f",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_tree_control_produce_20261020T163316Z_ad1e3841/report.json",
+              "sha256": "a1a9a7fb31b2485cc79f3e7e09f24886d8adf6d8ec620193c16d9b956d1d7b41"
+            },
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_tree_control_audit_20261020T163959Z_57d11003/report.json",
+              "sha256": "57ebe837ac37794c96211c17727a7dc8c76abc59f9bec431569e421977c7a05d"
+            }
+          ]
+        },
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2d_repaired_checks_result_accept_20261020T173041Z.json",
+          "review_sha256": "ddfc2d9f209412032cc186207f7d031954dc9147e38c118c69c141ad0452b8f6",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_predictive_refinement_checks_repaired_20261020T172321Z_02c8e124/report.json",
+              "sha256": "26a6a57a49195668776e98f27d507991c1a03580873da3c01eab254773acde4c"
+            }
+          ]
+        }
+      ],
+      "planned_request": {
+        "gpu_hours": 0.0,
+        "cpu_core_hours": 0.085,
+        "includes_completed_66_cpu_seconds": true
+      },
+      "registered_utc": "2026-10-20T17:01:42.710132+00:00",
+      "protocol_review": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2d_protocol_accept_20261020T170015Z.md",
+      "protocol_history": [
+        {
+          "sha256": "c1db190a079f3e0dbc043af0589ca05e771578effae93b6d9a1f2cca0a5514b8",
+          "scope": "revision1 failed pre-research numerical check; research not executed"
+        },
+        {
+          "sha256": "5ceafaa09ca9ca83e9a54334e8b1e639c5c4bffab0de5f981605e9d4ceca585d",
+          "scope": "revision2 numericalchecks passed; only downstream resource requests now reduced"
+        }
+      ],
+      "revision_reason": "Explicit shared numerical-stationarity freeze, unchanged accuracy/scientific gates, before any researchdata",
+      "audit_failure_note": "24681819 failed1e-8 final replay/metric gate; frozen evidence unaccepted pending one diagnostic, no tolerance change",
+      "result_acceptance": {
+        "verdict": "ACCEPT",
+        "utc": "2026-10-20T18:04:49.409087+00:00",
+        "reports": [
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_predictive_refinement_audit_diagnose_20261020T174355Z_b1b53b82/report.json",
+            "sha256": "2e5dd28c655530a2efedcc8aa47e37ccfc38eb6c162e0c325d7f9fa188bc7dd5"
+          },
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_predictive_refinement_audit_isolate_20261020T175650Z_28addbe4/report.json",
+            "sha256": "9c8504279e625ebfcbf607a5a93a2b6f656c9b296c242bda75898008b20a6990"
+          }
+        ],
+        "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2d_final_failed_disposition_accept_20261020T180449Z.md",
+        "review_sha256": "f2c19d6dcbf1d6ce189a8b2e612ccd2e96c7112c1db79dd8b5dd872c91d662ea",
+        "scope": "Accept final FAILED-validation disposition and diagnostic evidence only. J2d producer is NOT scientifically validated; close fixed recipe, separate V2 gates required.",
+        "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2d_final_failed_disposition_accept_20261020T180449Z.json",
+        "review_sidecar_sha256": "bfb28d2e2fcfe32088dfeeba2ad81cc953167c781770cf29ef43a30700425f4e"
+      },
+      "final_disposition": "Fixed recipe closed: optimizer replay failed; descriptive practical criterion also failed. No family-level rejection."
+    },
+    {
+      "milestone": "portfolio_visual_interface_v2",
+      "state": "completed",
+      "hypothesis": "A shared frozen spatial DINO probe permits competent causal free-motion observation/rollout with known new provenance; pooling and centroid diagnose the interface.",
+      "protocol_sha256": "12b9b687b2cd06d2ac4a3a3c4d81d47983920e3f9fcf808805415f05f3863a1d",
+      "permitted_tasks": [
+        "checks",
+        "produce",
+        "audit",
+        "checks_profiled"
+      ],
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_predictive_refinement_audit_diagnose_20261020T174355Z_b1b53b82/report.json",
+          "sha256": "2e5dd28c655530a2efedcc8aa47e37ccfc38eb6c162e0c325d7f9fa188bc7dd5"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_predictive_refinement_audit_isolate_20261020T175650Z_28addbe4/report.json",
+          "sha256": "9c8504279e625ebfcbf607a5a93a2b6f656c9b296c242bda75898008b20a6990"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_visual_interface_checks_profiled_20261020T181832Z_b4456af4/report.json",
+          "sha256": "b836e4d2a6ca4486f7f6ef723bdd08a5efeea51b297fa9a6ec4123e6f89f1487"
+        }
+      ],
+      "result_acceptances": [
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2d_final_failed_disposition_accept_20261020T180449Z.json",
+          "review_sha256": "bfb28d2e2fcfe32088dfeeba2ad81cc953167c781770cf29ef43a30700425f4e",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_predictive_refinement_audit_diagnose_20261020T174355Z_b1b53b82/report.json",
+              "sha256": "2e5dd28c655530a2efedcc8aa47e37ccfc38eb6c162e0c325d7f9fa188bc7dd5"
+            },
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_predictive_refinement_audit_isolate_20261020T175650Z_28addbe4/report.json",
+              "sha256": "9c8504279e625ebfcbf607a5a93a2b6f656c9b296c242bda75898008b20a6990"
+            }
+          ]
+        },
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_v2_checks_result_accept_20261020T182251Z.json",
+          "review_sha256": "c31f95ba83bf148eaab251a20d1ec5034a2fc4cf48bc0a470df5ea5b62a6a38a",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_visual_interface_checks_profiled_20261020T181832Z_b4456af4/report.json",
+              "sha256": "b836e4d2a6ca4486f7f6ef723bdd08a5efeea51b297fa9a6ec4123e6f89f1487"
+            }
+          ]
+        }
+      ],
+      "planned_request": {
+        "gpu_hours": 0.06666666666666667,
+        "cpu_core_hours": 0.22611111111111112
+      },
+      "registered_utc": "20261020T180453Z",
+      "design_review": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_v2_visual_interface_design_review_20261020T174958Z.md",
+      "gate_note": "J2d final failed-validation disposition and exact V2 protocol/source acceptance required before promoting frozen; diagnosis completion is not method success.",
+      "protocol_history": [
+        {
+          "sha256": "b8729c1518d545cf447d2f42f8eaaadd5a5fd619d87b07f3e142594c8e1d0d6c",
+          "scope": "unsubmitted; corrected four-frame checks description"
+        },
+        {
+          "sha256": "434ec2d680cc73018f59959305e50a55e52d5be0ce491f30cf2444859c6eabf2",
+          "scope": "original CPUcheck timeout, no research outputs"
+        }
+      ],
+      "protocol_review": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_v2_visual_checks_exact_accept_20261020T181515Z.md",
+      "failure": "Original60sCPUtimeout preserved; corrected checks passed; all267CPU/39GPU seconds accounted.",
+      "resource_addendum": "/home/euhid/qiwm_nibi/research_revision/portfolio_v2/visual_interface/RESOURCE_ADMISSION.md",
+      "result_acceptance": {
+        "verdict": "ACCEPT",
+        "utc": "2026-10-20T18:37:36.690532+00:00",
+        "reports": [
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_visual_interface_produce_20261020T182238Z_7ee24eee/report.json",
+            "sha256": "4a093267149871795707a540c036e5df91d0e90cac7896a7927426d990aeac52"
+          },
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_visual_interface_audit_20261020T182748Z_24d6291c/report.json",
+            "sha256": "8c662c425d7445ebc6b20b40f879e93c5646a21b1be87a361f03131321fd1f5e"
+          }
+        ],
+        "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_v2_final_result_accept_20261020T183736Z.md",
+        "review_sha256": "c39d1d1cac40c37561c0678950e9764daddeb5beb09ec9c8833021b1599b137c",
+        "scope": "Final V2 classical visual-interface gate on declared support only; no quantum/world-model/uncertainty advantage",
+        "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_v2_final_result_accept_20261020T183736Z.json",
+        "review_sidecar_sha256": "a94abaea558db92056ee568c66f62a5e542de1d96eee2ac9f539ae63a9db0236"
+      },
+      "final_disposition": "Accepted narrow classical visual/causal interface; centroid best; no quantum benefit."
+    },
+    {
+      "milestone": "portfolio_fourier_amortization_v2",
+      "state": "closed_failed_numerical_validation",
+      "hypothesis": "Predictive supervision helps a Born-form compressor in owned recurrence; compare the same reconstruction-trained map and classical exponential/Fourier controls.",
+      "protocol_sha256": "b247a8c367e7d9ec69df3927ce7f945ef98ac447b6b0840e4282793beeb32ae5",
+      "permitted_tasks": [
+        "checks",
+        "fit",
+        "audit"
+      ],
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_visual_interface_produce_20261020T182238Z_7ee24eee/report.json",
+          "sha256": "4a093267149871795707a540c036e5df91d0e90cac7896a7927426d990aeac52"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_visual_interface_audit_20261020T182748Z_24d6291c/report.json",
+          "sha256": "8c662c425d7445ebc6b20b40f879e93c5646a21b1be87a361f03131321fd1f5e"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_amortization_checks_20261020T185057Z_a32bfa15/report.json",
+          "sha256": "d68ac013aa633d6bec5f0e4265c428617d83fe5405eb8d753aaa13942ca1d416"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_amortization_fit_20261020T185939Z_acadf798/report.json",
+          "sha256": "0d4604892740dd21817e3c3db984ec02726f46d1c60cb66134db9b045e92d539"
+        }
+      ],
+      "result_acceptances": [
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_v2_final_result_accept_20261020T183736Z.json",
+          "review_sha256": "a94abaea558db92056ee568c66f62a5e542de1d96eee2ac9f539ae63a9db0236",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_visual_interface_produce_20261020T182238Z_7ee24eee/report.json",
+              "sha256": "4a093267149871795707a540c036e5df91d0e90cac7896a7927426d990aeac52"
+            },
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_visual_interface_audit_20261020T182748Z_24d6291c/report.json",
+              "sha256": "8c662c425d7445ebc6b20b40f879e93c5646a21b1be87a361f03131321fd1f5e"
+            }
+          ]
+        },
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f3_checks_result_accept_20261020T190050Z.json",
+          "review_sha256": "478db5af9289dc883bf9434d77ff29dcae1b05f02356bd8574fa253a2dddc479",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_amortization_checks_20261020T185057Z_a32bfa15/report.json",
+              "sha256": "d68ac013aa633d6bec5f0e4265c428617d83fe5405eb8d753aaa13942ca1d416"
+            }
+          ]
+        },
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f3_producer_readiness_accept_20261021T032501Z.json",
+          "review_sha256": "2694e9c890b28d05f2a316b88b5e5b8d0ba664a39c25ae78f52dd31118b963e5",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_amortization_fit_20261020T185939Z_acadf798/report.json",
+              "sha256": "0d4604892740dd21817e3c3db984ec02726f46d1c60cb66134db9b045e92d539"
+            }
+          ]
+        }
+      ],
+      "planned_request": {
+        "gpu_hours": 0.15,
+        "cpu_core_hours": 0.4
+      },
+      "registered_utc": "20261020T185056Z",
+      "material_review": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f3_material_source_accept_20261020T185041Z.md",
+      "material_review_sha256": "0b91fd02138e74ff714211d4f5527576f7eec4a73e33290755908b83a9d96b6d",
+      "closed_utc": "20261021T035014Z",
+      "result_disposition": {
+        "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f3_final_qualified_disposition_20261021T034816Z.json",
+        "review_sha256": "1856b79129c691fc630042744b74a0ab3ba494127cf741d8896c2df58ad6b08d",
+        "scope": "Completed evidence review; scientific numerical validation remains failed"
+      }
+    },
+    {
+      "milestone": "portfolio_fourier_capacity_v2",
+      "state": "complete",
+      "hypothesis": "Whether finite amplitude bandwidth implies a positive future-query error floor on existing TRAIN beliefs.",
+      "protocol_sha256": "7c6a2c3265f2c5098de3edb3115d179cd2c3221b205bbd97c8c7faa2f9c6458f",
+      "permitted_tasks": [
+        "produce",
+        "audit"
+      ],
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_amortization_checks_20261020T185057Z_a32bfa15/report.json",
+          "sha256": "d68ac013aa633d6bec5f0e4265c428617d83fe5405eb8d753aaa13942ca1d416"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_capacity_produce_20261020T191512Z_b6779dc8/report.json",
+          "sha256": "13175e9638898ff8d10db433e747c6225c425b643897063dde67b441cdeb091c"
+        }
+      ],
+      "result_acceptances": [
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f3_checks_result_accept_20261020T190050Z.json",
+          "review_sha256": "478db5af9289dc883bf9434d77ff29dcae1b05f02356bd8574fa253a2dddc479",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_amortization_checks_20261020T185057Z_a32bfa15/report.json",
+              "sha256": "d68ac013aa633d6bec5f0e4265c428617d83fe5405eb8d753aaa13942ca1d416"
+            }
+          ]
+        },
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f3c_producer_readiness_accept_20261020T191827Z.json",
+          "review_sha256": "9dce94a438819ee9cbfea4f03bc744b5a3d1a38986f048148cd4c3550e11e428",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_capacity_produce_20261020T191512Z_b6779dc8/report.json",
+              "sha256": "13175e9638898ff8d10db433e747c6225c425b643897063dde67b441cdeb091c"
+            }
+          ]
+        }
+      ],
+      "planned_request": {
+        "gpu_hours": 0,
+        "cpu_core_hours": 0.06666666666666667
+      },
+      "registered_utc": "20261020T191511Z",
+      "material_review": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f3c_material_accept_20261020T191444Z.md",
+      "material_review_sha256": "87758692f85146c6285917296889ea4f2f2ebac0ed0043f2a9043db31e0c673a",
+      "result_acceptance": {
+        "verdict": "ACCEPT",
+        "utc": "2026-10-20T19:24:01.526159+00:00",
+        "reports": [
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_capacity_produce_20261020T191512Z_b6779dc8/report.json",
+            "sha256": "13175e9638898ff8d10db433e747c6225c425b643897063dde67b441cdeb091c"
+          },
+          {
+            "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_capacity_audit_20261020T191738Z_3de62102/report.json",
+            "sha256": "515b07d61b216f8dfca461fe6084d08f26c23031b21992e4e34797a10435341b"
+          }
+        ],
+        "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f3c_final_result_accept_20261020T192401Z.md",
+        "review_sha256": "b7734c7502a6458d86e6c2c2a24c10c307425ecf01ecc1a4edfbed890a45b673",
+        "scope": "Final independently audited TRAIN-only ideal Fourier capacity bounds; no learned performance or FP32 certificate",
+        "next_review_utc": "2026-10-20T19:54:01.526159+00:00",
+        "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f3c_final_result_accept_20261020T192401Z.json",
+        "review_sidecar_sha256": "86031d32a71624991c9e221de19c70e6973cad6101a3cace3fe807f637028a30"
+      },
+      "final_disposition": "Audited TRAIN-only ideal capacity bounds; no learned benefit or attainable recurrent optimum established."
+    },
+    {
+      "milestone": "portfolio_fourier_numerics_v2",
+      "state": "complete",
+      "hypothesis": "Which numerical or implementation differences explain failed F3 elementwise replay?",
+      "protocol_sha256": "43bdcf5f2629e1ccd0d81d6e6d9bbc5a838535dd0ed92b70ef4f02e050dd1ac2",
+      "permitted_tasks": [
+        "diagnose"
+      ],
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_amortization_fit_20261020T185939Z_acadf798/report.json",
+          "sha256": "0d4604892740dd21817e3c3db984ec02726f46d1c60cb66134db9b045e92d539"
+        }
+      ],
+      "result_acceptances": [
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f3_producer_readiness_accept_20261021T032501Z.json",
+          "review_sha256": "2694e9c890b28d05f2a316b88b5e5b8d0ba664a39c25ae78f52dd31118b963e5",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_amortization_fit_20261020T185939Z_acadf798/report.json",
+              "sha256": "0d4604892740dd21817e3c3db984ec02726f46d1c60cb66134db9b045e92d539"
+            }
+          ]
+        }
+      ],
+      "planned_request": {
+        "gpu_hours": 0,
+        "cpu_core_hours": 0.05
+      },
+      "registered_utc": "20261021T033633Z",
+      "material_review": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f3_numerics_material_accept_20261021T033352Z.md",
+      "material_review_sha256": "520e3d2bbb95187dcc3009f54b8e328ad875c19e9b5eeae7878e533cb2c823ed",
+      "closed_utc": "20261021T035014Z",
+      "result_disposition": {
+        "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f3_numerics_result_accept_20261021T034128Z.json",
+        "review_sha256": "b83621ad99698efd66aac9cb09352c57a7a757d1d128a9b1c4d2bee4034ffada",
+        "scope": "Diagnostic completion accepted; no F3 numerical pass"
+      }
+    },
+    {
+      "milestone": "portfolio_fourier_adjudication_v2",
+      "state": "closed_failed_numerical_validation",
+      "hypothesis": "Do all remaining frozen F3 checks complete while retaining numerical replay failures?",
+      "protocol_sha256": "c4bf0984562aed0fc5ef541412dd25780f6cb52a416dfe9fb00cad030de0ea03",
+      "permitted_tasks": [
+        "adjudicate"
+      ],
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_numerics_diagnose_20261021T033633Z_a0c50aa4/report.json",
+          "sha256": "7449ff401dd9a7324242f52009082bfaa9b2c9a64bdee724ada516aa7be31cd2"
+        }
+      ],
+      "result_acceptances": [
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f3_numerics_result_accept_20261021T034128Z.json",
+          "review_sha256": "b83621ad99698efd66aac9cb09352c57a7a757d1d128a9b1c4d2bee4034ffada",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_numerics_diagnose_20261021T033633Z_a0c50aa4/report.json",
+              "sha256": "7449ff401dd9a7324242f52009082bfaa9b2c9a64bdee724ada516aa7be31cd2"
+            }
+          ]
+        }
+      ],
+      "planned_request": {
+        "gpu_hours": 0,
+        "cpu_core_hours": 0.03333333333333333
+      },
+      "registered_utc": "20261021T034417Z",
+      "material_review": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f3_adjudication_material_accept_20261021T034359Z.md",
+      "material_review_sha256": "56276237092681a3db20974ad4786348c823381892b06bdd08a701b6615cd45b",
+      "closed_utc": "20261021T035014Z",
+      "result_disposition": {
+        "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f3_final_qualified_disposition_20261021T034816Z.json",
+        "review_sha256": "1856b79129c691fc630042744b74a0ab3ba494127cf741d8896c2df58ad6b08d",
+        "scope": "Completed evidence review; scientific numerical validation remains failed"
+      }
+    },
+    {
+      "milestone": "portfolio_fourier_oracle_v2",
+      "state": "complete",
+      "hypothesis": "How much attainable TRAIN query accuracy is missed by the amortizer, at fixed and increased bandwidth?",
+      "protocol_sha256": "bb19d19acb45b1d7d5334089b0746463568def4f8aef858ab0761768e7e03371",
+      "permitted_tasks": [
+        "checks",
+        "fit",
+        "audit"
+      ],
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_numerics_diagnose_20261021T033633Z_a0c50aa4/report.json",
+          "sha256": "7449ff401dd9a7324242f52009082bfaa9b2c9a64bdee724ada516aa7be31cd2"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_oracle_checks_20261021T040417Z_37ae9d09/report.json",
+          "sha256": "ef5075fe4942f97d2547b509d0796206eaed2aac5ac0ae44c55f2840ab6797c2"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_oracle_fit_20261021T041105Z_12d1f4b9/report.json",
+          "sha256": "2a229bc9ba74762b3065d3960d6f032beb611a78f90107b24806e83a30eba5f7"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_oracle_audit_20261021T041818Z_96cff7c9/report.json",
+          "sha256": "dc4a52fb91e3eda1c30d78983d87550060a09016d247bc7af8746506562c0d94"
+        }
+      ],
+      "result_acceptances": [
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f3_numerics_result_accept_20261021T034128Z.json",
+          "review_sha256": "b83621ad99698efd66aac9cb09352c57a7a757d1d128a9b1c4d2bee4034ffada",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_numerics_diagnose_20261021T033633Z_a0c50aa4/report.json",
+              "sha256": "7449ff401dd9a7324242f52009082bfaa9b2c9a64bdee724ada516aa7be31cd2"
+            }
+          ]
+        },
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f4_oracle_checks_result_accept_20261021T040958Z.json",
+          "review_sha256": "9d90c41cffc44d57293326ecc05753b1d10cf3208cdabe1d9e99e27d4ffdb5b0",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_oracle_checks_20261021T040417Z_37ae9d09/report.json",
+              "sha256": "ef5075fe4942f97d2547b509d0796206eaed2aac5ac0ae44c55f2840ab6797c2"
+            }
+          ]
+        },
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f4_oracle_fit_audit_readiness_20261021T041534Z.json",
+          "review_sha256": "81364fe2d5513dc928de2ceb4058b37fc1c44a5b679c4dd12647273c754b2dc3",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_oracle_fit_20261021T041105Z_12d1f4b9/report.json",
+              "sha256": "2a229bc9ba74762b3065d3960d6f032beb611a78f90107b24806e83a30eba5f7"
+            }
+          ]
+        },
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f4_oracle_final_result_accept_20261021T042227Z.json",
+          "review_sha256": "a3ad5e83f7b4862c7af3823adc9a283b366c96faf38ee7de86d5b86bd93e0b69",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_oracle_fit_20261021T041105Z_12d1f4b9/report.json",
+              "sha256": "2a229bc9ba74762b3065d3960d6f032beb611a78f90107b24806e83a30eba5f7"
+            },
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_oracle_audit_20261021T041818Z_96cff7c9/report.json",
+              "sha256": "dc4a52fb91e3eda1c30d78983d87550060a09016d247bc7af8746506562c0d94"
+            }
+          ]
+        }
+      ],
+      "planned_request": {
+        "gpu_hours": 0,
+        "cpu_core_hours": 0.15
+      },
+      "registered_utc": "20261021T040123Z",
+      "material_review": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f4_oracle_material_accept_20261021T040112Z.md",
+      "material_review_sha256": "d9bfe9882a2d48b180613dedd8c8aa563a55f13ca199ea7ac0e7348ec0d0f630",
+      "prospective_protocol_revisions": [
+        {
+          "previous_sha256": "547ead44542de07c801940406dc25d37bb8d8771509062efc6d894c7b9c07f28",
+          "utc": "20261021T040416Z",
+          "reason": "whole-minute coordinator format; no submission occurred; scientific protocol unchanged",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f4_oracle_minute_format_delta_accept_20261021T040355Z.md",
+          "review_sha256": "84314ce6a02e2a605154e7cc8bae3bd66d25fb4c29f39f64ee0a11b945a0094e"
+        }
+      ],
+      "material_delta_review": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f4_oracle_minute_format_delta_accept_20261021T040355Z.md",
+      "material_delta_review_sha256": "84314ce6a02e2a605154e7cc8bae3bd66d25fb4c29f39f64ee0a11b945a0094e",
+      "completed_utc": "20261021T042351Z",
+      "result_disposition": "Audited TRAIN-only coefficient diagnostic; no further scalar fit prioritized; F3 failed gate unchanged",
+      "final_review": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f4_oracle_final_result_accept_20261021T042227Z.json"
+    },
+    {
+      "milestone": "portfolio_joint_reference_v2",
+      "state": "complete",
+      "hypothesis": "Reachable unordered sensor beliefs may retain joint correlations relevant to action-conditioned occupancy beyond small classical approximations",
+      "protocol_sha256": "536c8fed685aa9ff94d0c39ea62c87932c9a79d387f588061c4d638ebf8e32d2",
+      "permitted_tasks": [
+        "evaluate",
+        "audit"
+      ],
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_reference_evaluate_20261021T043238Z_b5c0888b/report.json",
+          "sha256": "81162ff26cbe4f5b5f435a0a15a40be21d4e67474695a43f8e5cd2e91205a168"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_reference_audit_20261021T043531Z_052173e3/report.json",
+          "sha256": "2646c90b1b112ea49962eb2eb291b2d5822217a697eb5cf3a95e333de9146d87"
+        }
+      ],
+      "result_acceptances": [
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/j3_evaluator_audit_readiness_20261021T043504Z.json",
+          "review_sha256": "4ee4cdf3cceeaa4dbeaf9e8143ec476e9ae738a26a1e0376d28b29bba83ea631",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_reference_evaluate_20261021T043238Z_b5c0888b/report.json",
+              "sha256": "81162ff26cbe4f5b5f435a0a15a40be21d4e67474695a43f8e5cd2e91205a168"
+            }
+          ]
+        },
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/j3_final_result_accept_20261021T043930Z.json",
+          "review_sha256": "6fdc04de4ba10e0721a0e0914cfc34093139cdc7bc446293cf8fc8e6e99ed6df",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_reference_evaluate_20261021T043238Z_b5c0888b/report.json",
+              "sha256": "81162ff26cbe4f5b5f435a0a15a40be21d4e67474695a43f8e5cd2e91205a168"
+            },
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_reference_audit_20261021T043531Z_052173e3/report.json",
+              "sha256": "2646c90b1b112ea49962eb2eb291b2d5822217a697eb5cf3a95e333de9146d87"
+            }
+          ]
+        }
+      ],
+      "planned_request": {
+        "gpu_hours": 0,
+        "cpu_core_hours": 0.06666666666666667
+      },
+      "registered_utc": "20261021T043238Z",
+      "material_review": "/home/euhid/qiwm_nibi/research_revision/reviews/j3_material_accept_20261021T043217Z.md",
+      "material_review_sha256": "3ad1029caf76f7b88a54a320887725c0d17830db73f5d72bff5f9445ea844bf4",
+      "completed_utc": "20261021T044134Z",
+      "final_review": "/home/euhid/qiwm_nibi/research_revision/reviews/j3_final_result_accept_20261021T043930Z.json",
+      "result_disposition": "Audited reference useful-target pass; no quantum model or operational compact filter tested"
+    },
+    {
+      "milestone": "portfolio_joint_compression_v2",
+      "state": "complete",
+      "hypothesis": "Does root2 constructive compression improve future occupancy TV over direct2 and strong Chow-Liu on all n4 development conditions?",
+      "protocol_sha256": "d14abda7fdf3714606bcb655bd2b31756a2df282479fbf440db4d06a6a9fd827",
+      "permitted_tasks": [
+        "evaluate",
+        "audit"
+      ],
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_reference_evaluate_20261021T043238Z_b5c0888b/report.json",
+          "sha256": "81162ff26cbe4f5b5f435a0a15a40be21d4e67474695a43f8e5cd2e91205a168"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_reference_audit_20261021T043531Z_052173e3/report.json",
+          "sha256": "2646c90b1b112ea49962eb2eb291b2d5822217a697eb5cf3a95e333de9146d87"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_compression_evaluate_20261021T045335Z_8850ee97/report.json",
+          "sha256": "fe42a549467e55eb4c9f9655a66b6b57f5a6fb780862dacdd149beb577683f80"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_compression_audit_20261021T050001Z_4958b094/report.json",
+          "sha256": "388ad139ac8794d6724b42daa019554fd85d370ff4185de5e8d2a232b4907dbf"
+        }
+      ],
+      "result_acceptances": [
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/j3_final_result_accept_20261021T043930Z.json",
+          "review_sha256": "6fdc04de4ba10e0721a0e0914cfc34093139cdc7bc446293cf8fc8e6e99ed6df",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_reference_evaluate_20261021T043238Z_b5c0888b/report.json",
+              "sha256": "81162ff26cbe4f5b5f435a0a15a40be21d4e67474695a43f8e5cd2e91205a168"
+            },
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_reference_audit_20261021T043531Z_052173e3/report.json",
+              "sha256": "2646c90b1b112ea49962eb2eb291b2d5822217a697eb5cf3a95e333de9146d87"
+            }
+          ]
+        },
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/j4_evaluator_audit_readiness_20261021T045938Z.json",
+          "review_sha256": "d3ebd82467beb0ba2082960baf104f27eba4feebc46da43addbc7ca68eac121d",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_compression_evaluate_20261021T045335Z_8850ee97/report.json",
+              "sha256": "fe42a549467e55eb4c9f9655a66b6b57f5a6fb780862dacdd149beb577683f80"
+            }
+          ]
+        },
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/j4_final_result_accept_20261021T050315Z.json",
+          "review_sha256": "b6da88444d78b3514982d749172fd5ced9a6e2708297ba4e8ec1d2da8521edd9",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_compression_evaluate_20261021T045335Z_8850ee97/report.json",
+              "sha256": "fe42a549467e55eb4c9f9655a66b6b57f5a6fb780862dacdd149beb577683f80"
+            },
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_compression_audit_20261021T050001Z_4958b094/report.json",
+              "sha256": "388ad139ac8794d6724b42daa019554fd85d370ff4185de5e8d2a232b4907dbf"
+            }
+          ]
+        }
+      ],
+      "planned_request": {
+        "gpu_hours": 0,
+        "cpu_core_hours": 0.06666666666666667
+      },
+      "registered_utc": "20261021T045334Z",
+      "material_review": "/home/euhid/qiwm_nibi/research_revision/reviews/j4_material_accept_20261021T044958Z.md",
+      "material_review_sha256": "5f82afa70c4ea2ed7fb888bede1021f4ca4e7491b0d0c5c32e5d401a4d1cf605",
+      "result_disposition": "numerically_validated_primary_comparison_failed",
+      "final_review": "/home/euhid/qiwm_nibi/research_revision/reviews/j4_final_result_accept_20261021T050315Z.json"
+    },
+    {
+      "milestone": "portfolio_joint_instrument_v2",
+      "state": "complete",
+      "hypothesis": "Do compact purified and nonnegative probability tensor action/count updates agree with independent dense reference on fixed owned-state fixtures within1e-10?",
+      "protocol_sha256": "0103d5102e57605028dec81f319590b97f1b3fba900015d294e0071fdbfc7582",
+      "permitted_tasks": [
+        "evaluate",
+        "audit"
+      ],
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_compression_evaluate_20261021T045335Z_8850ee97/report.json",
+          "sha256": "fe42a549467e55eb4c9f9655a66b6b57f5a6fb780862dacdd149beb577683f80"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_compression_audit_20261021T050001Z_4958b094/report.json",
+          "sha256": "388ad139ac8794d6724b42daa019554fd85d370ff4185de5e8d2a232b4907dbf"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_instrument_evaluate_20261021T051843Z_7b64af65/report.json",
+          "sha256": "04b51d97aee2acef4bb7d95c5abe7ddb55a496b2c2119a16c5008bc2d8dd227b"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_instrument_audit_20261021T052310Z_8f05ff27/report.json",
+          "sha256": "c408af31c750799816c90b215258c08a95439c60236639ab4d58d67aedb5d363"
+        }
+      ],
+      "result_acceptances": [
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/j4_final_result_accept_20261021T050315Z.json",
+          "review_sha256": "b6da88444d78b3514982d749172fd5ced9a6e2708297ba4e8ec1d2da8521edd9",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_compression_evaluate_20261021T045335Z_8850ee97/report.json",
+              "sha256": "fe42a549467e55eb4c9f9655a66b6b57f5a6fb780862dacdd149beb577683f80"
+            },
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_compression_audit_20261021T050001Z_4958b094/report.json",
+              "sha256": "388ad139ac8794d6724b42daa019554fd85d370ff4185de5e8d2a232b4907dbf"
+            }
+          ]
+        },
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/j5_evaluator_audit_readiness_20261021T052253Z.json",
+          "review_sha256": "cc09b5292ebd331aa8d849160263bc987fba2f2a641730b32c60320a4e7c8503",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_instrument_evaluate_20261021T051843Z_7b64af65/report.json",
+              "sha256": "04b51d97aee2acef4bb7d95c5abe7ddb55a496b2c2119a16c5008bc2d8dd227b"
+            }
+          ]
+        },
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/j5_final_result_accept_20261021T052647Z.json",
+          "review_sha256": "d66b8ea6f28be6c161151b246a97fcd571aa792fb4dea08c7313bc5139cc727d",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_instrument_evaluate_20261021T051843Z_7b64af65/report.json",
+              "sha256": "04b51d97aee2acef4bb7d95c5abe7ddb55a496b2c2119a16c5008bc2d8dd227b"
+            },
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_instrument_audit_20261021T052310Z_8f05ff27/report.json",
+              "sha256": "c408af31c750799816c90b215258c08a95439c60236639ab4d58d67aedb5d363"
+            }
+          ]
+        }
+      ],
+      "planned_request": {
+        "gpu_hours": 0,
+        "cpu_core_hours": 0.06666666666666667
+      },
+      "registered_utc": "20261021T051842Z",
+      "material_review": "/home/euhid/qiwm_nibi/research_revision/reviews/j5_material_accept_20261021T051827Z.md",
+      "material_review_sha256": "024b45b14a8f9c5d9d616fd068bb6bd38f47b70513648c64026fc7c58ec5d68d",
+      "result_disposition": "finite_exact_interface_validated_no_advantage_claim",
+      "final_review": "/home/euhid/qiwm_nibi/research_revision/reviews/j5_final_result_accept_20261021T052647Z.json"
+    },
+    {
+      "milestone": "portfolio_kraus_reduction_v2",
+      "state": "complete",
+      "hypothesis": "Does local per-label Gram refactorization preserve owned-state probabilities within1e-10, and what actual storage/readout/update costs remain?",
+      "protocol_sha256": "7778e25ec01ada1bfe55fd4b406ff416bc6e5630ee9c9cce0613ab20e6836ddf",
+      "permitted_tasks": [
+        "evaluate",
+        "audit"
+      ],
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_instrument_evaluate_20261021T051843Z_7b64af65/report.json",
+          "sha256": "04b51d97aee2acef4bb7d95c5abe7ddb55a496b2c2119a16c5008bc2d8dd227b"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_instrument_audit_20261021T052310Z_8f05ff27/report.json",
+          "sha256": "c408af31c750799816c90b215258c08a95439c60236639ab4d58d67aedb5d363"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_kraus_reduction_evaluate_20261021T053924Z_e0811635/report.json",
+          "sha256": "6b0151d3bd845e63b743dbb466baefbb18e377d57e446a4f45d9d3122861b20b"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_kraus_reduction_audit_20261021T054548Z_fd191d56/report.json",
+          "sha256": "325f6814beb87d2ad231bf62b414cbce654589ca8e6df8ecb147f17a9b4b4177"
+        }
+      ],
+      "result_acceptances": [
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/j5_final_result_accept_20261021T052647Z.json",
+          "review_sha256": "d66b8ea6f28be6c161151b246a97fcd571aa792fb4dea08c7313bc5139cc727d",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_instrument_evaluate_20261021T051843Z_7b64af65/report.json",
+              "sha256": "04b51d97aee2acef4bb7d95c5abe7ddb55a496b2c2119a16c5008bc2d8dd227b"
+            },
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_instrument_audit_20261021T052310Z_8f05ff27/report.json",
+              "sha256": "c408af31c750799816c90b215258c08a95439c60236639ab4d58d67aedb5d363"
+            }
+          ]
+        },
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/j6_evaluator_audit_readiness_20261021T054518Z.json",
+          "review_sha256": "5fafe24edacf8c733d2e3962d4306ebd3020f3f28cbc179b0adaca3b4c0ff5e7",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_kraus_reduction_evaluate_20261021T053924Z_e0811635/report.json",
+              "sha256": "6b0151d3bd845e63b743dbb466baefbb18e377d57e446a4f45d9d3122861b20b"
+            }
+          ]
+        },
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/j6_final_result_accept_20261021T054952Z.json",
+          "review_sha256": "91880df6e8f3d06aafdc2ef9f70633c7172ed6a2ff2c75aa26d79804af5cf3a6",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_kraus_reduction_evaluate_20261021T053924Z_e0811635/report.json",
+              "sha256": "6b0151d3bd845e63b743dbb466baefbb18e377d57e446a4f45d9d3122861b20b"
+            },
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_kraus_reduction_audit_20261021T054548Z_fd191d56/report.json",
+              "sha256": "325f6814beb87d2ad231bf62b414cbce654589ca8e6df8ecb147f17a9b4b4177"
+            }
+          ]
+        }
+      ],
+      "planned_request": {
+        "gpu_hours": 0,
+        "cpu_core_hours": 0.06666666666666667
+      },
+      "registered_utc": "20261021T053923Z",
+      "material_review": "/home/euhid/qiwm_nibi/research_revision/reviews/j6_material_accept_20261021T053858Z.md",
+      "material_review_sha256": "14496d795c40db52876065a27d4623f1bf034caa30813a28b1747081827ed6d8",
+      "result_disposition": "exact_observable_preservation_verified_no_classical_advantage",
+      "final_review": "/home/euhid/qiwm_nibi/research_revision/reviews/j6_final_result_accept_20261021T054952Z.json"
+    },
+    {
+      "milestone": "portfolio_recurrent_compression_v2",
+      "state": "complete",
+      "hypothesis": "Does fixed rank2 positive tensor recurrence improve n4 future occupancy TV over comparable-payload mixture filtering, with all states/costs audited?",
+      "protocol_sha256": "20d6a01028f9ee3b78725d197169162299850b534b57de656e08564f8bdb3fea",
+      "permitted_tasks": [
+        "profile",
+        "evaluate",
+        "audit",
+        "profile_retry1"
+      ],
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_kraus_reduction_evaluate_20261021T053924Z_e0811635/report.json",
+          "sha256": "6b0151d3bd845e63b743dbb466baefbb18e377d57e446a4f45d9d3122861b20b"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_kraus_reduction_audit_20261021T054548Z_fd191d56/report.json",
+          "sha256": "325f6814beb87d2ad231bf62b414cbce654589ca8e6df8ecb147f17a9b4b4177"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_recurrent_compression_profile_retry1_20261021T063546Z_ba20e8ff/report.json",
+          "sha256": "7b1c5dc549bacdce53a7690e984f6736b46dfbeb55a75ed6caaeaf16d1e39de8"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_recurrent_compression_evaluate_20261021T064541Z_b9be63c0/report.json",
+          "sha256": "5bedbdffdb791191674a02718a386f38e10a320c6cbae508bf0d2a209a403bbc"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_recurrent_compression_audit_20261021T065814Z_f00013b6/report.json",
+          "sha256": "8cd76f07275efde136b7e2c3452ca8eca0655e5faa7b8a2eaa1b28029e2b8923"
+        }
+      ],
+      "result_acceptances": [
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/j6_final_result_accept_20261021T054952Z.json",
+          "review_sha256": "91880df6e8f3d06aafdc2ef9f70633c7172ed6a2ff2c75aa26d79804af5cf3a6",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_kraus_reduction_evaluate_20261021T053924Z_e0811635/report.json",
+              "sha256": "6b0151d3bd845e63b743dbb466baefbb18e377d57e446a4f45d9d3122861b20b"
+            },
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_kraus_reduction_audit_20261021T054548Z_fd191d56/report.json",
+              "sha256": "325f6814beb87d2ad231bf62b414cbce654589ca8e6df8ecb147f17a9b4b4177"
+            }
+          ]
+        },
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/j7_profile_result_and_cost_revision_20261021T064215Z.json",
+          "review_sha256": "75ec3492e1b3c2319b86ec0c8266546e0bda932929028ccd489899459f84e64d",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_recurrent_compression_profile_retry1_20261021T063546Z_ba20e8ff/report.json",
+              "sha256": "7b1c5dc549bacdce53a7690e984f6736b46dfbeb55a75ed6caaeaf16d1e39de8"
+            }
+          ]
+        },
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/j7_producer_readiness_and_audit_summary_20261021T065647Z.json",
+          "review_sha256": "19dcb4a992cf7aa4f8584d58c938a59efc54cb7a23542ad967eb6b1936521889",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_recurrent_compression_evaluate_20261021T064541Z_b9be63c0/report.json",
+              "sha256": "5bedbdffdb791191674a02718a386f38e10a320c6cbae508bf0d2a209a403bbc"
+            }
+          ]
+        },
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/j7_final_result_accept_20261021T070827Z.json",
+          "review_sha256": "3c4ecd69de36563bcf867b882124a23c7431437691aaf46dca8f95691be2d450",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_recurrent_compression_evaluate_20261021T064541Z_b9be63c0/report.json",
+              "sha256": "5bedbdffdb791191674a02718a386f38e10a320c6cbae508bf0d2a209a403bbc"
+            },
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_recurrent_compression_audit_20261021T065814Z_f00013b6/report.json",
+              "sha256": "8cd76f07275efde136b7e2c3452ca8eca0655e5faa7b8a2eaa1b28029e2b8923"
+            }
+          ]
+        }
+      ],
+      "planned_request": {
+        "gpu_hours": 0,
+        "cpu_core_hours": 1.25
+      },
+      "registered_utc": "20261021T062838Z",
+      "material_review": "/home/euhid/qiwm_nibi/research_revision/reviews/j7_material_accept_20261021T062814Z.md",
+      "material_review_sha256": "c47c683c3dc55f1f1db4818276d8754eeb56c3e8afe4c897cb36e2625913082d",
+      "protocol_history": [
+        {
+          "sha256": "68084c85ecd9dfc776f07ece93f5e71bb774c797a17db93618ef4f6f7e67f8bb",
+          "archive": "/home/euhid/qiwm_nibi/research_revision/archive/j7_storage_revision_20261021T063402Z/PROTOCOL.md",
+          "reason": "Diagnosed storage guard failure, scientific criteria unchanged"
+        },
+        {
+          "sha256": "932e6e7530586de49a8986503f4cb426c3a3b8fcef951b8eb1157c06f18c9790",
+          "archive": "/home/euhid/qiwm_nibi/research_revision/archive/j7_cost_revision_20261021T064423Z/PROTOCOL.md",
+          "reason": "Complete profile resource rejection; reviewed prospective cost-only revision plus corrected interpretation"
+        }
+      ],
+      "resource_revision_review": "/home/euhid/qiwm_nibi/research_revision/reviews/j7_profile_result_and_cost_revision_20261021T064215Z.md",
+      "resource_revision_review_sha256": "462b6d8535ca69de68e448f0c60c45804bee5348e416a34fdc440011b02a907c",
+      "retry_plan": {
+        "task": "profile_retry1",
+        "original_job": "24729850",
+        "maximum_retries": 1,
+        "request_cpu_core_hours": 0.03333333333333333,
+        "reason": "reviewed storage-only revision; old guard unchanged"
+      },
+      "resource_plan": "/home/euhid/qiwm_nibi/research_revision/portfolio_v2/recurrent_compression/resource_plan.json",
+      "resource_plan_sha256": "b2cf7551099a3ee027c7ba803ae495032fe6d2c51094e16e0a78bf24290392e2",
+      "audit_allowance_protected_cpu_hours": 0.7333333333333333,
+      "resource_plan_history": [
+        {
+          "sha256": "cb272330b32c926a0802da8a2eae53af187eb53ff615b5f9b5949ca22a903896",
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_recurrent_compression_evaluate_20261021T064541Z_b9be63c0/resource_plan.json",
+          "reason": "Original evaluator execution plan preserved; reporting-only audit addendum"
+        }
+      ],
+      "result_disposition": "independently_validated_negative_primary",
+      "final_review": "/home/euhid/qiwm_nibi/research_revision/reviews/j7_final_result_accept_20261021T070827Z.json"
+    },
+    {
+      "milestone": "portfolio_representative_diagnostic_v2",
+      "state": "complete",
+      "hypothesis": "Does global root4 retain local predictive information better than savedLP2 and matched-input direct4, at declared payload caps?",
+      "protocol_sha256": "dca35d95130ee4dc11dc13913075abd30bf3781c8d54902ca993286041a67621",
+      "permitted_tasks": [
+        "profile",
+        "evaluate",
+        "audit"
+      ],
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_recurrent_compression_evaluate_20261021T064541Z_b9be63c0/report.json",
+          "sha256": "5bedbdffdb791191674a02718a386f38e10a320c6cbae508bf0d2a209a403bbc"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_recurrent_compression_audit_20261021T065814Z_f00013b6/report.json",
+          "sha256": "8cd76f07275efde136b7e2c3452ca8eca0655e5faa7b8a2eaa1b28029e2b8923"
+        }
+      ],
+      "result_acceptances": [
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/j7_final_result_accept_20261021T070827Z.json",
+          "review_sha256": "3c4ecd69de36563bcf867b882124a23c7431437691aaf46dca8f95691be2d450",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_recurrent_compression_evaluate_20261021T064541Z_b9be63c0/report.json",
+              "sha256": "5bedbdffdb791191674a02718a386f38e10a320c6cbae508bf0d2a209a403bbc"
+            },
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_recurrent_compression_audit_20261021T065814Z_f00013b6/report.json",
+              "sha256": "8cd76f07275efde136b7e2c3452ca8eca0655e5faa7b8a2eaa1b28029e2b8923"
+            }
+          ]
+        }
+      ],
+      "planned_request": {
+        "gpu_hours": 0,
+        "cpu_core_hours": 0.08333333333333333
+      },
+      "registered_utc": "20261021T073119Z",
+      "material_review": "/home/euhid/qiwm_nibi/research_revision/reviews/j8_material_accept_20261021T073104Z.md",
+      "material_review_sha256": "f560a06d9f9887fae8951168739ccc902727db69a59b95b857a8a272097602bf",
+      "result_disposition": "failed_profile_closed_without_scientific_validation",
+      "final_review": "/home/euhid/qiwm_nibi/research_revision/reviews/j8_final_failed_disposition_20261021T073808Z.json",
+      "final_review_sha256": "8399d49c65fca98d5a4a50ef1c4bc07e0c6333f1a0454abbdb5f7d0404193558"
+    },
+    {
+      "milestone": "portfolio_dynamic_reference_v2",
+      "state": "complete",
+      "hypothesis": "Does identity-coded joint prediction require more memory than the declared classical operating points?",
+      "protocol_sha256": "30b52acb8c5738af79470b3fb7b56ac4bba66ce83523d882d6c917f6dcb2b7f7",
+      "permitted_tasks": [
+        "profile",
+        "evaluate",
+        "audit"
+      ],
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_dynamic_reference_profile_20261021T080356Z_26d0ba2c/report.json",
+          "sha256": "222cbf2613b28834f792c9c6a26d90cf170155d73f92f8535a0f3ab63cf3c63a"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_dynamic_reference_evaluate_20261021T080757Z_717c99c6/report.json",
+          "sha256": "ae5fad286e868e1afc83cfd3ce36df03d327239ad597bf741977ccd456b1dcd7"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_dynamic_reference_audit_20261021T081109Z_3f7b27d2/report.json",
+          "sha256": "c9f3e5a91fca10ecf6de235926afb08d1b98a5da99ac6d7e142c8183e6358d72"
+        }
+      ],
+      "result_acceptances": [
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/j9_profile_result_accept_20261021T080739Z.json",
+          "review_sha256": "77a47d2cf8b8cd541ed0c151f28dda173227f23e027598f2f8ba291a90a8ad3b",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_dynamic_reference_profile_20261021T080356Z_26d0ba2c/report.json",
+              "sha256": "222cbf2613b28834f792c9c6a26d90cf170155d73f92f8535a0f3ab63cf3c63a"
+            }
+          ]
+        },
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/j9_evaluate_readiness_accept_20261021T081053Z.json",
+          "review_sha256": "437b8422b53f5a8a03574ef3da2b15d7b222886a5dc9933abfdc326d27f84a1d",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_dynamic_reference_evaluate_20261021T080757Z_717c99c6/report.json",
+              "sha256": "ae5fad286e868e1afc83cfd3ce36df03d327239ad597bf741977ccd456b1dcd7"
+            }
+          ]
+        },
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/j9_final_result_accept_20261021T081855Z.json",
+          "review_sha256": "c356b0d3bc29c9938a14169f40b1a4868d4f33748d34227cdae432fcdaa3e0ba",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_dynamic_reference_evaluate_20261021T080757Z_717c99c6/report.json",
+              "sha256": "ae5fad286e868e1afc83cfd3ce36df03d327239ad597bf741977ccd456b1dcd7"
+            },
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_dynamic_reference_audit_20261021T081109Z_3f7b27d2/report.json",
+              "sha256": "c9f3e5a91fca10ecf6de235926afb08d1b98a5da99ac6d7e142c8183e6358d72"
+            }
+          ]
+        }
+      ],
+      "planned_request": {
+        "gpu_hours": 0,
+        "cpu_core_hours": 0.2833333333333333
+      },
+      "registered_utc": "20261021T080354Z",
+      "material_review": "/home/euhid/qiwm_nibi/research_revision/reviews/j9_material_accept_20261021T080308Z.md",
+      "material_review_sha256": "b9031c926b8805112f03b5d4d4d7e64a46d1b1ec01918116f7d2052a613824ee",
+      "result_disposition": "validated_negative_regime_selection",
+      "final_review": "/home/euhid/qiwm_nibi/research_revision/reviews/j9_final_result_accept_20261021T081855Z.json",
+      "final_review_sha256": "c356b0d3bc29c9938a14169f40b1a4868d4f33748d34227cdae432fcdaa3e0ba"
+    },
+    {
+      "milestone": "portfolio_local_dynamics_v2",
+      "state": "audited_accepted",
+      "hypothesis": "Do learned edge generators improve controlled classical dynamics prediction at competitive measured cost?",
+      "protocol_sha256": "12f4e65e4a5b54ae83127854f32663a8cb8a798d56782c2862ebb67d172fdd6c",
+      "permitted_tasks": [
+        "checks",
+        "profile_cpu",
+        "fit_cpu",
+        "audit_cpu"
+      ],
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_local_dynamics_checks_20261021T103853Z_acfb7f79/report.json",
+          "sha256": "37a37b2d90768523981d44ab2963c564cb05178f29c1ee362dd92dfa5b904b4c"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_local_dynamics_profile_cpu_20261021T134424Z_9bea8758/report.json",
+          "sha256": "483c9748606aca7490aab120b5c06e7bee4a752718743df833057a203d8fe315"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_local_dynamics_fit_cpu_20261021T134808Z_e0bcb7e9/report.json",
+          "sha256": "bf7731604065e8ef419e222979dd1ac684e8edf2189354be0438ac1a462b44d5"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_local_dynamics_audit_cpu_20261021T140747Z_e200523e/report.json",
+          "sha256": "472d6d87019ed6355390a305461c96b251997ee0b5511a732ff83e2b253dc276"
+        }
+      ],
+      "result_acceptances": [
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/d1_checks_result_accept_20261021T104331Z.json",
+          "review_sha256": "12bb608a715ddd4ef352a5095126e6c4c8c3b18a4811613e22a1563fac1a766c",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_local_dynamics_checks_20261021T103853Z_acfb7f79/report.json",
+              "sha256": "37a37b2d90768523981d44ab2963c564cb05178f29c1ee362dd92dfa5b904b4c"
+            }
+          ]
+        },
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/d1_cpu_profile_result_accept_20261021T134754Z.json",
+          "review_sha256": "31077211459c18b1b8035ad6dac259580385306f58d953452ae9a6c12457d7ac",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_local_dynamics_profile_cpu_20261021T134424Z_9bea8758/report.json",
+              "sha256": "483c9748606aca7490aab120b5c06e7bee4a752718743df833057a203d8fe315"
+            }
+          ]
+        },
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/d1_full_fit_readiness_accept_20261021T140732Z.json",
+          "review_sha256": "dba039e04aa3cfbcc0e221f743b902e1001b95362a530513a7a0a4809eb7a736",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_local_dynamics_fit_cpu_20261021T134808Z_e0bcb7e9/report.json",
+              "sha256": "bf7731604065e8ef419e222979dd1ac684e8edf2189354be0438ac1a462b44d5"
+            }
+          ]
+        },
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/d1_final_result_accept_20261021T141153Z.json",
+          "review_sha256": "139b83919c924676458a8839128013b02b6bcb47a077a41d283e2f00ad787bd6",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_local_dynamics_fit_cpu_20261021T134808Z_e0bcb7e9/report.json",
+              "sha256": "bf7731604065e8ef419e222979dd1ac684e8edf2189354be0438ac1a462b44d5"
+            },
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_local_dynamics_audit_cpu_20261021T140747Z_e200523e/report.json",
+              "sha256": "472d6d87019ed6355390a305461c96b251997ee0b5511a732ff83e2b253dc276"
+            }
+          ]
+        }
+      ],
+      "planned_request": {
+        "gpu_hours": 0,
+        "cpu_core_hours": 1.2166666666666666
+      },
+      "registered_utc": "20261021T103811Z",
+      "material_review": "/home/euhid/qiwm_nibi/research_revision/reviews/d1_cpu_material_accept_20261021T104824Z.md",
+      "material_review_sha256": "ce4284f0bba1c942d31178bdee6a276190e0e22c31abb8f7778783896643e0d0",
+      "material_review_history": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/reviews/d1_material_accept_20261021T103759Z.md",
+          "sha256": "4ea328d1c4a2b85e0b0cd1c3a0f1fdacc4ad81a945f9985f0984aa4f90ce6190"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/reviews/d1_checks_exact_accept_20261021T103958Z.md",
+          "sha256": "bc185a8cbf2bc7e295d06ee3bc2f7ca680520dcc0e9c9b8ef3080319bf441040"
+        }
+      ],
+      "permitted_task_history": [
+        {
+          "tasks": [
+            "checks",
+            "profile",
+            "fit",
+            "audit"
+          ],
+          "reason": "GPUbaseDOWN before submission; supersededbyCPUonlypath",
+          "receipt": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_local_dynamics_profile_20261021T104404Z_0ee44d35/scheduler_preflight.json"
+        }
+      ],
+      "hardware_addendum": {
+        "path": "/home/euhid/qiwm_nibi/research_revision/portfolio_v2/local_dynamics_cpu/HARDWARE_ADDENDUM.md",
+        "sha256": "7abc29cb9f9f40d49b35413670db85123aac500ed5870611c59790e19eb31ae4"
+      },
+      "source_manifest": {
+        "path": "/home/euhid/qiwm_nibi/research_revision/portfolio_v2/local_dynamics_cpu/SOURCE_MANIFEST.json",
+        "sha256": "ad87b4e8d0873d281ad233de1535561ffd80f99f6fef4b8c8d2d5b05a463c69a"
+      },
+      "execution_status": "completed_audited_negative",
+      "next_action": "D1_closed_no_repeat; prospective_D2_task_contract_only",
+      "blocker_review": {
+        "path": "/home/euhid/qiwm_nibi/research_revision/reviews/d1_external_block_and_theory_accept_20261021T105043Z.md",
+        "sha256": "5891f05d1b1bf3c2b1d63adecd3777b2c8ebb8532b84eca7b08d796d77956d43"
+      },
+      "operational_review": {
+        "path": "/home/euhid/qiwm_nibi/research_revision/reviews/d1_operational_resume_addendum_20261021T105921Z.md",
+        "sha256": "5376a7021bc23b464b5213ca030281fd4b770f01de95c0fe25eefdf9774d3f7e"
+      },
+      "final_disposition": {
+        "verdict": "audited_negative",
+        "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/d1_final_result_accept_20261021T141153Z.json",
+        "review_sha256": "139b83919c924676458a8839128013b02b6bcb47a077a41d283e2f00ad787bd6",
+        "mechanism_gate": false,
+        "practical_gate": false,
+        "all_h0_pass": true,
+        "total_allocated_cpu_seconds": 1083,
+        "gpu_hours": 0,
+        "notes": "Finite recipe negative; no family rejection; no new numerical follow-up selected"
+      }
+    },
+    {
+      "milestone": "portfolio_multiscale_memory_v2",
+      "state": "frozen",
+      "hypothesis": "Does causal process-tree memory improve action-conditioned prediction with hidden timescales at competitive measured cost?",
+      "protocol_sha256": "09ef7392d3fab74a9adf335300c1e0c49ddaed8ff95ef245751bae0ba301ec4d",
+      "permitted_tasks": [
+        "checks",
+        "profile",
+        "fit",
+        "audit",
+        "profile_retry1"
+      ],
+      "prerequisite_reports": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_checks_20261023T092518Z_76deacae/report.json",
+          "sha256": "f0a675aa7f04fbd6b9177d3b96f32c0508e18ae54c7f2a6ca58b96f569c6768b"
+        }
+      ],
+      "result_acceptances": [
+        {
+          "verdict": "ACCEPT",
+          "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/d2_checks_result_accept_20261023T093259Z.json",
+          "review_sha256": "91e596e6e2cb3285dd847e908d4421755e6e90d4ad3033024d33788653864db6",
+          "reports": [
+            {
+              "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_checks_20261023T092518Z_76deacae/report.json",
+              "sha256": "f0a675aa7f04fbd6b9177d3b96f32c0508e18ae54c7f2a6ca58b96f569c6768b"
+            }
+          ]
+        }
+      ],
+      "planned_request": {
+        "gpu_hours": 2.083333333333,
+        "cpu_core_hours": 4.583333333333
+      },
+      "registered_utc": "20261021T150512Z",
+      "material_review": "/home/euhid/qiwm_nibi/research_revision/reviews/d2_profile_retry_material_accept_20261023T144426Z.md",
+      "material_review_sha256": "050d52b9879fce5e4f2252d174cbf3888b6735861f338973f99cc97fb4c57162",
+      "material_review_history": [
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/reviews/d2_checks_material_exact_accept_20261021T150351Z.md",
+          "sha256": "1532bd63fa2097c81b523dbdb6ed468cdf1c270586133aaec2d7533068b5392a"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/reviews/d2_remaining_material_accept_20261021T153535Z.json",
+          "sha256": "9569fd4d5816c015a186eed491fd01741f0af94c9488ce4c18e75470f699a186"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/reviews/d2_source_manifest_metadata_addendum_20261021T153820Z.json",
+          "sha256": "31867a647c96c6d42a40aac8eae53a9d4ba2bbba10094fd4215e7f3e02050c06"
+        },
+        {
+          "path": "/home/euhid/qiwm_nibi/research_revision/reviews/d2_remaining_material_accept_20261021T153535Z.md",
+          "sha256": "79c647af2699b552287d63d1f7ddcc06eefcade3c04c46b6aff4cdbb3a1f6a8e"
+        }
+      ],
+      "source_manifest_sha256": "cb4ee47fafc9181936723a98ad9dc495d615c57fc7253548046afcb4e2f84846",
+      "execution_status": "stopped_resource_admission_inconclusive",
+      "latest_eligibility_receipt": {
+        "path": "/home/euhid/qiwm_nibi/research_revision/portfolio_v2/multiscale_memory/RETRY_OPERATIONAL_RECHECK_20261023T144429Z.json",
+        "sha256": "875edd2b846b255b73a6d3335fad0d47f2a5826765c54544c40543d0495929ac"
+      },
+      "bounded_monitoring": {
+        "start_utc": "2026-10-21T15:54:46+00:00",
+        "end_utc": "2026-10-21T17:54:59.782275+00:00",
+        "receipt_count": 13,
+        "summary_path": "/home/euhid/qiwm_nibi/research_revision/portfolio_v2/multiscale_memory/MONITORING_CLOSURE_20261021T175459Z.json",
+        "status": "completed_routes_DOWN_no_submissions"
+      },
+      "recovery": {
+        "utc": "2026-10-23T07:03:16.523785+00:00",
+        "authority": "Current user recovery instruction: complete existing frozen D2 only; D1 closed; one replacement reviewer authorized if former reviewer inaccessible.",
+        "scheduler_receipt": {
+          "path": "/home/euhid/qiwm_nibi/research_revision/portfolio_v2/multiscale_memory/RECOVERY_SCHEDULER_20261023T065917Z.json",
+          "sha256": "e98111f4b90d89ae671d8b2948918da2e5b274005f9d7044cbf8b80e69c2c54c"
+        },
+        "evidence": {
+          "path": "/home/euhid/qiwm_nibi/research_revision/portfolio_v2/multiscale_memory/RECOVERY_EVIDENCE_20261023T070027Z.json",
+          "sha256": "62ce557bbb1fbfcb285854c2eb077fec854e45b36e1c61b75347447a45d1371f"
+        },
+        "current_partition_states": "unknown: socket permission failures",
+        "current_owned_queue": "unknown: socket permission failure",
+        "recent_scheduler_accounting": "unverified: database connectivity failure",
+        "recorded_active_jobs": [],
+        "submitted_in_recovery": false,
+        "scientific_state": "incomplete_before_numerical_correctness_and_task_admission",
+        "next_action": "restore permitted scheduler connectivity; verify eligibility, owned jobs, recent accounting and writable scratch before fresh checks package, exact review and coordinator"
+      },
+      "operational_resume": {
+        "utc": "20261023T092629Z",
+        "receipt": "/home/euhid/qiwm_nibi/research_revision/portfolio_v2/multiscale_memory/OPERATIONAL_RECHECK_20261023T092445Z.json",
+        "receipt_sha256": "bca67cf762b0bb3f265ecccd2976937eca9b4973b42f4fcd65d509c07d3af1d6",
+        "run": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_checks_20261023T092518Z_76deacae",
+        "prior_state_archive": "/home/euhid/qiwm_nibi/research_revision/archive/d2_execution_resume_20261023T092629Z"
+      },
+      "current_run": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_profile_retry1_20261023T144506Z_1c76324c",
+      "current_job_id": null,
+      "implementation_retry": {
+        "task": "profile_retry1",
+        "maximum_retry_count": 1,
+        "failed_job_id": "24851617",
+        "plan_review": {
+          "path": "/home/euhid/qiwm_nibi/research_revision/reviews/d2_profile_failure_correction_plan_accept_20261023T143703Z.json",
+          "sha256": "daf4eab58d26260581d4251251dc32aa42248daf19283fec8e6e97c108ec1327"
+        },
+        "material_review": {
+          "path": "/home/euhid/qiwm_nibi/research_revision/reviews/d2_profile_retry_material_accept_20261023T144426Z.json",
+          "sha256": "79d9def31249b2b2f0455019013c61c1f031dc44ed42296496d8635d3f2fcea4"
+        },
+        "submitted_job_id": "24862538",
+        "consumed": true,
+        "outcome": "completed_profile_resource_admission_refused"
+      },
+      "source_manifest_history": [
+        {
+          "sha256": "677eca36f88dbd0dffcf696ba27487b1008bd0dbfebe348e1e4f262fa17c4bcf",
+          "archive": "archive/d2_profile_schema_correction_20261023T143831Z/portfolio_v2/multiscale_memory/SOURCE_MANIFEST.json"
+        }
+      ],
+      "next_action": "No further submission under frozen protocol; preserve resource-bound inconclusive disposition",
+      "final_disposition": {
+        "utc": "2026-10-23T15:23:19.258795+00:00",
+        "verdict": "inconclusive_resource_boundary",
+        "review_path": "/home/euhid/qiwm_nibi/research_revision/reviews/d2_resource_stop_result_accept_20261023T152219Z.json",
+        "review_sha256": "2ffadb4974fd30e7042803e98ce85e8f1a63612f778dbca3d6ba932cb5935a33",
+        "resource_admission": false,
+        "scientific_comparison_completed": false,
+        "scientific_fits_completed": 0,
+        "scientific_output_audit_completed": false,
+        "fit_wall_seconds": 17580,
+        "audit_wall_seconds": 2040,
+        "job_ids": [
+          "24851291",
+          "24851617",
+          "24862538"
+        ],
+        "gpu_seconds": 128,
+        "cpu_core_seconds": 286
+      }
+    }
+  ],
+  "authorization_history": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/portfolio_v1/AUTHORIZATION.md",
+      "sha256": "4868ac294de099cf8355b0774591c686ab39f1363845a008b1183d48450b9b5b",
+      "superseded_utc": "2026-10-20T15:47:15.602942+00:00"
+    }
+  ]
+}

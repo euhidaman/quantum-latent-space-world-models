@@ -1,0 +1,36 @@
+# J2a recurrent compression — source and protocol review
+
+UTC: 2026-10-20T15:43:21.917981+00:00
+
+**Verdict: REVISE before freeze/submission.** Scientific question accepted; no numerical execution or submission acceptance. The design implements the strategy correction appropriately: known classical process, own-belief recurrence, exact oracle, nonlocal query, explicit dense workspace, no new assets and no F12 extension. Interpretation correction and theory-to-experiment map avoid family-level rejection and do not promise quantum advantage.
+
+## Exact reviewed source
+
+- PROTOCOL_DRAFT.md:5936ef5297f394acbbfbf90b431e935431811b6eed8cf2bd1b77dd894961e204
+- produce.py:3c497a94319d5fa68b70a39352d4187d279a96a983d3a86ec6ed6e3428030d30
+- audit.py:d6fad33b1d4eecb94e4a78bc47183b077919fe4622591477a7edb27662f7b12f
+- build.py:71de1192d73daeef7caf9e1ca2e96b153bb08d0eef01c858c86e8d9c9e3bbd4f
+
+All paths are under research_revision/portfolio_v2/compression/. This is code inspection, not numerical verification. AST-only checks do not establish runtime or correctness.
+
+## Sound inspected mechanisms
+
+The controlled XOR is an involution, so the producer's pullback p[perm] matches the stated probability mixture. Independent bit-noise passes commute; action precedes noise and sensors refer to the resulting state. Forecast origin t uses actions[t+1:t+5], includes h1/h4 and never reads future outcomes. Each approximation propagates its own previous posterior; particles propagate their own population and observed-step resampling leaves equal weights. Gap masks share each generated trajectory. Root-TT probability is squared reconstructed amplitude and normalized, while signed-TT probability is clipped and normalized. The scoring-only uniform mixture does not alter recurrence. The normalized-amplitude TV inequality is a valid conservative check. These observations support proceeding after the missing guards/tests below.
+
+## Required corrections
+
+1. **Exact coverage and input provenance.** Checking len(cases)==144 permits duplicate and missing cells. Require the exact Cartesian set (n,c,seed,episode,gap), unique artifact identities and exact per-case arm/array/key cardinalities. Regenerate the prior, actions, initial sampled state, transitions and sensor outcomes from declared seeds. Current paired trajectory hashes only prove two masks share saved bytes, not that those bytes follow the frozen process. Validate shapes, domains, ranges and stored prior. Independently verify all 72 underlying trajectories and paired masks.
+2. **Fail-closed finite checks.** Python max(previous, NaN) can retain previous and hide a failed comparison. Assert finiteness of every saved core, forecast, scalar metric, residual and timing before maxima/reductions. Validate counts/types and particle ranges. Use strict JSON serialization. A saved forecast containing NaNs must fail rather than disappear from max_replay.
+3. **Audit ownership/accounting bindings.** Builder records target allocation and accounting paths/hashes, but audit never reads or validates them. Runtime must verify both receipts, terminal own-job/account/route/resources/exit, exact target job/run/manifest binding and target source hashes. Builder must bind the ledger run_directory, not only match report job_id. Keep references inside authorized paths. Recheck immutable sources at completion. Apply the established prior-audit provenance pattern.
+4. **Actual advertised correctness fixtures.** checks() only tests the materialized n4 transition and full-rank reconstruction. Add the promised hidden-outcome/mask invariance and causal-prefix fixtures, with their failures recorded. Validate mass/positivity for declared coupling cases and particle/mean-field semantics. For TT, audit exact core shapes, maximum bonds, canonical column orthogonality and finite residuals. Include a bounded independently checked sequential-truncation fixture or equivalent algebraic test; merely recomputing a producer-reported residual does not verify the claimed truncation procedure. This need not entail rerunning every production SVD.
+5. **Resource and metric contract.** Protocol promises bit/parity error and separate process/compression costs, but current implementation reports neither bit/parity errors nor a propagation/compression timing split. Add these or prospectively narrow the protocol. Report TT/product coefficient bytes, actual dense native-posterior storage and retained history/output storage separately. Particle int64 live arrays versus uint16 artifact packing are already distinguished and should remain so. Overall RSS is shared-process peak, not isolated per-arm peak. Do not infer scalable storage/update from compressed coefficient counts when every step materializes 2^n states.
+6. **Audit runtime.** Independent transition currently loops in Python over every old state at every replay/forecast step. At n12 this creates well over 100 million indexed Python iterations across cases/arms; absence of SVD alone does not guarantee a cheaper audit. Use a vectorized independent scatter/tensor-axis implementation or justify measured cost before a 180-second request. Protocol also says no particle sampling in audit, but audit intentionally regenerates the full particle RNG stream. Correct the rationale to reflect this work; full replay is appropriate.
+7. **Failure preservation and bounded writes.** Producer checks() and audit provenance checks currently run before their try/finally handlers. Move them under report preservation. Assert a new, owned, empty authorized output directory and avoid overwriting artifacts. Add a conservative prewrite/actual-size guard consistent with the declared storage cap and quota check. Time checks should also bracket forecast/save phases; current per-step checks can allow a long tail without the intended diagnostic deadline. On failure retain partial evidence and do not silently omit cells.
+
+## Interpretation and decision prerequisites
+
+The task has 72 independent seeded trajectory instances and 144 paired-mask cases, not 144 independent trajectories. c=0 does not remove parity-induced posterior dependence. Current primary combines adjacent and one nonlocal pair; save both views and do not let their counts obscure failure on the nonlocal query. Common dynamics used for exact forecasting expose compressed-state error; they are not a scalable compressed forecast implementation.
+
+The prospective negligible-error threshold is acceptable as a diagnostic screen. Before any refinement follow-up, identify a concrete forecast-versus-whole-state discrepancy and freeze an equal-budget comparison in the same representation. J2a does not need predictive optimization itself. A negative compression result narrows a compressor/regime, not all positive tensor representations. Signed clipping and amplitude-gauge selection remain explicit approximation choices.
+
+Planned300+180 one-core seconds=.133333333 CPU core-hours; proposed inclusive .20 CPU-hour cap is arithmetically sufficient but is not a runtime measurement. All preparation/failure/retry/audit usage remains charged. No GPU or download is needed. Exact protocol, corrected code, registration/authorization binding and immutable manifest require a subsequent acceptance gate before submission.

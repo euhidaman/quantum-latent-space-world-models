@@ -1,0 +1,30 @@
+{
+  "utc": "2026-10-20T04:07:47.719949+00:00",
+  "verdict": "ACCEPT_FIRST_STAGE_CORE_TRAINING",
+  "files": {
+    "manifest.json": "016796813d49966774dde457af1ce4f815f3897a0c076a75a78e2ece4cd2b665",
+    "PROTOCOL.md": "f720329b6c0e6073f19465109266b1c36a1c42f088ffe0d49bb627e387a8a116",
+    "approved_routing.py": "99a321a67ae7445b08e6f515058da40eb3107ec2807950b53bea4e278d8a0833",
+    "budget_scopes.py": "0f6bb9be33fc874792af77033d8786e00ba102042512cf12244f107c8cb9ecfb",
+    "build_package.py": "436ee4eaaebafcd5ca1a4756a76b523b56c3bc1e0744a27567bd169538bd0c06",
+    "check_core.py": "8285b989bd6740a339cc79b97e2f5590462c318fbd3394d6e40abc39a9b3a6dd",
+    "config.json": "6e440cc545cf7ccca63f9a3ccbea4d67002a4da256dbe0aa445cdb02dd7c61d4",
+    "data_manifest.json": "2da95b2cb55035bb48ab08016098ed54144f4bdea4030c40f927161f16a63d0f",
+    "encoder_cache_report.json": "9ea6630ea35a212baf854e2b262aa95e28b00d2616853751d8952a09edbd157e",
+    "installed_client_evidence.json": "eb148cee0252ec45b383c6ae504327c3a78051c955599a29db862be9843d3523",
+    "interface_checks.py": "5cd1f60007e0778e993b5f29e8d7a1cd8f13b7aa895a17e29ad4dfd3811800a6",
+    "job.sh": "5534863d14d65f326219e85503f481084a7a4b1f80f972631f8ebe9e3f01ff2f",
+    "latent_core.py": "2bab171ea597a6e08bdb80413e9b0ad5391cae22b878c9cdc2d3791dc97b81a2",
+    "reconcile_pilot.py": "6f85161dbcd074e3280b5fd401b8b5827ef7590219096865348a9b691264db86",
+    "scheduler_preflight.py": "1399078929cc583845929eddbc90b51d36f3fb152e1ea56f7edcd76bcabf7446",
+    "submit_train.py": "6bbd6929fe621c6c9c5d8fc3b56aadf649c4906d1d4438fd3f73679fe12b912b",
+    "train_core.py": "dfbd19313f01067e614bc241d3d3323bb651b5a8a187b76603efb3fc02624920",
+    "verify_allocation.py": "7cdde7707386581cacfd687c1e4cb2d2989564e3aad4ff4f5170b608cf1d3f49",
+    "/home/euhid/qiwm_nibi/research_revision/runs/core_cpu_20261020T030138Z_eb33e980/report.json": "f83ea462487ae62e559d6cc55289317551b9466a5900c4603271c7289de57ec9",
+    "/home/euhid/qiwm_nibi/research_revision/runs/core_gpu_20261020T033643Z_a1976332/report.json": "d8249b90d05f25604c65584c2292446bf887a7f67b7224a51c690b57a82f8fc5",
+    "/scratch/euhid/qiwm_nibi/runs/aux_features_20261019T164918Z_47d4347f/features.pt": "5152a7fb9aa61e283824d62afc9fdeaca6df8030d694f0fb6ebd8a0d00d6e0b4",
+    "project/pilot_budget.json": "20969e441208a275969bc9a3e711b62c6294c556fca0f2b1bcf0a9ec399d33ad",
+    "project/archive/two_stage_authorization_20261020T040344Z/authorization.txt": "874d5ce08f4bbaf70fc9ae302363ec51066dc24eb12e15506a6d4cf263c2069c",
+    "project/ACTIVE_CONSTRAINTS.md": "dbf910cee6f119d66b7998e9faf0a07b2371024b13508e2fc85ad21de91d219c"
+  }
+}

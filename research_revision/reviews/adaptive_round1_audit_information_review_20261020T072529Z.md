@@ -1,0 +1,11 @@
+# Round1 pending-audit and action-information note review — ACCEPT (prospective scope)
+
+UTC: 2026-10-20T07:25:29.490193+00:00
+
+Reviewed working `adaptive_round1_v1/audit.py` SHA256 `396b78b3c930f70b59cd5d88031d5a86d660bc523243ad2b31e86e6e9188c371` and derived `adaptive_feasibility_v1/ACTION_INFORMATION_NOTE.md` SHA256 `210ee19903417c6be86ecff2ebde913905fc28449e447cfc3d7fa748a4cff1f5`. This is not an audit-job manifest acceptance or a result verdict. No experiment was executed by the reviewer.
+
+No new submission-blocking implementation concern found. Source replay, final/early snapshot replay, restored final model for intervention variants, exact window/trajectory metadata, matched seed streams and original prefix, saved metric reductions, and paired cold initial states address the prior corrections. Checked the original frozen evaluator: competence applies to recorded residual, while trained blind supplies the action-information comparison; the current audit follows that convention. Three equal-sized windows per trajectory make the recorded development window mean equal the required four-trajectory mean here. Do not generalize that equality to unequal window counts. Allocation report binding and completed/accounted producer prerequisites still require the exact later audit manifest.
+
+The derived population identity is correct: conditional-mean orthogonality eliminates the cross term under finite second moments and the same evaluation distribution. A finite fitted blind model beating a fitted action model does not contradict it and cannot show action irrelevance. An additional interpretation caveat is useful: zero Bayes-MSE gap implies equality of conditional means almost surely; it does not imply conditional independence or zero conditional mutual information. Actions may affect conditional variance or other higher moments while leaving the mean unchanged. The identity is not a quantum mechanism argument, a finite-sample guarantee, or a new empirical criterion.
+
+No later experimental question should be selected before audited Round1 results. The sole prioritized hypothesis remains fixed optimization duration on the unchanged paired classical models. No new cost is proposed by this review. Next review: prompt result/failure, otherwise by the previously recorded07:53:03UTC deadline if jobs remain active.

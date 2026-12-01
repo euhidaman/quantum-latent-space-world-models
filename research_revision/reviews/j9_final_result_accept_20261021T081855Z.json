@@ -1,0 +1,21 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-21T08:18:55.181602+00:00",
+  "milestone": "portfolio_dynamic_reference_v2",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_dynamic_reference_evaluate_20261021T080757Z_717c99c6/report.json",
+      "sha256": "ae5fad286e868e1afc83cfd3ce36df03d327239ad597bf741977ccd456b1dcd7"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_dynamic_reference_audit_20261021T081109Z_3f7b27d2/report.json",
+      "sha256": "c9f3e5a91fca10ecf6de235926afb08d1b98a5da99ac6d7e142c8183e6358d72"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/j9_final_result_accept_20261021T081855Z.md",
+  "review_sha256": "448f63a02b3311641412ff6fb74d8ec9fd2fddb528ab9cf7f5b68b4776116be1",
+  "scope": "Final validated evidence; ambiguity true, memory_need false, regime_admitted false. Close fixed J9; no new experiment authorization. No family-level rejection.",
+  "scientific_regime_admitted": false,
+  "accounted_cpu_seconds": 57,
+  "accounted_gpu_seconds": 0
+}

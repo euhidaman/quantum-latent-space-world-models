@@ -1,0 +1,13 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-21T03:25:01.547649+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_amortization_fit_20261020T185939Z_acadf798/report.json",
+      "sha256": "0d4604892740dd21817e3c3db984ec02726f46d1c60cb66134db9b045e92d539"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f3_producer_readiness_accept_20261021T032501Z.md",
+  "review_sha256": "71a06062e6a1c6af71a6d3023549bbadb0df9fb2bc6c9c2d9f34f2c80993a5d6",
+  "scope": "Producer integrity/accounting and readiness for independent audit only; C1/C2 unaccepted pending audit."
+}

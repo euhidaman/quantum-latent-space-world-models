@@ -1,0 +1,13 @@
+# Approximate channel normalization: derived audit contract
+
+20October2026. Mathematical derivations, pending independent review; no numerical experiment or claim about reproduced published code. Motivated by the NS-RIS primary-source note in literature/source_notes.md.
+
+For Kraus blocks K_yq define C=sum_yq K_yq†K_yq. For any PSD trace-one rho, total proposed outcome mass is tr(C rho). If ||C−I||op<=epsilon, then its deviation from1 is bounded byepsilon. This follows from |tr((C−I)rho)|<=||C−I||op||rho||1. It is a sufficient uniform condition; checking only a few visited states is weaker.
+
+A CP map with (1−epsilon)I<=C<=(1+epsilon)I multiplies the trace of any PSD input by a factor in[1−epsilon,1+epsilon]. By induction, a lengthT composition of maps obeying the same bound has total sequence mass between(1−epsilon)^T and(1+epsilon)^T, for0<=epsilon<1. Thus small per-step feasibility defects can accumulate. This bound concerns total mass, not an accuracy or likelihood-regret guarantee.
+
+Normalizing each posterior rho after the selected observation does not fix the unnormalized probabilities assigned to alternatives. Dividing all outcome masses by tr(Crho) gives valid conditional categorical probabilities, but generally changes the original linear-instrument model. Its missing-observation map is sum K rho K† /tr(Crho), generally nonlinear inrho; silently calling it the same trace-preserving HQMM is incorrect.
+
+When C is positive definite, corrected blocks Ktilde_yq=K_yq C^(−1/2) obey sum Ktilde†Ktilde=I exactly in mathematical arithmetic. Positivity of each outcome map follows from its Kraus form. Finite precision requires measured residuals and an explicit lower-eigenvalue/rank check. This is an established polar normalization, not novel mathematics. For stackedm×d blocks, Gram formation isO(md²), eigensolveO(d³), multiplying correctionO(md²); memory includes the full stack andd²Gram. Rank deficiency cannot be repaired by pretending an epsilon-shift gives exact completeness.
+
+Prospective learning comparison, if scientifically selected: preserve the same objective/data/model and compare accurate polar/QR feasibility with an approximate direction followed by accurate feasibility correction. Match or report actual gradient/forward work and runtime, not onlyupdatecount. Save maximum completeness residual, summed-outcome mass errors, minimum state eigenvalue and likelihood normalization. Initial correctness should include arbitrary PSD states and sequence-mass tests. This is a distinct learning-algorithm question, not an extension of closedF12. No run authorized by this note alone; a concrete task, frozen package, reviewer gate and resource reservation remain necessary.

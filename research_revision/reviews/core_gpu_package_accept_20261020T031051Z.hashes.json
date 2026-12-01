@@ -1,0 +1,42 @@
+{
+  "utc": "2026-10-20T03:10:51.601591+00:00",
+  "verdict": "ACCEPT_GPU_PACKAGE",
+  "files": {
+    "manifest.json": "aeffc3da976e0397c9bf3d683b062fa99f052224343a8351d9307147986c0002",
+    "PROTOCOL.md": "1c87881ef52150155b2b2d740e5eca184cfcb92b96359505c25bb70ed4ecea9e",
+    "approved_routing.py": "99a321a67ae7445b08e6f515058da40eb3107ec2807950b53bea4e278d8a0833",
+    "budget_scopes.py": "0f6bb9be33fc874792af77033d8786e00ba102042512cf12244f107c8cb9ecfb",
+    "build_package.py": "c4ab533469d16048e83161d74fbbf2205caaf692f42a74956ab996ce13af246d",
+    "check_core.py": "8285b989bd6740a339cc79b97e2f5590462c318fbd3394d6e40abc39a9b3a6dd",
+    "config.json": "af9d6a007146f4c90f617e0a0c43bbd91c23f167d5cb73e49a60baf38eaae2d4",
+    "design_manifest.json": "ba40e5fa9f1145faa8fcf580470ade7bb7ea6b35c60cbeec92dff40669219f4b",
+    "encoder_cache_report.json": "9ea6630ea35a212baf854e2b262aa95e28b00d2616853751d8952a09edbd157e",
+    "job.sh": "0d5862a2fa37af06fe85d2db718710c81a02df6f8147ef07c451366d6e713845",
+    "latent_core.py": "2bab171ea597a6e08bdb80413e9b0ad5391cae22b878c9cdc2d3791dc97b81a2",
+    "profile_core.py": "20d9348563ba89bc8fb87be850cf788ad35154a3aea4d57a6b56fb368c4e30bc",
+    "reconcile_pilot.py": "6f85161dbcd074e3280b5fd401b8b5827ef7590219096865348a9b691264db86",
+    "scheduler_preflight.py": "1399078929cc583845929eddbc90b51d36f3fb152e1ea56f7edcd76bcabf7446",
+    "submit_core_profile.py": "772697ac97699d732f36a4db651aa340ab08184926ed62e1fe9787650f65f4d6",
+    "test_budget_scopes.py": "d078b4d125bf1809e088c34fd2b30394c506add1d3d1af4d74c0c4d6f2ab141c",
+    "verify_allocation.py": "36c700dfe40e504a740b33dc7596d8c8f4eb0ce0ee2a5dca31f3e1a9b4df6535",
+    "/home/euhid/qiwm_nibi/research_revision/runs/core_cpu_20261020T030138Z_eb33e980/report.json": "f83ea462487ae62e559d6cc55289317551b9466a5900c4603271c7289de57ec9",
+    "/scratch/euhid/qiwm_nibi/runs/core_cpu_20261020T030138Z_eb33e980/bundle.pt": "01e512bccfc65f01ee3de73cc705158fe74354ff280309a65263f297e0076525",
+    "/scratch/euhid/qiwm_nibi/runs/core_cpu_20261020T030138Z_eb33e980/cpu_references.pt": "2c151a71c1ab9b1aaa85a7170ab9b02004d5d81032deeb766ad49223aee98e52",
+    "project/pilot_budget.json": "39c6318767a2c0294a03210c744a0d5c46248ae9a64da22623ba4b6cd866c054"
+  },
+  "unchanged_from_accepted_cpu": [
+    "PROTOCOL.md",
+    "approved_routing.py",
+    "budget_scopes.py",
+    "build_package.py",
+    "check_core.py",
+    "config.json",
+    "design_manifest.json",
+    "encoder_cache_report.json",
+    "latent_core.py",
+    "reconcile_pilot.py",
+    "scheduler_preflight.py",
+    "submit_core_profile.py",
+    "test_budget_scopes.py"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_head_audit_20261020T065958Z_cb93748d",
+  "manifest_sha256": "e06f921622cf9c608b3f4e3033a9e744c2cae985ec248619336189248171db10",
+  "utc": "2026-10-20T07:01:32.999391+00:00",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/adaptive_head_audit_accept_20261020T070132Z.md",
+  "review_sha256": "b095ac83775308675ba0a438493fa136db45d4a69b8ab05fa448957ed5744c92",
+  "scope": "dependent CPU audit only; no adaptive followup round"
+}

@@ -1,0 +1,21 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-21T03:25:01.547649+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_amortization_audit_20261021T032008Z_3e545239",
+  "manifest_sha256": "0f91e7f264c097a884245dff80ea1885a04e640d11d30b0517f3589c9dad069b",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f3_audit_package_accept_20261021T032501Z.md",
+  "review_sha256": "47f377a926cfd65937a3f9a4515eadf5164948744720d50bac5257961e4bbe80",
+  "scope": "Exact independent CPU output audit only; scientific final result acceptance remains pending.",
+  "milestone": "portfolio_fourier_amortization_v2",
+  "task": "audit",
+  "protocol_sha256": "b247a8c367e7d9ec69df3927ce7f945ef98ac447b6b0840e4282793beeb32ae5",
+  "authorization_sha256": "f30d81fb6b71e1218ca2c69a3dd1485fc8d79f87907ce929e0667722ef74e8d5",
+  "request": {
+    "account": "rrg-lajoiepy_cpu",
+    "partition": "cpubase_bycore_b1",
+    "cpus": 1,
+    "gpus": 0,
+    "wall_seconds": 180,
+    "memory_gib": 4
+  }
+}

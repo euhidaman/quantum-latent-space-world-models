@@ -1,0 +1,25 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T07:43:51.237261+00:00",
+  "scope": "Round1 validated negative evidence; original CPU parity and all scientific gates remain failed; no new job acceptance",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r1_recorded_retry1_20261020T072145Z_7b6117d1/report.json",
+      "sha256": "bcd71c8a0294a615e4e863a799b51209a5210644b2bde7d2b984d13c790f441c"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r1_blind_retry1_20261020T072146Z_8bcdfc9d/report.json",
+      "sha256": "5d8211d5f15615e1ec5251ea444666f22240c645ca99a53f978027e5c7ac45de"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r1_audit_gpu_20261020T073621Z_d1269979/report.json",
+      "sha256": "d88e4e0a621cc071e4bf967d5ddaf88e2c47ce0d452512ce26f9eb9bfb9ebb79"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/adaptive_round1_final_result_accept_20261020T074351Z.md",
+  "review_sha256": "029f6c8c262b4681622f324de346ef6e061451a3c641efcdd912866b873e2704",
+  "limitations": {
+    "original_cpu_parity_pass": false,
+    "scientific_gates_pass": false
+  }
+}

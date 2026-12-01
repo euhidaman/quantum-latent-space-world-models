@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T08:21:20.448802+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r3_extract_20261020T081747Z_2ff332c3",
+  "manifest_sha256": "0cce1c3c76fcd52b18c22950d4bcc7c0c4e35391b397e571b1d3598f1d26236e",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/adaptive_round3_extract_accept_20261020T082120Z.md",
+  "review_sha256": "728ebf51f9344853715a100f0f7a7925ea939a0abf3947e2ec41af152f5225e3",
+  "scope": "One final-round CPU extractor only; dependent audit requires separate exact acceptance."
+}

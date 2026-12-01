@@ -1,0 +1,7 @@
+{
+  "utc": "2026-10-20T13:05:46.129414+00:00",
+  "job_id": "24655284",
+  "returncode": 0,
+  "stdout": "24655284|PENDING|Priority|2026-10-20T13:05:47|2|8G|gres/gpu:h100:1\n",
+  "stderr": ""
+}

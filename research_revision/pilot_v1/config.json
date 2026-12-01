@@ -1,0 +1,34 @@
+{
+  "version": "stage-c1-v1",
+  "arms": [
+    "psc",
+    "tt"
+  ],
+  "seeds": [
+    17,
+    29
+  ],
+  "steps": 200,
+  "batch_size": 4,
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "weight_decay": 0,
+  "hidden": 32,
+  "feature_dim": 384,
+  "nll_floor": 1e-08,
+  "feature_weight": 1.0,
+  "observation_weight": 0.1,
+  "gradient_clip_norm": 1.0,
+  "checkpoint_selection": "final step200 only; no validation selection",
+  "candidate_beta": 0.1,
+  "evaluation": "all36 training/12 validation windows; average horizons and windows within trajectory then describe4 validation trajectory means and2 seed means; no significance/generalization claim",
+  "numerical_acceptance": {
+    "finite": true,
+    "probability_sum_atol": 1e-05,
+    "repeat_atol": 1e-06,
+    "last_action_prefix_atol": 1e-06,
+    "gradient_each_tensor_finite": true
+  },
+  "performance_threshold": "none; negative/inconclusive effects preserved; lowerloss not success criterion",
+  "training_stream": "CPU torch.Generator seed10000+seed; randperm cycles train36, batches4; same indices each arm"
+}

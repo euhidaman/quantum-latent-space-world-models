@@ -1,0 +1,27 @@
+{
+  "version": "core-train-v1",
+  "arms": [
+    "purified",
+    "orthogonal"
+  ],
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "steps": 500,
+  "batch_size": 4,
+  "learning_rate": 0.001,
+  "weight_decay": 0,
+  "gradient_clip_norm": 1.0,
+  "horizon": 3,
+  "stream_seed_offset": 10000,
+  "evaluation_modes": [
+    "recorded",
+    "physical_zero",
+    "time_reversed",
+    "static"
+  ],
+  "checkpoint_selection": "initial and final500 only; no validation selection",
+  "stop": "nonfinite/shape/leakage/hash/checkpoint/causality failure stops entire job; time limit preserves incomplete output; no score-based stop"
+}

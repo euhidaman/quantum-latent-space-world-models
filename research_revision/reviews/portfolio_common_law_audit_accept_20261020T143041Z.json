@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T14:30:41.312643+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_common_law_audit_20261020T142947Z_272f57f0",
+  "manifest_sha256": "c25e4599bc86e64e8bd54eb782db9a215fb2f3ed4307e2de9fe62187aa2d3ade",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_common_law_audit_accept_20261020T143041Z.md",
+  "review_sha256": "b9e38233d1a607ddaf2c2efaa5561c5e02d5927e03dfb39ce4fc3b5e38f81cc6",
+  "scope": "Exact F10 dependent no-fitting CPU audit only; final result and any downstream learning separately reviewed."
+}

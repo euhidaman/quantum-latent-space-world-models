@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T16:34:03.043796+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_tree_control_produce_20261020T163316Z_ad1e3841",
+  "manifest_sha256": "adfea11320580dca094e9df2cb797ecd886157f3cd7b8965f6bf8f2a4649efb1",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2c_producer_accept_20261020T163403Z.md",
+  "review_sha256": "da1e5967ec226746f863bef31dac216d9630c9a495755e542ef46c6f3ed79d5b",
+  "scope": "One J2c CPU producer subject to fresh scheduler and atomic budget admission"
+}

@@ -1,0 +1,30 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-23T07:04:57.620831+00:00",
+  "reviewer": "/root/d2_reviewer",
+  "scope": "Recovery disposition and integrity/accounting metadata only; no executable-package or numerical-result acceptance",
+  "execution_disposition": "blocked_current_scheduler_connectivity_permission; current live scheduler states unknown",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/d2_recovery_disposition_accept_20261023T070457Z.md",
+  "review_sha256": "ef2c2f161c48dda220ca243fe0ecfc47d4727803b0a3cd71f66ae4553680e52a",
+  "bound_files_sha256": {
+    "/home/euhid/qiwm_nibi/research_revision/STATUS.md": "35bb2b0069de5299ef59f6ef20f8ac82fe047adeae435121590dbdc18155c539",
+    "/home/euhid/qiwm_nibi/research_revision/RESULTS.md": "2c73feb06a407791aeab4e2648bfd011ca38050a98ab8f43d21e704f4fb015c9",
+    "/home/euhid/qiwm_nibi/research_revision/CLAIM_EVIDENCE.md": "66b8c91ca99b4cd6379a0c5993d607b5f3c816f0555195ddc622a72595522220",
+    "/home/euhid/qiwm_nibi/research_revision/research-state.yaml": "fc578d91b928c627a61e98c4e88d5e6ea664870102643982679e6b0b13f0d282",
+    "/home/euhid/qiwm_nibi/research_revision/D2_RESUMABLE_HANDOFF.md": "d7f31fb6b0ab50d228a65e47d1652a746b5414beede1434dd43616173cba3d33",
+    "/home/euhid/qiwm_nibi/research_revision/NEXT_ACTIONS.md": "475783489d09dfd6ce24d41c021c00520b13dad63ecdb8c1c172a5604839c55f",
+    "/home/euhid/qiwm_nibi/research_revision/ACTIVE_CONSTRAINTS.md": "2d3a51bbea92d0414e6ecb71ae98f9ed13ca6429f56eb9904e78d48f9b0846c2",
+    "/home/euhid/qiwm_nibi/research_revision/DIRECTION_PORTFOLIO.md": "00c2c00eef921acd2539fb7f594b2a57e1caf0f0af6c5cbe4cf8aa09e835d654",
+    "/home/euhid/qiwm_nibi/research_revision/portfolio_v2/multiscale_memory/REPORT.md": "a6c27697c5963893afbd5e20af3e1e6d11d0847611923afcd73c751c4133284c",
+    "/home/euhid/qiwm_nibi/research_revision/pilot_budget.json": "e849232821a9ac65841f63acb9411e0390b402055293982eed84cc7f543d0f11",
+    "/home/euhid/qiwm_nibi/research_revision/portfolio_v1/experiment_registry.json": "bb94026b579d664020192e33ae924225fda7139c0540e809608070db3dbba959",
+    "/home/euhid/qiwm_nibi/research_revision/portfolio_v2/multiscale_memory/RECOVERY_EVIDENCE_20261023T070027Z.json": "62ce557bbb1fbfcb285854c2eb077fec854e45b36e1c61b75347447a45d1371f",
+    "/home/euhid/qiwm_nibi/research_revision/portfolio_v2/multiscale_memory/RECOVERY_SCHEDULER_20261023T065917Z.json": "e98111f4b90d89ae671d8b2948918da2e5b274005f9d7044cbf8b80e69c2c54c",
+    "/home/euhid/qiwm_nibi/research_revision/portfolio_v2/multiscale_memory/SOURCE_MANIFEST.json": "677eca36f88dbd0dffcf696ba27487b1008bd0dbfebe348e1e4f262fa17c4bcf",
+    "/home/euhid/qiwm_nibi/research_revision/portfolio_v2/multiscale_memory/PROTOCOL.md": "09ef7392d3fab74a9adf335300c1e0c49ddaed8ff95ef245751bae0ba301ec4d"
+  },
+  "scientific_completion": false,
+  "submission_accepted": false,
+  "numerical_success": false,
+  "recorded_budget_unchanged": true
+}

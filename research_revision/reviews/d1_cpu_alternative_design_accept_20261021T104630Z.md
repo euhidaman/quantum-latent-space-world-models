@@ -1,0 +1,19 @@
+# ACCEPT — prospective CPU resource alternative, subject to material/exact gates
+
+UTC 2026-10-21T10:46:30.616848+00:00. Scope: design and authority/resource assessment only; no new executable accepted.
+
+The recorded approved GPU base partition is DOWN, preflight selected no route and made no submission. Receipt SHA 223eff5eacd87c01ced4a898c680428f377b965f3ef724817e66077e7b029303. A genuinely CPU-only implementation on the already approved CPU account/partition is permitted work within standing cumulative CPU authority. It does not bypass GPU eligibility, request another GPU route, or manipulate queue priority. Preserve the original GPU package and blocked preflight as unsubmitted; no GPU usage or failed-compute accounting should be invented.
+
+The same scientific comparison can run entirely on CPU: all four arms, both learning rates, three final seeds,57,344updates, fixed splits/streams/objective/checkpoints/readouts and unchanged independent numerical thresholds. No trained D1 GPU result exists to mix or select between. CPU floating-point kernels may change learned trajectories/selected calibration LR; this is an explicit platform revision, not guaranteed GPU trajectory equivalence. Conduct every comparison on the same CPU recipe and report CPU hardware/thread/library metadata. Compare neither timing nor learned outcomes to hypothetical GPU results. Actual one-core allocated seconds remain charged to global/stage CPU budgets.
+
+At the proposed maxima,27seconds already spent +180CPUprofile +3600CPUfit +600CPUaudit =4407CPU seconds =1.22417CPUh, within2.75stage and current9.63333global remaining with closure preserved. This calculation is affordability, not a runtime prediction. Profile all arm updates, full evaluations, checkpoint I/O and complete audit overhead; retain the frozen conservative extrapolation, whole-minute requests, full programme and separate audit protection. Admit only if measured full fit<=3600s/audit<=600s and declared memory/output bounds. Do not silently shorten training, add threads or escalate these limits if admission fails.
+
+## Required provenance and implementation before execution
+
+- Archive original protocol/registry bindings; add an explicit CPU platform/resource addendum under the SAME milestone and unchanged global/stage ceilings. Bind passed CPU checks report and accepted review; retain all original historical tasks/results.
+- Use distinct profile_cpu/fit_cpu/audit_cpu task identities and immutable packages; parent updates permitted tasks through the same locked coordinator. No original prepared GPU submission remains eligible in parallel with the selected CPU path.
+- Keep model/data/learning/independent/evidence/metrics bytes pinned. Review device-selection wrappers, CPU allocation/route checks, CUDA visibility mask, conditional synchronization/peak-memory/RNG handling, device conversion of checkpoints, target task/provenance mappings, builder workload arithmetic and postwork hashes. Do not fabricate CUDA RNG or GPU timing evidence.
+- CPU profile must measure the complete chosen CPU execution path, including startup/optimizer setup and final serialization; no CUDA timing reused as CPU estimate. Preserve deterministic FP32 training and original NumPy audit tolerances. CPU checks establish algebra, not future trained-checkpoint parity.
+- Fresh approved CPU eligibility/test-only estimates, full reservation and exact reviewer package acceptance remain required before each submission. No numerical work is approved on the login node by this review.
+
+One next action: prepare the narrow CPU-wrapper/source diff and immutable CPU profile for review. This preserves the already selected learned-interaction question without expanding its scientific recipe or treating unavailable GPU capacity as broader routing permission.

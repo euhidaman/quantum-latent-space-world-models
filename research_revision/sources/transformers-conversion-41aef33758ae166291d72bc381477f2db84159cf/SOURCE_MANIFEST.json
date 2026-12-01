@@ -1,0 +1,24 @@
+{
+  "repository": "https://github.com/huggingface/transformers",
+  "commit": "41aef33758ae166291d72bc381477f2db84159cf",
+  "tag": "v4.32.0",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "77fd4710def9ec3c0f6225800e0235f15a425abd4a8b03559127fcd782612049",
+      "bytes": 11418
+    },
+    {
+      "path": "src/transformers/models/dinov2/convert_dinov2_to_hf.py",
+      "sha256": "5c5c5c676aeed5b1b1cdb91a060ba3c5c1fba0b261dd65d4f9b3d88f539b2e22",
+      "bytes": 9734
+    },
+    {
+      "path": "src/transformers/models/dinov2/modeling_dinov2.py",
+      "sha256": "2e994f37c1cd53d887090ec59b898c3d02031f2bc6b18efbfa342a956263538b",
+      "bytes": 32430
+    }
+  ],
+  "license": "Apache-2.0",
+  "execution": "inspection only; conversion script has network calls and will not be executed"
+}

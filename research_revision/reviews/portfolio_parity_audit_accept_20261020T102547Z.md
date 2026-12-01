@@ -1,0 +1,9 @@
+# F3 dependent parity audit — ACCEPT
+
+UTC:2026-10-20T10:25:47.990609+00:00
+
+Run `/home/euhid/qiwm_nibi/research_revision/runs/portfolio_parity_audit_20261020T102503Z_a7f7aada`,manifest `6c75f61a4f725196c659e4988b4d3569ac59299d284f3278a28ff33853877543`;all12sourcehashesmatched. Diagnostic unchangedc06cb003bde0ebcbc9712e0a27f65d9d9e6063fbf17bcbad3930bf48de31a97c. Producerreport3e9a6f190573676401e8ffe2422ea79f79e58ac00f47d7727f812180afb85d2c,manifest69451e025039cc74c755061c4eda5dbb18300ef5284f4dcaf4709b84e1190472,allocation/accounting hashes matched;producerparitypredictionhash independently matched. Job24654887recordedCOMPLETED7CPU-seconds;no producer rerunneeded.
+
+ACCEPT one60s1CPU8GiBdependentaudit=.016666667CPUh,0GPU,withinexisting.05CPUcap/globalbudget. Freshpreflight/reservation/onesubmissionrequired. Emptyoutputdirectoryverified. Audit reconstructs4stateuniform-within-parityfilter andentropy-based KLcomponents,comparesall12model/seedresults andstoredparityprediction at1e-9,chainresidual1e-12,retainscausal/masked/fixturechecks. Produceridentity/manifest/terminalaccountingbound. No fitting/encoder/modelreexecution/newdata.
+
+Provisionalproducer findings distinguishcontrasts: paritycomponent~93.3%ofHQMM-Classical9gap versus~5.4%ofHQMM-GRUgap. These are predictiveerror decompositions,notcausalmechanism fractions. HQMMseed17failsparity-similarityscreen while29/43pass; do notstateallHQMMbehaviorisparity-only. Finalquantification and nextdecision awaitaudit. F2classicalcompetence remainsfailed regardless. Highestnextaction is completingthisaudit; noapprovednewlearningexperimenthere. Nextreviewpromptresult/failure,otherwisewithin30minutesactive.

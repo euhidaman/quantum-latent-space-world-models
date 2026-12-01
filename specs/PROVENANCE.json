@@ -1,0 +1,29 @@
+{
+  "purpose": "Read-only research specifications for a separate NEW implementation; no Fir outcomes or implementation code copied. No network access used.",
+  "files": [
+    {
+      "file": "specs/05_mathematical_formulation.md",
+      "source": "local migration Git bundle, outputs/05_mathematical_formulation.md",
+      "commit": "a613f0dc8d4d668cd53c3cabb2b9fc254dee95ed",
+      "sha256": "fe5c80b78ff00986a53acabc8f86058976a6a464f4678399a4909d2541c0cbe0"
+    },
+    {
+      "file": "specs/08_stage0_falsification_protocols.md",
+      "source": "local migration Git bundle, outputs/08_stage0_falsification_protocols.md",
+      "commit": "a613f0dc8d4d668cd53c3cabb2b9fc254dee95ed",
+      "sha256": "d2d482007b842b892f22d650aa4f474433b8b19e540add015425a10a2e1fe409"
+    },
+    {
+      "file": "specs/10_statistical_analysis_plan.md",
+      "source": "local migration Git bundle, outputs/10_statistical_analysis_plan.md",
+      "commit": "a613f0dc8d4d668cd53c3cabb2b9fc254dee95ed",
+      "sha256": "3e2d16b8b98a3ca16e7dbb10f70876e10f7e3dbcec3f1fecd52587ebc36b81c9"
+    },
+    {
+      "file": "specs/22_stage0_experiment_design.md",
+      "source": "local migration Git bundle, outputs/22_stage0_experiment_design.md",
+      "commit": "a613f0dc8d4d668cd53c3cabb2b9fc254dee95ed",
+      "sha256": "5e5e560c216944e9d178d8d7eaee8754b063f5e044e8415d76f12b722240ede2"
+    }
+  ]
+}

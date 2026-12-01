@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T17:38:10.074840+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_predictive_refinement_audit_20261020T173720Z_82c802b9",
+  "manifest_sha256": "bf3cc4d6d0f8def2f76dc638875852788e4d5b331f8480d5e208159bde808589",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2d_audit_package_accept_20261020T173810Z.md",
+  "review_sha256": "3664dd3bb86f04884a48d1e6435f058ff8d721c4f5097682790cca58b65ed5f0",
+  "scope": "Exact independent J2d saved-output audit only; scientific interpretation remains pending its result."
+}

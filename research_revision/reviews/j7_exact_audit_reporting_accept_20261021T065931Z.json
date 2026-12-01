@@ -1,0 +1,21 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "20261021T065931Z",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_recurrent_compression_audit_20261021T065814Z_f00013b6",
+  "manifest_sha256": "29e23acbce2f1a9bab5a233c4d785c7518cdde178a7150d5f27874cef528c183",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/j7_exact_audit_reporting_accept_20261021T065931Z.md",
+  "review_sha256": "0d8000569414447ef121ae5a1a721e064597c2f1b7184930a6413ed3c22a2cab",
+  "milestone": "portfolio_recurrent_compression_v2",
+  "task": "audit",
+  "protocol_sha256": "20d6a01028f9ee3b78725d197169162299850b534b57de656e08564f8bdb3fea",
+  "authorization_sha256": "f30d81fb6b71e1218ca2c69a3dd1485fc8d79f87907ce929e0667722ef74e8d5",
+  "request": {
+    "account": "rrg-lajoiepy_cpu",
+    "partition": "cpubase_bycore_b1",
+    "cpus": 1,
+    "gpus": 0,
+    "wall_seconds": 2640,
+    "memory_gib": 4
+  },
+  "scope": "Exact independent J7 audit with reporting-only additions; reconcile current resource-plan metadata before submission; scientific result acceptance pending."
+}

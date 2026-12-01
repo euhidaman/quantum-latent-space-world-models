@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T17:57:52.956692+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_predictive_refinement_audit_isolate_20261020T175650Z_28addbe4",
+  "manifest_sha256": "92dff4711dcb6d9cbbe14e5c6238dc39917c4d9633616b047074016920b33018",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2d_factor_isolation_package_accept_20261020T175752Z.md",
+  "review_sha256": "92e590affff507d1736681b9795b03d2a53ff80dbc5494b454b2269e4b390acc",
+  "scope": "Final bounded local factor isolation only; original J2d independent research gate remains FAILED."
+}

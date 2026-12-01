@@ -1,0 +1,13 @@
+# Classical competence and stopping logic for a possible recurrent comparison
+
+Prospective21October2026; no frozen experiment. The purpose is to prevent apparent tensor gains obtained by dropping an efficient exact or correlated classical method.
+
+At n4sixcell states the exact density is1296FP64values (10368bytes), and the transition/sensor law is elementary. It may remain faster than a compact tensor method. This must remain a practical comparison point even if a tensor uses fewer retained bytes. Exponential scaling of the exact table is a motivation for testing larger systems later, not evidence that the present tensor method is efficient or accurate at scale.
+
+A positive mixture control should start from exactly the same prior and independently own every update. Local action transitions are exact. Count-observation branching must coalesce exactly identical normalized product components BEFORE any top-weight pruning. Tie-breaking is deterministic; omitted mass is recorded. No reference reset, future evidence or weak single-product control presented as the strongest alternative. Exact mixtures are useful on small cases as a check of the pruning implementation.
+
+For a fixed data-independent truncation rank and mixture count, compare future probability errors across all declared conditions/horizons and independent seed blocks; show both raw size and actual computational costs. A tensor advantage against the mixture is a limited comparison between different correlation families and approximation rules. It does not identify Born positivity as the cause. A direct probability-chain approximation with positivity protection or another strong structured filter would be required before a broader claim.
+
+The first bounded recurrent experiment should answer whether ANY practical accuracy/resource tradeoff survives repeated conditioning, not whether one favorable rank can be found. If both methods already attain negligible errors, the regime does not distinguish them. If tensor errors accumulate, use saved per-step normalizers, discarded weights and pre/post state errors to identify numerical bugs versus approximation loss; do not silently extend training (there is none) or change ranks until a positive result appears. A separate follow-up is justified only by a concrete unresolved mechanism.
+
+The current benchmark is a controlled action-conditioned belief task with known dynamics. It can establish integration correctness and a bounded inference tradeoff. It cannot establish learned visual-world-model performance, novelty of established Kraus/tensor algebra, calibration on natural outcomes, downstream planning benefit or SOTA. No new visual experiment should be launched just to render this state into images.

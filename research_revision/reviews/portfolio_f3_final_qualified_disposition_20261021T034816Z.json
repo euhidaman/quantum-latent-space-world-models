@@ -1,0 +1,23 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-21T03:48:16.371394+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_amortization_fit_20261020T185939Z_acadf798/report.json",
+      "sha256": "0d4604892740dd21817e3c3db984ec02726f46d1c60cb66134db9b045e92d539"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_numerics_diagnose_20261021T033633Z_a0c50aa4/report.json",
+      "sha256": "7449ff401dd9a7324242f52009082bfaa9b2c9a64bdee724ada516aa7be31cd2"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_adjudication_adjudicate_20261021T034418Z_6f7fee14/report.json",
+      "sha256": "fcd2f1d7d7cf24689d0851cea79e875574ce3f61e577b333a6c8aa1ed21a7760"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f3_final_qualified_disposition_20261021T034816Z.md",
+  "review_sha256": "0422a421bc92a26a8f8ec64a144824c94c25b6c906d1edef135963bb37bff317",
+  "scope": "Completed qualified adjudication and failed numerical-validation disposition; does not turn failed report into passed experiment or authorize further fitting.",
+  "scientific_validation_passed": false,
+  "original_numerical_gate": "FAILED"
+}

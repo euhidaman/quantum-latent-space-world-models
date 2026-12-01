@@ -1,0 +1,30 @@
+# Independent final follow-up result review — ACCEPT
+
+UTC: 2026-10-20T04:46:12.274733+00:00. Job24638033, exact run `runs/core_blind_20261020T042354Z_b498632c`.
+Manifest SHA256 `296930c83b81471052fdf1efd0974c348d3b836f87a9d0c6cd1831e6dffbdc37`.
+Report SHA256 `dd24358c67d2cf69dfed939a00894681822f8b9cc23bebd090b27e6c473237b2`.
+Companion `core_blind_final_result_accept_20261020T044612Z_hashes.json` binds reviewed evidence and mutable summary snapshots.
+
+ACCEPT means the single authorized follow-up executed correctly and its bounded descriptive results are verified. It does not accept a superior or practically useful quantum-inspired replacement. Both scheduled stages are complete; stop experiment execution now.
+
+## Independently checked evidence
+
+Read the immutable accepted source package, logs, report, fixed summary, postrun verifier receipt, recovery manifest/archive, recorded allocation and accounting. Rechecked all21 source hashes, all38 scratch tensor hashes, all24 home recovery hashes, and11 compact JSON hashes. The independently written `core_blind_saved_tensor_audit_20261020T044510Z.json` records an11.01-second one-thread CPU audit without model import, forward, backward or optimizer execution. All sanitized input/target/row/statistics tensors are exactly equal to the prior accepted dataset. All12 initial/final parameter digests match reports; model parameter count72482, initial optimizer empty, final Adam counters500 and all saved gradients finite. Every initial model and prediction matches its prior recorded-action counterpart exactly. Exact batch-stream JSON hash matches the prior accepted stream.
+
+Recomputed feature/proprio errors from ALL saved initial/final prediction modes in float64 against the same targets: maximum absolute discrepancy1.32618397e-6, within frozen atol1e-6/rtol1e-5. Saved final recorded/physical-zero/time-reversed predictions are bit-identical for all six blinded fits. Persistence predictions are exactly repeated initial features/proprio and their errors independently recompute. All24 compact recoveries exactly equal their source checkpoints after omitting predictions/prediction_rows, including nested model, optimizer, RNG, gradient and config values; original source hashes still match. Archived compact bytes52,993,440 (<150MiB). Strict reload, repeat/prefix, nonidentity fixture and all intermediate update checks are recorded runtime assertions, supported by the accepted source/logs; I did not rerun those model computations.
+
+Independently queried only recorded job24638033 through the supported project scheduler environment. Returned `COMPLETED`, elapsed101seconds, AllocCPUS2, full gres/gpu:h100=1 and aggregateGPU1, mem16G,node1, account rrg-lajoiepy_gpu, actual partition gpubase_bygpu_b1, exit0:0. This agrees with archived accounting and the runtime allocation check. Actual charge .0280555556GPU-hours/.0561111111CPU core-hours; six500-update fits completed, program73.660seconds. All17 cumulative jobs accounted; no reservations. Recomputed global sums: spent .1277777778GPU-hours/.5302777778CPU core-hours, remaining3.8722222222/11.4697222222. Unused allowance is not authority for a third experiment.
+
+## Observed result and limits
+
+Blind-minus-recorded validation mean feature error is positive for every family/seed: +.00399417,+.00360915,+.00317100 (purified seeds17/29/43), +.00512516,+.00395909,+.00176805 (orthogonal). Both endpoints' mean errors favor recorded inputs in all6 paired fits. Feature differences favor recorded in24/24 family/seed/trajectory pairs (range .00037086.. .00684321); proprio favors recorded18/24, with some contrary trajectory effects. The same4 trajectories and3 seeds in each family are reused; these are not24 independent environments and no significance claim follows.
+
+This supports a bounded predictive benefit of providing recorded action information under the paired training procedure relative to separately trained autonomous recurrence. It addresses the specific classical clock/control confound left by the first static ablation. It does not isolate inference-time transitions from action-dependent representation/decoder optimization, establish physical counterfactual causality, or identify a quantum/phase mechanism. Static feature ablation of the recorded models still slightly improves their feature errors; that observation remains intact. No consistent purified-family superiority was established in the first comparison, and the second compares action access within each family rather than demonstrating a phase advantage.
+
+The decisive negative quality context is no-fit input persistence: featureMSE .5143334568 and normalized proprioMSE .0800051503, substantially below ALL learned-core validation means on both endpoints (recorded feature roughly1.885; recorded proprio family means roughly .575–.600). This establishes a large system-level prediction gap on this fixed sample. It cannot assign that gap uniquely to pooling, latent state, decoder, optimizer, or insufficient updates. Correct action-conditioned plumbing and learnability are demonstrated; useful prediction beyond this cheap reference is not. Single geometry,12training/4reusedvalidation trajectories,H3, fixed500updates and very small paired seed count restrict all conclusions.
+
+## Documentation and stop
+
+The reviewed CORE_BLIND_REPORT observations/interpretation/negative-result sections and claim-ledger O9/O10/D9 accurately preserve these distinctions. Replace their final-review-pending labels with this ACCEPT and retain all limitations and failures. No post-hoc scoring rule or ranking changed. The evidence is a standalone latent-core experiment, separate from the earlier auxiliary-belief pilot and unchanged pretrained Wall baseline.
+
+No further experimental hypothesis, run, retry or new spending is recommended/authorized here. The user-authorized first comparison and exactly one follow-up are complete. Next review only upon a genuinely new user-authorized task/material package; queued/running cadence ends because no active recorded job remains. No background monitoring is claimed.

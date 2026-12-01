@@ -1,0 +1,17 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T15:10:34.840973+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_cone_learning_produce_20261020T145128Z_6cbabe22/report.json",
+      "sha256": "295ec90ca481877fd5fc51e1d195b2e29b197ed768f8a9ce450bde59754514bf"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_cone_learning_audit_20261020T145743Z_ff050d8b/report.json",
+      "sha256": "7320fe90493e40a19a42979e4c96c1d5e04a184ec8018e33998625f31936443f"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_cone_learning_final_result_accept_20261020T151034Z.md",
+  "review_sha256": "7537c657a598f051f6828f1a088b9030b14ba67fff089a172387f74b1b9f84af",
+  "scope": "F12 verified execution and negative practical-improvement evidence; close fixed common-initializer categorical candidate. No new experiment acceptance."
+}

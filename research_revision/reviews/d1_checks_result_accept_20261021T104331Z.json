@@ -1,0 +1,14 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-21T10:43:31.204215+00:00",
+  "milestone": "portfolio_local_dynamics_v2",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_local_dynamics_checks_20261021T103853Z_acfb7f79/report.json",
+      "sha256": "37a37b2d90768523981d44ab2963c564cb05178f29c1ee362dd92dfa5b904b4c"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/d1_checks_result_accept_20261021T104331Z.md",
+  "review_sha256": "e4ee068587e643f9e3b6c93f5ee2836e16fc3bf72df5e51ab3a6b1be8bc193e7",
+  "scope": "CPU correctness/profile prerequisite only; no learned scientific benefit or full fit admission."
+}

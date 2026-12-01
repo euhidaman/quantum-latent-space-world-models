@@ -1,0 +1,10 @@
+{
+  "utc": "2026-10-21T04:03:42.081781+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_oracle_checks_20261021T040124Z_d693ad11",
+  "operation": "adaptive_coordinator admission before reservation or sbatch",
+  "error": "invalid wall time: wall_seconds90 not divisibleby60",
+  "job_id": null,
+  "reservation_created": false,
+  "slurm_allocation": false,
+  "correction": "new reviewed package120sprofile; measuredfitroundedto60s; scientificrecipeand.20CPUhcapunchanged"
+}

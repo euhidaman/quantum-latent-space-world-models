@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T10:12:42.075206+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_filter_learning_audit_20261020T101136Z_f27b3bc1",
+  "manifest_sha256": "a08fcc016be8a18eae3120626df0a8e7f674e4ace6dc834d938618e62cb75778",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_filter_learning_audit_accept_20261020T101242Z.md",
+  "review_sha256": "09a283073f2f789fd0e9913819888e43097b80e6eecbf42a592ebd9c803151df",
+  "scope": "Exact F2 60-second CPU output/metric audit; result and subsequent experiment separately reviewed."
+}

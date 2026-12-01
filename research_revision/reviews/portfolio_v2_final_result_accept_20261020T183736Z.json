@@ -1,0 +1,17 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T18:37:36.690532+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_visual_interface_produce_20261020T182238Z_7ee24eee/report.json",
+      "sha256": "4a093267149871795707a540c036e5df91d0e90cac7896a7927426d990aeac52"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_visual_interface_audit_20261020T182748Z_24d6291c/report.json",
+      "sha256": "8c662c425d7445ebc6b20b40f879e93c5646a21b1be87a361f03131321fd1f5e"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_v2_final_result_accept_20261020T183736Z.md",
+  "review_sha256": "c39d1d1cac40c37561c0678950e9764daddeb5beb09ec9c8833021b1599b137c",
+  "scope": "Final V2 classical visual-interface gate on declared support only; no quantum/world-model/uncertainty advantage"
+}

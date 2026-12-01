@@ -1,0 +1,17 @@
+{
+  "utc": "2026-10-20T03:28:42.165597+00:00",
+  "verdict": "ACCEPT_DIAGNOSTIC_ONLY",
+  "files": {
+    "manifest.json": "a9dde6538b71f132eadc7d529769f9c75c379197dc22768b4bd90c1746fe0c50",
+    "approved_routing.py": "99a321a67ae7445b08e6f515058da40eb3107ec2807950b53bea4e278d8a0833",
+    "budget_scopes.py": "0f6bb9be33fc874792af77033d8786e00ba102042512cf12244f107c8cb9ecfb",
+    "build_diagnostic.py": "42d021144ed7db313f8c2c8f5884f0575f6cdaae54aff651e15132efb0dfbaee",
+    "diagnose_slurm.py": "bb64e86c9b84cf48a26b09416e6ead88e663752821dd6b56a04016936586a004",
+    "job.sh": "d5b120d03a0f229b0b35a4a12729636b40f10119bb250d9a2dfb740a5a05756b",
+    "reconcile_pilot.py": "6f85161dbcd074e3280b5fd401b8b5827ef7590219096865348a9b691264db86",
+    "scheduler_preflight.py": "1399078929cc583845929eddbc90b51d36f3fb152e1ea56f7edcd76bcabf7446",
+    "submit_core_profile.py": "ce36388fd0655813727fb244db1f2ae31bca86e4690090860ac44b9d0af40f62",
+    "/home/euhid/qiwm_nibi/research_revision/runs/core_cpu_20261020T030138Z_eb33e980/report.json": "f83ea462487ae62e559d6cc55289317551b9466a5900c4603271c7289de57ec9",
+    "project/pilot_budget.json": "1b5bfedf476a611388e13c759fefb035c7e28870d1fb1a4022e990c5e4b5e821"
+  }
+}

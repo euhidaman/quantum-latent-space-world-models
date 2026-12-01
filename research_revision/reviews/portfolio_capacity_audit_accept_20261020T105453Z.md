@@ -1,0 +1,12 @@
+# F5 producer evidence and exact dependent audit review
+
+UTC: 2026-10-20T10:54:53.373237+00:00
+Verdict: **ACCEPT** one dependent audit submission, subject to fresh coordinator reservation/preflight. Final mathematical result acceptance awaits that audit.
+
+Run `/home/euhid/qiwm_nibi/research_revision/runs/portfolio_capacity_audit_20261020T105403Z_d1bde099`; manifest `b5c21c38ba767a4f924d22252325c53636d33bf027c6c9fd99bd4b36d6782c1a`. All12 source hashes and all four target provenance hashes independently verified. Audit source capacity.py `999f38202812d69d92a1ecc178233f792fecaf8af66ef72b5f5eeeeabe45e22c`; unchanged frozen protocol `cb191aaae9f62bc4832086c9e01b76ca334a98f5fe46bed25af89415cdc15e6f`.
+
+Producer report SHA256 `04b0e7fc4cb66077d1d34e1749f09f3feac79efffb873c0d3a134805c6c3fcfa` is passed and bound to producer manifest `2c66ddbd81b9cee4fdc7b0c420dfb0bb5b5a75e1f95107f534e3f0d2eadd9854`. Job24656034 accounting is COMPLETED/0:0,5allocated seconds,oneCPU4GiB,approved CPU account/base partition. Report records primary L4 MI approximately1.334911931717977 nats with interval width7.3e-77, exceeding its upper ln3 bound; L2/L3 also exceed. This is provisional producer evidence, not yet final independent numerical validation.
+
+The revised audit binds allocation job and manifest, exact two output names/paths, four exact L keys and four ordered rows. Its independent physical16-state integer recurrence uses explicit velocity/position states and outcome matrices, and requires physical numerator=2×quotient numerator with twice the initial denominator, for every word. This strengthens the previous approximate probability cross-check. Dense NumPy physical recurrence remains an additional float check. Direct-log-ratio Decimal100 intervals use the already reviewed directed primitive; interval-width subtraction now explicitly uses the upward context. The changed audit does not alter producer probabilities, scientific thresholds, or observed artifacts. Exact integer and interval checks still require actual successful execution.
+
+Request60s,oneCPU4GiB,zeroGPU;0.016666667CPUh reservation. Together with the accounted5-second producer, this fits the0.066666667CPUh milestone and unchanged global budget. Existing F4 GPU queue does not duplicate this CPU calculation. No numerical experiment, job, code/output or budget mutation performed by reviewer. Next review promptly on audit result/failure, independently of F4 cadence. No further experiment recommendation beyond completing this frozen audit.

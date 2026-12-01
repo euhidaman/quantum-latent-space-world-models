@@ -1,0 +1,13 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T19:00:50.287831+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_amortization_checks_20261020T185057Z_a32bfa15/report.json",
+      "sha256": "d68ac013aa633d6bec5f0e4265c428617d83fe5405eb8d753aaa13942ca1d416"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f3_checks_result_accept_20261020T190050Z.md",
+  "review_sha256": "7f4d6598bfc5aeb44aa935df8490d86ba38a70ab264159c76209122dce19b7b5",
+  "scope": "Passed F3 CPU correctness/data/profile and reconciled allocation; no learned scientific performance accepted"
+}

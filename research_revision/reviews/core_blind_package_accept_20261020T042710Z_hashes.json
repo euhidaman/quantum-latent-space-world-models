@@ -1,0 +1,28 @@
+{
+  "utc": "2026-10-20T04:27:10.574750+00:00",
+  "run": "/home/euhid/qiwm_nibi/research_revision/runs/core_blind_20261020T042354Z_b498632c",
+  "sha256": {
+    "manifest.json": "296930c83b81471052fdf1efd0974c348d3b836f87a9d0c6cd1831e6dffbdc37",
+    "PROTOCOL.md": "589c904202f5a7b35fab11203cc31df15d099b14167e95fde117d3b82fcc23bf",
+    "approved_routing.py": "99a321a67ae7445b08e6f515058da40eb3107ec2807950b53bea4e278d8a0833",
+    "blind_core.py": "c93d576045742cb6302bb52a29c93684b666784ce8b517b04f756ec2752bf412",
+    "budget_scopes.py": "0f6bb9be33fc874792af77033d8786e00ba102042512cf12244f107c8cb9ecfb",
+    "build_package.py": "18db9040c334b79e930b1a51744c046b5b1b458f70bfcd1448f9bb74018eeed9",
+    "check_core.py": "8285b989bd6740a339cc79b97e2f5590462c318fbd3394d6e40abc39a9b3a6dd",
+    "config.json": "f649daad66b0bf986c194f7c0d874b1a205ce1b1d4a7dbff18e94b79058e40b0",
+    "data_manifest.json": "2da95b2cb55035bb48ab08016098ed54144f4bdea4030c40f927161f16a63d0f",
+    "encoder_cache_report.json": "9ea6630ea35a212baf854e2b262aa95e28b00d2616853751d8952a09edbd157e",
+    "installed_client_evidence.json": "eb148cee0252ec45b383c6ae504327c3a78051c955599a29db862be9843d3523",
+    "interface_checks.py": "519cfc1e181ea2a5b4b92a4e11f15def47df8012d905e9f19f3f9cbf3b3f4980",
+    "job.sh": "ac9ead3c794d43c2158be875bb478161a26e05d0c803115e3047da621dc17c85",
+    "latent_core.py": "2bab171ea597a6e08bdb80413e9b0ad5391cae22b878c9cdc2d3791dc97b81a2",
+    "reconcile_pilot.py": "6f85161dbcd074e3280b5fd401b8b5827ef7590219096865348a9b691264db86",
+    "reference_report.json": "a688de62fee6c6dede4d2e65b736da1b872a8549b67bae81a8dcca074980e235",
+    "reference_streams.json": "850d5f5de28499e8f8233a292a38938419af7c5f5c8ad440374100c571093d18",
+    "reference_summary.json": "fa5ed7e4a4ef6c96523c5519a4bf221ca37f0744d365e83dab83ae510960b13f",
+    "scheduler_preflight.py": "1399078929cc583845929eddbc90b51d36f3fb152e1ea56f7edcd76bcabf7446",
+    "submit_train.py": "4fc80d4ac637f800f66a0351e4ae6a7ede23e551c44fb87652e84d902fa82b6e",
+    "train_core.py": "e736001145f67d777ed5596bd4c6b22714862326a54d048e6253a8194a23c053",
+    "verify_allocation.py": "7cdde7707386581cacfd687c1e4cb2d2989564e3aad4ff4f5170b608cf1d3f49"
+  }
+}

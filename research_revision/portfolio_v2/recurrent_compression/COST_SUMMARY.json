@@ -1,0 +1,1369 @@
+{
+  "source": "/scratch/euhid/qiwm_nibi/runs/portfolio_recurrent_compression_audit_20261021T065814Z_f00013b6/descriptive_costs.json",
+  "source_sha256": "eb8ec665ad36f461798ab4ebf7f848e76c055280c7cb0b0af2be72ea80cd195d",
+  "scope": "Exact compact copy of audited descriptive aggregate fields; no refitting or new metric gate",
+  "by_n": {
+    "2": {
+      "exact": {
+        "history_tv": {
+          "total_count": 1024,
+          "missing_count": 0,
+          "count": 1024,
+          "mean": 0.0,
+          "median": 0.0,
+          "maximum": 0.0
+        },
+        "history_state_bytes": {
+          "total_count": 1024,
+          "missing_count": 0,
+          "count": 1024,
+          "mean": 288.0,
+          "median": 288.0,
+          "maximum": 288
+        },
+        "history_operation_post_bytes": {
+          "total_count": 1920,
+          "missing_count": 0,
+          "count": 1920,
+          "mean": 288.0,
+          "median": 288.0,
+          "maximum": 288
+        },
+        "forecast_operation_post_bytes": {
+          "total_count": 2048,
+          "missing_count": 0,
+          "count": 2048,
+          "mean": 288.0,
+          "median": 288.0,
+          "maximum": 288
+        },
+        "instrumented_update_seconds": {
+          "history": {
+            "action": {
+              "total_count": 1024,
+              "missing_count": 0,
+              "count": 1024,
+              "mean": 2.668060687938123e-05,
+              "median": 2.5784014724195004e-05,
+              "maximum": 0.0001759990118443966
+            },
+            "sensor": {
+              "total_count": 896,
+              "missing_count": 0,
+              "count": 896,
+              "mean": 4.559770734756187e-05,
+              "median": 4.4386484660208225e-05,
+              "maximum": 8.631893433630466e-05
+            }
+          },
+          "forecast": {
+            "action": {
+              "total_count": 2048,
+              "missing_count": 0,
+              "count": 2048,
+              "mean": 3.485889851617685e-05,
+              "median": 2.4261069484055042e-05,
+              "maximum": 0.020707725081592798
+            },
+            "sensor": {
+              "total_count": 0,
+              "missing_count": 0,
+              "count": 0
+            }
+          }
+        },
+        "readout_seconds": {
+          "total_count": 1536,
+          "missing_count": 0,
+          "count": 1536,
+          "mean": 6.2750439913846394e-06,
+          "median": 5.624955520033836e-06,
+          "maximum": 0.00016592396423220634
+        },
+        "local_bound": {
+          "total_count": 3968,
+          "missing_count": 3968,
+          "count": 0
+        },
+        "omitted_mass": {
+          "total_count": 3968,
+          "missing_count": 3968,
+          "count": 0
+        },
+        "failure_count": 0
+      },
+      "purified2": {
+        "history_tv": {
+          "total_count": 1024,
+          "missing_count": 0,
+          "count": 1024,
+          "mean": 0.018072857310962528,
+          "median": 8.226660743511729e-06,
+          "maximum": 0.8854679802371426
+        },
+        "history_state_bytes": {
+          "total_count": 1024,
+          "missing_count": 0,
+          "count": 1024,
+          "mean": 378.375,
+          "median": 384.0,
+          "maximum": 384
+        },
+        "history_operation_post_bytes": {
+          "total_count": 1920,
+          "missing_count": 0,
+          "count": 1920,
+          "mean": 368.4,
+          "median": 384.0,
+          "maximum": 384
+        },
+        "forecast_operation_post_bytes": {
+          "total_count": 2048,
+          "missing_count": 0,
+          "count": 2048,
+          "mean": 384.0,
+          "median": 384.0,
+          "maximum": 384
+        },
+        "instrumented_update_seconds": {
+          "history": {
+            "action": {
+              "total_count": 1024,
+              "missing_count": 0,
+              "count": 1024,
+              "mean": 0.002332948810135349,
+              "median": 0.0023266898933798075,
+              "maximum": 0.003169691888615489
+            },
+            "sensor": {
+              "total_count": 896,
+              "missing_count": 0,
+              "count": 896,
+              "mean": 0.0028897542620792854,
+              "median": 0.0028673855122178793,
+              "maximum": 0.008291268954053521
+            }
+          },
+          "forecast": {
+            "action": {
+              "total_count": 2048,
+              "missing_count": 0,
+              "count": 2048,
+              "mean": 0.002345640981957331,
+              "median": 0.0023262269096449018,
+              "maximum": 0.0028868389781564474
+            },
+            "sensor": {
+              "total_count": 0,
+              "missing_count": 0,
+              "count": 0
+            }
+          }
+        },
+        "readout_seconds": {
+          "total_count": 1536,
+          "missing_count": 0,
+          "count": 1536,
+          "mean": 0.00024435858282837825,
+          "median": 0.00023577152751386166,
+          "maximum": 0.005303826881572604
+        },
+        "local_bound": {
+          "total_count": 3968,
+          "missing_count": 0,
+          "count": 3968,
+          "mean": 0.023196357406761424,
+          "median": 0.0,
+          "maximum": 1.0
+        },
+        "omitted_mass": {
+          "total_count": 3968,
+          "missing_count": 3968,
+          "count": 0
+        },
+        "failure_count": 0
+      },
+      "purified4": {
+        "history_tv": {
+          "total_count": 1024,
+          "missing_count": 0,
+          "count": 1024,
+          "mean": 0.005446828957725394,
+          "median": 3.9155961459313993e-16,
+          "maximum": 0.47310330721054544
+        },
+        "history_state_bytes": {
+          "total_count": 1024,
+          "missing_count": 0,
+          "count": 1024,
+          "mean": 1429.125,
+          "median": 1536.0,
+          "maximum": 1536
+        },
+        "history_operation_post_bytes": {
+          "total_count": 1920,
+          "missing_count": 0,
+          "count": 1920,
+          "mean": 1374.0,
+          "median": 1536.0,
+          "maximum": 1536
+        },
+        "forecast_operation_post_bytes": {
+          "total_count": 2048,
+          "missing_count": 0,
+          "count": 2048,
+          "mean": 1536.0,
+          "median": 1536.0,
+          "maximum": 1536
+        },
+        "instrumented_update_seconds": {
+          "history": {
+            "action": {
+              "total_count": 1024,
+              "missing_count": 0,
+              "count": 1024,
+              "mean": 0.002377954505618618,
+              "median": 0.0023753385758027434,
+              "maximum": 0.0028803369496017694
+            },
+            "sensor": {
+              "total_count": 896,
+              "missing_count": 0,
+              "count": 896,
+              "mean": 0.0029545665752916,
+              "median": 0.0029305070638656616,
+              "maximum": 0.006943051004782319
+            }
+          },
+          "forecast": {
+            "action": {
+              "total_count": 2048,
+              "missing_count": 0,
+              "count": 2048,
+              "mean": 0.0024149826707571265,
+              "median": 0.002387973014265299,
+              "maximum": 0.008783470839262009
+            },
+            "sensor": {
+              "total_count": 0,
+              "missing_count": 0,
+              "count": 0
+            }
+          }
+        },
+        "readout_seconds": {
+          "total_count": 1536,
+          "missing_count": 0,
+          "count": 1536,
+          "mean": 0.0002466455219594839,
+          "median": 0.00024291907902806997,
+          "maximum": 0.0006898378487676382
+        },
+        "local_bound": {
+          "total_count": 3968,
+          "missing_count": 0,
+          "count": 3968,
+          "mean": 0.011282113346951433,
+          "median": 0.0,
+          "maximum": 1.0
+        },
+        "omitted_mass": {
+          "total_count": 3968,
+          "missing_count": 3968,
+          "count": 0
+        },
+        "failure_count": 0
+      },
+      "mixture2": {
+        "history_tv": {
+          "total_count": 1024,
+          "missing_count": 0,
+          "count": 1024,
+          "mean": 0.0033563320736277017,
+          "median": 7.806255641895632e-17,
+          "maximum": 0.3070914082109587
+        },
+        "history_state_bytes": {
+          "total_count": 1024,
+          "missing_count": 0,
+          "count": 1024,
+          "mean": 215.71875,
+          "median": 208.0,
+          "maximum": 312
+        },
+        "history_operation_post_bytes": {
+          "total_count": 1920,
+          "missing_count": 0,
+          "count": 1920,
+          "mean": 210.38333333333333,
+          "median": 208.0,
+          "maximum": 312
+        },
+        "forecast_operation_post_bytes": {
+          "total_count": 2048,
+          "missing_count": 0,
+          "count": 2048,
+          "mean": 225.875,
+          "median": 208.0,
+          "maximum": 312
+        },
+        "instrumented_update_seconds": {
+          "history": {
+            "action": {
+              "total_count": 1024,
+              "missing_count": 0,
+              "count": 1024,
+              "mean": 7.471233857359039e-05,
+              "median": 6.999541074037552e-05,
+              "maximum": 0.000219730194658041
+            },
+            "sensor": {
+              "total_count": 896,
+              "missing_count": 0,
+              "count": 896,
+              "mean": 7.803179531557751e-05,
+              "median": 7.32196494936943e-05,
+              "maximum": 0.00035271584056317806
+            }
+          },
+          "forecast": {
+            "action": {
+              "total_count": 2048,
+              "missing_count": 0,
+              "count": 2048,
+              "mean": 6.87172703237593e-05,
+              "median": 6.717501673847437e-05,
+              "maximum": 0.0006570799741894007
+            },
+            "sensor": {
+              "total_count": 0,
+              "missing_count": 0,
+              "count": 0
+            }
+          }
+        },
+        "readout_seconds": {
+          "total_count": 1536,
+          "missing_count": 0,
+          "count": 1536,
+          "mean": 7.6880034309094e-05,
+          "median": 7.540208753198385e-05,
+          "maximum": 0.0001697151456028223
+        },
+        "local_bound": {
+          "total_count": 3968,
+          "missing_count": 3968,
+          "count": 0
+        },
+        "omitted_mass": {
+          "total_count": 3968,
+          "missing_count": 0,
+          "count": 3968,
+          "mean": 0.000597558379094429,
+          "median": 0.0,
+          "maximum": 0.20339062818448073
+        },
+        "failure_count": 0
+      },
+      "mixture4": {
+        "history_tv": {
+          "total_count": 1024,
+          "missing_count": 0,
+          "count": 1024,
+          "mean": 4.780787677236826e-17,
+          "median": 3.124535135831663e-17,
+          "maximum": 3.7177292494527947e-16
+        },
+        "history_state_bytes": {
+          "total_count": 1024,
+          "missing_count": 0,
+          "count": 1024,
+          "mean": 285.6953125,
+          "median": 208.0,
+          "maximum": 1456
+        },
+        "history_operation_post_bytes": {
+          "total_count": 1920,
+          "missing_count": 0,
+          "count": 1920,
+          "mean": 277.875,
+          "median": 208.0,
+          "maximum": 1456
+        },
+        "forecast_operation_post_bytes": {
+          "total_count": 2048,
+          "missing_count": 0,
+          "count": 2048,
+          "mean": 308.75,
+          "median": 208.0,
+          "maximum": 1456
+        },
+        "instrumented_update_seconds": {
+          "history": {
+            "action": {
+              "total_count": 1024,
+              "missing_count": 0,
+              "count": 1024,
+              "mean": 7.41798751278111e-05,
+              "median": 6.998050957918167e-05,
+              "maximum": 0.00019702804274857044
+            },
+            "sensor": {
+              "total_count": 896,
+              "missing_count": 0,
+              "count": 896,
+              "mean": 7.777798107001997e-05,
+              "median": 7.486063987016678e-05,
+              "maximum": 0.00020376802422106266
+            }
+          },
+          "forecast": {
+            "action": {
+              "total_count": 2048,
+              "missing_count": 0,
+              "count": 2048,
+              "mean": 7.199047252015589e-05,
+              "median": 6.716698408126831e-05,
+              "maximum": 0.0059275159146636724
+            },
+            "sensor": {
+              "total_count": 0,
+              "missing_count": 0,
+              "count": 0
+            }
+          }
+        },
+        "readout_seconds": {
+          "total_count": 1536,
+          "missing_count": 0,
+          "count": 1536,
+          "mean": 7.676041438268537e-05,
+          "median": 7.504341192543507e-05,
+          "maximum": 0.00020228000357747078
+        },
+        "local_bound": {
+          "total_count": 3968,
+          "missing_count": 3968,
+          "count": 0
+        },
+        "omitted_mass": {
+          "total_count": 3968,
+          "missing_count": 0,
+          "count": 3968,
+          "mean": -3.9171175263992417e-19,
+          "median": 0.0,
+          "maximum": 2.220446049250313e-16
+        },
+        "failure_count": 0
+      }
+    },
+    "3": {
+      "exact": {
+        "history_tv": {
+          "total_count": 1024,
+          "missing_count": 0,
+          "count": 1024,
+          "mean": 0.0,
+          "median": 0.0,
+          "maximum": 0.0
+        },
+        "history_state_bytes": {
+          "total_count": 1024,
+          "missing_count": 0,
+          "count": 1024,
+          "mean": 1728.0,
+          "median": 1728.0,
+          "maximum": 1728
+        },
+        "history_operation_post_bytes": {
+          "total_count": 1920,
+          "missing_count": 0,
+          "count": 1920,
+          "mean": 1728.0,
+          "median": 1728.0,
+          "maximum": 1728
+        },
+        "forecast_operation_post_bytes": {
+          "total_count": 2048,
+          "missing_count": 0,
+          "count": 2048,
+          "mean": 1728.0,
+          "median": 1728.0,
+          "maximum": 1728
+        },
+        "instrumented_update_seconds": {
+          "history": {
+            "action": {
+              "total_count": 1024,
+              "missing_count": 0,
+              "count": 1024,
+              "mean": 4.077380231137795e-05,
+              "median": 4.0084472857415676e-05,
+              "maximum": 0.00010144896805286407
+            },
+            "sensor": {
+              "total_count": 896,
+              "missing_count": 0,
+              "count": 896,
+              "mean": 6.355711255829582e-05,
+              "median": 6.266660057008266e-05,
+              "maximum": 0.00011915992945432663
+            }
+          },
+          "forecast": {
+            "action": {
+              "total_count": 2048,
+              "missing_count": 0,
+              "count": 2048,
+              "mean": 3.895517943419691e-05,
+              "median": 3.816746175289154e-05,
+              "maximum": 0.0004588109441101551
+            },
+            "sensor": {
+              "total_count": 0,
+              "missing_count": 0,
+              "count": 0
+            }
+          }
+        },
+        "readout_seconds": {
+          "total_count": 1536,
+          "missing_count": 0,
+          "count": 1536,
+          "mean": 7.19385070624412e-06,
+          "median": 6.626010872423649e-06,
+          "maximum": 6.482494063675404e-05
+        },
+        "local_bound": {
+          "total_count": 3968,
+          "missing_count": 3968,
+          "count": 0
+        },
+        "omitted_mass": {
+          "total_count": 3968,
+          "missing_count": 3968,
+          "count": 0
+        },
+        "failure_count": 0
+      },
+      "purified2": {
+        "history_tv": {
+          "total_count": 1024,
+          "missing_count": 0,
+          "count": 1024,
+          "mean": 0.15327382647207416,
+          "median": 0.026769312488516973,
+          "maximum": 1.0
+        },
+        "history_state_bytes": {
+          "total_count": 1024,
+          "missing_count": 0,
+          "count": 1024,
+          "mean": 1128.0,
+          "median": 1152.0,
+          "maximum": 1152
+        },
+        "history_operation_post_bytes": {
+          "total_count": 1920,
+          "missing_count": 0,
+          "count": 1920,
+          "mean": 1105.6,
+          "median": 1152.0,
+          "maximum": 1152
+        },
+        "forecast_operation_post_bytes": {
+          "total_count": 2048,
+          "missing_count": 0,
+          "count": 2048,
+          "mean": 1152.0,
+          "median": 1152.0,
+          "maximum": 1152
+        },
+        "instrumented_update_seconds": {
+          "history": {
+            "action": {
+              "total_count": 1024,
+              "missing_count": 0,
+              "count": 1024,
+              "mean": 0.003996324647232541,
+              "median": 0.004063563887029886,
+              "maximum": 0.004471973050385714
+            },
+            "sensor": {
+              "total_count": 896,
+              "missing_count": 0,
+              "count": 896,
+              "mean": 0.005167848510089763,
+              "median": 0.005161394481547177,
+              "maximum": 0.013969850027933717
+            }
+          },
+          "forecast": {
+            "action": {
+              "total_count": 2048,
+              "missing_count": 0,
+              "count": 2048,
+              "mean": 0.004058071624626791,
+              "median": 0.004063794040121138,
+              "maximum": 0.010265567805618048
+            },
+            "sensor": {
+              "total_count": 0,
+              "missing_count": 0,
+              "count": 0
+            }
+          }
+        },
+        "readout_seconds": {
+          "total_count": 1536,
+          "missing_count": 0,
+          "count": 1536,
+          "mean": 0.0005010457375647093,
+          "median": 0.0004999079974368215,
+          "maximum": 0.000979156931862235
+        },
+        "local_bound": {
+          "total_count": 3968,
+          "missing_count": 0,
+          "count": 3968,
+          "mean": 0.09020808919109696,
+          "median": 0.0,
+          "maximum": 1.0
+        },
+        "omitted_mass": {
+          "total_count": 3968,
+          "missing_count": 3968,
+          "count": 0
+        },
+        "failure_count": 0
+      },
+      "purified4": {
+        "history_tv": {
+          "total_count": 1024,
+          "missing_count": 0,
+          "count": 1024,
+          "mean": 0.05823988774684304,
+          "median": 0.006071679400063091,
+          "maximum": 0.9999795915854612
+        },
+        "history_state_bytes": {
+          "total_count": 1024,
+          "missing_count": 0,
+          "count": 1024,
+          "mean": 12615.5625,
+          "median": 13824.0,
+          "maximum": 13824
+        },
+        "history_operation_post_bytes": {
+          "total_count": 1920,
+          "missing_count": 0,
+          "count": 1920,
+          "mean": 12283.1,
+          "median": 13824.0,
+          "maximum": 13824
+        },
+        "forecast_operation_post_bytes": {
+          "total_count": 2048,
+          "missing_count": 0,
+          "count": 2048,
+          "mean": 13824.0,
+          "median": 13824.0,
+          "maximum": 13824
+        },
+        "instrumented_update_seconds": {
+          "history": {
+            "action": {
+              "total_count": 1024,
+              "missing_count": 0,
+              "count": 1024,
+              "mean": 0.004418779833940789,
+              "median": 0.0045502749271690845,
+              "maximum": 0.005772433010861278
+            },
+            "sensor": {
+              "total_count": 896,
+              "missing_count": 0,
+              "count": 896,
+              "mean": 0.006287430787779158,
+              "median": 0.006188097526319325,
+              "maximum": 0.007811454823240638
+            }
+          },
+          "forecast": {
+            "action": {
+              "total_count": 2048,
+              "missing_count": 0,
+              "count": 2048,
+              "mean": 0.004572700559037912,
+              "median": 0.004574996535666287,
+              "maximum": 0.011810075957328081
+            },
+            "sensor": {
+              "total_count": 0,
+              "missing_count": 0,
+              "count": 0
+            }
+          }
+        },
+        "readout_seconds": {
+          "total_count": 1536,
+          "missing_count": 0,
+          "count": 1536,
+          "mean": 0.0005904303816350875,
+          "median": 0.0005879979580640793,
+          "maximum": 0.0012255748733878136
+        },
+        "local_bound": {
+          "total_count": 3968,
+          "missing_count": 0,
+          "count": 3968,
+          "mean": 0.06977796475658057,
+          "median": 0.0,
+          "maximum": 1.0
+        },
+        "omitted_mass": {
+          "total_count": 3968,
+          "missing_count": 3968,
+          "count": 0
+        },
+        "failure_count": 0
+      },
+      "mixture2": {
+        "history_tv": {
+          "total_count": 1024,
+          "missing_count": 0,
+          "count": 1024,
+          "mean": 0.011391874484649662,
+          "median": 0.00011967032551305414,
+          "maximum": 0.33487303451519923
+        },
+        "history_state_bytes": {
+          "total_count": 1024,
+          "missing_count": 0,
+          "count": 1024,
+          "mean": 841.7890625,
+          "median": 1064.0,
+          "maximum": 1064
+        },
+        "history_operation_post_bytes": {
+          "total_count": 1920,
+          "missing_count": 0,
+          "count": 1920,
+          "mean": 812.3291666666667,
+          "median": 1064.0,
+          "maximum": 1064
+        },
+        "forecast_operation_post_bytes": {
+          "total_count": 2048,
+          "missing_count": 0,
+          "count": 2048,
+          "mean": 902.5,
+          "median": 1064.0,
+          "maximum": 1064
+        },
+        "instrumented_update_seconds": {
+          "history": {
+            "action": {
+              "total_count": 1024,
+              "missing_count": 0,
+              "count": 1024,
+              "mean": 0.00010608180923554755,
+              "median": 0.00010117306374013424,
+              "maximum": 0.001006399979814887
+            },
+            "sensor": {
+              "total_count": 896,
+              "missing_count": 0,
+              "count": 896,
+              "mean": 0.00014421777866248573,
+              "median": 0.00014505547005683184,
+              "maximum": 0.0002462679985910654
+            }
+          },
+          "forecast": {
+            "action": {
+              "total_count": 2048,
+              "missing_count": 0,
+              "count": 2048,
+              "mean": 9.88639064871677e-05,
+              "median": 9.845243766903877e-05,
+              "maximum": 0.00022123800590634346
+            },
+            "sensor": {
+              "total_count": 0,
+              "missing_count": 0,
+              "count": 0
+            }
+          }
+        },
+        "readout_seconds": {
+          "total_count": 1536,
+          "missing_count": 0,
+          "count": 1536,
+          "mean": 0.00025730233088931226,
+          "median": 0.00025764445308595896,
+          "maximum": 0.0003181709907948971
+        },
+        "local_bound": {
+          "total_count": 3968,
+          "missing_count": 3968,
+          "count": 0
+        },
+        "omitted_mass": {
+          "total_count": 3968,
+          "missing_count": 0,
+          "count": 3968,
+          "mean": 0.002311510311722815,
+          "median": 0.0,
+          "maximum": 0.3287916420066048
+        },
+        "failure_count": 0
+      },
+      "mixture4": {
+        "history_tv": {
+          "total_count": 1024,
+          "missing_count": 0,
+          "count": 1024,
+          "mean": 1.3731137053091472e-08,
+          "median": 8.731130917002602e-17,
+          "maximum": 7.38319096822823e-06
+        },
+        "history_state_bytes": {
+          "total_count": 1024,
+          "missing_count": 0,
+          "count": 1024,
+          "mean": 2655.1015625,
+          "median": 1672.0,
+          "maximum": 13680
+        },
+        "history_operation_post_bytes": {
+          "total_count": 1920,
+          "missing_count": 0,
+          "count": 1920,
+          "mean": 2612.1833333333334,
+          "median": 1520.0,
+          "maximum": 13680
+        },
+        "forecast_operation_post_bytes": {
+          "total_count": 2048,
+          "missing_count": 0,
+          "count": 2048,
+          "mean": 2690.28125,
+          "median": 1824.0,
+          "maximum": 13680
+        },
+        "instrumented_update_seconds": {
+          "history": {
+            "action": {
+              "total_count": 1024,
+              "missing_count": 0,
+              "count": 1024,
+              "mean": 0.00010902743997576181,
+              "median": 0.00010348507203161716,
+              "maximum": 0.0011175761464983225
+            },
+            "sensor": {
+              "total_count": 896,
+              "missing_count": 0,
+              "count": 896,
+              "mean": 0.00017302714799630588,
+              "median": 0.00016690045595169067,
+              "maximum": 0.0004015739541500807
+            }
+          },
+          "forecast": {
+            "action": {
+              "total_count": 2048,
+              "missing_count": 0,
+              "count": 2048,
+              "mean": 0.00010347793966047902,
+              "median": 0.00010083452798426151,
+              "maximum": 0.0010794729460030794
+            },
+            "sensor": {
+              "total_count": 0,
+              "missing_count": 0,
+              "count": 0
+            }
+          }
+        },
+        "readout_seconds": {
+          "total_count": 1536,
+          "missing_count": 0,
+          "count": 1536,
+          "mean": 0.0002609294357777496,
+          "median": 0.0002605330664664507,
+          "maximum": 0.0003378000110387802
+        },
+        "local_bound": {
+          "total_count": 3968,
+          "missing_count": 3968,
+          "count": 0
+        },
+        "omitted_mass": {
+          "total_count": 3968,
+          "missing_count": 0,
+          "count": 3968,
+          "mean": 4.976760734227802e-09,
+          "median": 0.0,
+          "maximum": 1.6273382274389903e-05
+        },
+        "failure_count": 0
+      }
+    },
+    "4": {
+      "exact": {
+        "history_tv": {
+          "total_count": 1024,
+          "missing_count": 0,
+          "count": 1024,
+          "mean": 0.0,
+          "median": 0.0,
+          "maximum": 0.0
+        },
+        "history_state_bytes": {
+          "total_count": 1024,
+          "missing_count": 0,
+          "count": 1024,
+          "mean": 10368.0,
+          "median": 10368.0,
+          "maximum": 10368
+        },
+        "history_operation_post_bytes": {
+          "total_count": 1920,
+          "missing_count": 0,
+          "count": 1920,
+          "mean": 10368.0,
+          "median": 10368.0,
+          "maximum": 10368
+        },
+        "forecast_operation_post_bytes": {
+          "total_count": 2048,
+          "missing_count": 0,
+          "count": 2048,
+          "mean": 10368.0,
+          "median": 10368.0,
+          "maximum": 10368
+        },
+        "instrumented_update_seconds": {
+          "history": {
+            "action": {
+              "total_count": 1024,
+              "missing_count": 0,
+              "count": 1024,
+              "mean": 5.698888685401471e-05,
+              "median": 5.627295468002558e-05,
+              "maximum": 9.589409455657005e-05
+            },
+            "sensor": {
+              "total_count": 896,
+              "missing_count": 0,
+              "count": 896,
+              "mean": 0.00011979833314918713,
+              "median": 0.00011966354213654995,
+              "maximum": 0.0001692119985818863
+            }
+          },
+          "forecast": {
+            "action": {
+              "total_count": 2048,
+              "missing_count": 0,
+              "count": 2048,
+              "mean": 5.4934186096033955e-05,
+              "median": 5.449587479233742e-05,
+              "maximum": 8.79459548741579e-05
+            },
+            "sensor": {
+              "total_count": 0,
+              "missing_count": 0,
+              "count": 0
+            }
+          }
+        },
+        "readout_seconds": {
+          "total_count": 1536,
+          "missing_count": 0,
+          "count": 1536,
+          "mean": 9.23182248394975e-06,
+          "median": 8.511589840054512e-06,
+          "maximum": 3.7147197872400284e-05
+        },
+        "local_bound": {
+          "total_count": 3968,
+          "missing_count": 3968,
+          "count": 0
+        },
+        "omitted_mass": {
+          "total_count": 3968,
+          "missing_count": 3968,
+          "count": 0
+        },
+        "failure_count": 0
+      },
+      "purified2": {
+        "history_tv": {
+          "total_count": 1024,
+          "missing_count": 0,
+          "count": 1024,
+          "mean": 0.2163083964729607,
+          "median": 0.09594216749625772,
+          "maximum": 0.9999618484505896
+        },
+        "history_state_bytes": {
+          "total_count": 1024,
+          "missing_count": 0,
+          "count": 1024,
+          "mean": 1872.0,
+          "median": 1920.0,
+          "maximum": 1920
+        },
+        "history_operation_post_bytes": {
+          "total_count": 1920,
+          "missing_count": 0,
+          "count": 1920,
+          "mean": 1836.8,
+          "median": 1920.0,
+          "maximum": 1920
+        },
+        "forecast_operation_post_bytes": {
+          "total_count": 2048,
+          "missing_count": 0,
+          "count": 2048,
+          "mean": 1920.0,
+          "median": 1920.0,
+          "maximum": 1920
+        },
+        "instrumented_update_seconds": {
+          "history": {
+            "action": {
+              "total_count": 1024,
+              "missing_count": 0,
+              "count": 1024,
+              "mean": 0.005392191899318277,
+              "median": 0.005473090102896094,
+              "maximum": 0.006222744006663561
+            },
+            "sensor": {
+              "total_count": 896,
+              "missing_count": 0,
+              "count": 896,
+              "mean": 0.007265889410648795,
+              "median": 0.007244054460898042,
+              "maximum": 0.008550798986107111
+            }
+          },
+          "forecast": {
+            "action": {
+              "total_count": 2048,
+              "missing_count": 0,
+              "count": 2048,
+              "mean": 0.0055084112400436425,
+              "median": 0.005508527043275535,
+              "maximum": 0.014082748908549547
+            },
+            "sensor": {
+              "total_count": 0,
+              "missing_count": 0,
+              "count": 0
+            }
+          }
+        },
+        "readout_seconds": {
+          "total_count": 1536,
+          "missing_count": 0,
+          "count": 1536,
+          "mean": 0.0009998215440039833,
+          "median": 0.000998117495328188,
+          "maximum": 0.00302156712859869
+        },
+        "local_bound": {
+          "total_count": 3968,
+          "missing_count": 0,
+          "count": 3968,
+          "mean": 0.14192009706277744,
+          "median": 0.0,
+          "maximum": 1.0
+        },
+        "omitted_mass": {
+          "total_count": 3968,
+          "missing_count": 3968,
+          "count": 0
+        },
+        "failure_count": 0
+      },
+      "purified4": {
+        "history_tv": {
+          "total_count": 1024,
+          "missing_count": 0,
+          "count": 1024,
+          "mean": 0.12729494162924923,
+          "median": 0.03717472374517919,
+          "maximum": 0.9997620236182496
+        },
+        "history_state_bytes": {
+          "total_count": 1024,
+          "missing_count": 0,
+          "count": 1024,
+          "mean": 24279.375,
+          "median": 26112.0,
+          "maximum": 26112
+        },
+        "history_operation_post_bytes": {
+          "total_count": 1920,
+          "missing_count": 0,
+          "count": 1920,
+          "mean": 23665.7,
+          "median": 26112.0,
+          "maximum": 26112
+        },
+        "forecast_operation_post_bytes": {
+          "total_count": 2048,
+          "missing_count": 0,
+          "count": 2048,
+          "mean": 26112.0,
+          "median": 26112.0,
+          "maximum": 26112
+        },
+        "instrumented_update_seconds": {
+          "history": {
+            "action": {
+              "total_count": 1024,
+              "missing_count": 0,
+              "count": 1024,
+              "mean": 0.006144565631984733,
+              "median": 0.006299762986600399,
+              "maximum": 0.013426232151687145
+            },
+            "sensor": {
+              "total_count": 896,
+              "missing_count": 0,
+              "count": 896,
+              "mean": 0.012393322385313306,
+              "median": 0.011758476146496832,
+              "maximum": 0.11077172309160233
+            }
+          },
+          "forecast": {
+            "action": {
+              "total_count": 2048,
+              "missing_count": 0,
+              "count": 2048,
+              "mean": 0.0063645205576676744,
+              "median": 0.006406481610611081,
+              "maximum": 0.00736484001390636
+            },
+            "sensor": {
+              "total_count": 0,
+              "missing_count": 0,
+              "count": 0
+            }
+          }
+        },
+        "readout_seconds": {
+          "total_count": 1536,
+          "missing_count": 0,
+          "count": 1536,
+          "mean": 0.0011813832202278718,
+          "median": 0.0011737614404410124,
+          "maximum": 0.009711078135296702
+        },
+        "local_bound": {
+          "total_count": 3968,
+          "missing_count": 0,
+          "count": 3968,
+          "mean": 0.12011448450731288,
+          "median": 0.0,
+          "maximum": 1.0
+        },
+        "omitted_mass": {
+          "total_count": 3968,
+          "missing_count": 3968,
+          "count": 0
+        },
+        "failure_count": 0
+      },
+      "mixture2": {
+        "history_tv": {
+          "total_count": 1024,
+          "missing_count": 0,
+          "count": 1024,
+          "mean": 0.06555243502532283,
+          "median": 0.005885793101853885,
+          "maximum": 0.9774071572226325
+        },
+        "history_state_bytes": {
+          "total_count": 1024,
+          "missing_count": 0,
+          "count": 1024,
+          "mean": 1645.3125,
+          "median": 1800.0,
+          "maximum": 1800
+        },
+        "history_operation_post_bytes": {
+          "total_count": 1920,
+          "missing_count": 0,
+          "count": 1920,
+          "mean": 1588.3333333333333,
+          "median": 1800.0,
+          "maximum": 1800
+        },
+        "forecast_operation_post_bytes": {
+          "total_count": 2048,
+          "missing_count": 0,
+          "count": 2048,
+          "mean": 1742.1875,
+          "median": 1800.0,
+          "maximum": 1800
+        },
+        "instrumented_update_seconds": {
+          "history": {
+            "action": {
+              "total_count": 1024,
+              "missing_count": 0,
+              "count": 1024,
+              "mean": 0.0001276889972814388,
+              "median": 0.00012231804430484772,
+              "maximum": 0.0010428850073367357
+            },
+            "sensor": {
+              "total_count": 896,
+              "missing_count": 0,
+              "count": 896,
+              "mean": 0.0003675321963133423,
+              "median": 0.00036047957837581635,
+              "maximum": 0.0007670258637517691
+            }
+          },
+          "forecast": {
+            "action": {
+              "total_count": 2048,
+              "missing_count": 0,
+              "count": 2048,
+              "mean": 0.00012096842601749813,
+              "median": 0.00011851859744638205,
+              "maximum": 0.0013554450124502182
+            },
+            "sensor": {
+              "total_count": 0,
+              "missing_count": 0,
+              "count": 0
+            }
+          }
+        },
+        "readout_seconds": {
+          "total_count": 1536,
+          "missing_count": 0,
+          "count": 1536,
+          "mean": 0.000654521197854289,
+          "median": 0.000655055046081543,
+          "maximum": 0.0007928900886327028
+        },
+        "local_bound": {
+          "total_count": 3968,
+          "missing_count": 3968,
+          "count": 0
+        },
+        "omitted_mass": {
+          "total_count": 3968,
+          "missing_count": 0,
+          "count": 3968,
+          "mean": 0.008854122387889489,
+          "median": 0.0,
+          "maximum": 0.49556515313724625
+        },
+        "failure_count": 0
+      },
+      "mixture4": {
+        "history_tv": {
+          "total_count": 1024,
+          "missing_count": 0,
+          "count": 1024,
+          "mean": 0.0011835659601115854,
+          "median": 4.1961853719172674e-16,
+          "maximum": 0.10283003362898158
+        },
+        "history_state_bytes": {
+          "total_count": 1024,
+          "missing_count": 0,
+          "count": 1024,
+          "mean": 13383.59375,
+          "median": 12200.0,
+          "maximum": 26000
+        },
+        "history_operation_post_bytes": {
+          "total_count": 1920,
+          "missing_count": 0,
+          "count": 1920,
+          "mean": 12909.0625,
+          "median": 10700.0,
+          "maximum": 26000
+        },
+        "forecast_operation_post_bytes": {
+          "total_count": 2048,
+          "missing_count": 0,
+          "count": 2048,
+          "mean": 15821.09375,
+          "median": 16800.0,
+          "maximum": 26000
+        },
+        "instrumented_update_seconds": {
+          "history": {
+            "action": {
+              "total_count": 1024,
+              "missing_count": 0,
+              "count": 1024,
+              "mean": 0.00014186024668561004,
+              "median": 0.00013929489068686962,
+              "maximum": 0.0006905540358275175
+            },
+            "sensor": {
+              "total_count": 896,
+              "missing_count": 0,
+              "count": 896,
+              "mean": 0.0006327781684376532,
+              "median": 0.0005526915192604065,
+              "maximum": 0.0022307829931378365
+            }
+          },
+          "forecast": {
+            "action": {
+              "total_count": 2048,
+              "missing_count": 0,
+              "count": 2048,
+              "mean": 0.00013866617166513606,
+              "median": 0.0001390610123053193,
+              "maximum": 0.001076294807717204
+            },
+            "sensor": {
+              "total_count": 0,
+              "missing_count": 0,
+              "count": 0
+            }
+          }
+        },
+        "readout_seconds": {
+          "total_count": 1536,
+          "missing_count": 0,
+          "count": 1536,
+          "mean": 0.0006890124100209505,
+          "median": 0.0006869524950161576,
+          "maximum": 0.0011649979278445244
+        },
+        "local_bound": {
+          "total_count": 3968,
+          "missing_count": 3968,
+          "count": 0
+        },
+        "omitted_mass": {
+          "total_count": 3968,
+          "missing_count": 0,
+          "count": 3968,
+          "mean": 0.0002519439785515426,
+          "median": 0.0,
+          "maximum": 0.13574438498091612
+        },
+        "failure_count": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-23T10:06:11.160177+00:00",
+  "scope": "Saved queued-profile cadence and reservation integrity only",
+  "job_id": "24851617",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/d2_profile_queue_cadence_accept_20261023T100611Z.md",
+  "review_sha256": "970f61e538c9ed2afd128bbf2c91a22912c787ad15321205b0c1f5f37503c335",
+  "bound_files_sha256": {
+    "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_profile_20261023T093321Z_e932ba5d/manifest.json": "400804e371aee751e0488ca18f319a5f578fa05b54be908050dbed94a4a1404a",
+    "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_profile_20261023T093321Z_e932ba5d/scheduler_preflight.json": "22c7f536b5bd6b6bf39dd7c0f1d96e61cafe4d1fe12e35a9e210b5b45fe4b7a8",
+    "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_profile_20261023T093321Z_e932ba5d/submission.json": "51063921254a85a6e005cf36546c67318c73eda2b9e0d31b85768150c6440b3f",
+    "/home/euhid/qiwm_nibi/research_revision/pilot_budget.json": "1375ffd33be483466e9935d1e3e6499aeb1bcf104c574697dea8aaa60ba9e767",
+    "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_profile_20261023T093321Z_e932ba5d/monitor_20261023T094904Z.json": "95b53f5c6dc2e896dfa512fc7b5a7a571157a2852a036fe23c1c112ad1aa8d80",
+    "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_profile_20261023T093321Z_e932ba5d/monitor_20261023T095421Z.json": "ae8aa6057581aa57c33733987a6465c2ffabba30f9f0b9b9a1a814a2a155cc0e",
+    "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_profile_20261023T093321Z_e932ba5d/monitor_20261023T095936Z.json": "5f478e28ff3699e2a5b874f62463ec31d41ee874ed6cc2f00b0668d5be081033",
+    "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_profile_20261023T093321Z_e932ba5d/monitor_20261023T100436Z.json": "85d1d2604634b0978d5308dceffa0fa469092eaa64faea592af11870a8f8c5c6"
+  },
+  "last_observed_state": "PENDING",
+  "last_observed_utc": "2026-10-23T10:04:36Z",
+  "submission_accepted": false,
+  "numerical_success": false
+}

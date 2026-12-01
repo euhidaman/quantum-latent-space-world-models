@@ -1,0 +1,17 @@
+# Scale gauge and optimization geometry in the implemented filter
+
+Status: derivation from models.py; independent review accepted: ../../reviews/portfolio_parameterization_geometry_math_accept_20261020T121430Z.md. No model execution or new experiment. This concerns the current parameterization, not all quantum-inspired models.
+
+For full-column-rank W, code computes L=chol(W†W), Q(W)=W L^{-†}. For positive real c, L(cW)=c L(W), hence Q(cW)=Q(W). For a nonzero complex scalar c, Q(cW)=(c/|c|)Q(W); the common phase cancels in every K rho K†. Therefore the instrument is unchanged by a common nonzero scaling of the stacked raw operator matrix. This may be applied separately for each action. Global raw amplitude .2 in current initialization does not set a more/less mixing instrument than amplitude .1 would for the same random draw.
+
+By contrast, multiplying classical joint-softmax logits by a scalar changes the instrument except in degenerate cases. At near-zero logits it approaches the reset construction in INITIALIZATION_ANALYSIS.md. Additive per-input-column logit offsets are the classical softmax gauge; scaling is not. Equal raw random-normal variances or equal default learning rates do not match either initial operator dynamics or optimization geometry.
+
+For a differentiable real scalar loss F of the instrument and c>0, F(cW)=F(W). Treating complex parameters as real coordinates, the chain rule gives grad F(cW)=grad F(W)/c and the radial derivative <grad F(W),W>_R=0. These are local identities away from rank loss. Numerical floating-point Cholesky and finite checks can limit them; they are not claims that every implemented optimization trajectory is scale invariant.
+
+In idealized Adam with epsilon0, no clipping/weight decay and appropriately scaled first/second-moment history, nonzero second-moment denominators (or a specified zero-gradient convention), rescaling a parameter byc rescales its gradients by1/c and leaves the normalized update direction unchanged. A common absolute learning rate therefore changes the relative step size by1/c. To reproduce the rescaled trajectory, the corresponding learning rate would also need scaling byc. Actual epsilon1e-8, global gradient clipping, multiple parameter blocks and their moment histories prevent transferring this simple relation as an exact equivalence for our full training loop. The state factor has its own normalization gauge as well.
+
+Implication: current HQMM versus C9 differences could reflect initial contraction and parameterization-induced effective optimization, in addition to capacity. This derives a confound, not its measured contribution or a better training recipe. F4 changes duration only and cannot resolve all such differences. A subsequent matched comparison must report raw scales, normalization, initial transition/observable-memory diagnostics, gradient/clipping statistics and actual tuning resources. A fixed learning rate alone is not evidence of equal tuning quality. No sweep or new threshold follows from this note.
+
+## Prior-work boundary
+
+The general scale-invariance/effective-learning-rate issue is established normalization literature, not proposed novelty: van Laarhoven, arXiv1706.05350v1, §§3/5 and Table1 (https://arxiv.org/pdf/1706.05350v1). Our note derives its application to the implemented Cholesky instrument. No weight decay was used in F2/F4, and this source’s stochastic equilibrium assumptions and broad BatchNorm claims are not imported as facts about our code.

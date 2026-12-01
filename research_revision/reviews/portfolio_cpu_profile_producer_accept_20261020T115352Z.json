@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T11:53:52.227541+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_cpu_profile_produce_20261020T115315Z_4d25340e",
+  "manifest_sha256": "4523210e14716850ac04d69f1eefa710dad3d643386b097a716399cb6e72d068",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_cpu_profile_producer_accept_20261020T115352Z.md",
+  "review_sha256": "e4266933a0ac7af4c3c1ced030c6ab8a943dc39b98bb2a09d30a92fa19bcf8f9",
+  "scope": "F6 exact CPU producer only; dependent audit and result acceptance remain separate"
+}

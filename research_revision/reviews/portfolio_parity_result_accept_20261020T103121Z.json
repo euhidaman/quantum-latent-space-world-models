@@ -1,0 +1,17 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T10:31:21.001944+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_parity_produce_20261020T102302Z_9abeec05/report.json",
+      "sha256": "3e9a6f190573676401e8ffe2422ea79f79e58ac00f47d7727f812180afb85d2c"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_parity_audit_20261020T102503Z_a7f7aada/report.json",
+      "sha256": "b5431edbc4f80c2f78bdbe1de3924e467d66a4a1fc1f429ba442b4827a70a350"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_parity_result_accept_20261020T103121Z.md",
+  "review_sha256": "432511c22c763832fec7265e33a9d530c731af577208208f3943421c7076d569",
+  "scope": "F3 completed no-fit parity diagnostic evidence only; F4 design advice is not submission acceptance"
+}

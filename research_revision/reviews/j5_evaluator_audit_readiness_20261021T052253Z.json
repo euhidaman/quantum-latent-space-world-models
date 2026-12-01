@@ -1,0 +1,14 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-21T05:22:53.948913+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_instrument_evaluate_20261021T051843Z_7b64af65/report.json",
+      "sha256": "04b51d97aee2acef4bb7d95c5abe7ddb55a496b2c2119a16c5008bc2d8dd227b"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/j5_evaluator_audit_readiness_20261021T052253Z.md",
+  "review_sha256": "50a403a04dcd25a9a19c9023bd55ba7a68eda9cde4cabb6bc7cb1e3878b3ed71",
+  "scope": "J5 evaluator integrity and independent-audit readiness only",
+  "milestone": "portfolio_joint_instrument_v2"
+}

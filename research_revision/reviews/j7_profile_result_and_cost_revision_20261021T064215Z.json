@@ -1,0 +1,20 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "20261021T064215Z",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_recurrent_compression_profile_retry1_20261021T063546Z_ba20e8ff/report.json",
+      "sha256": "7b1c5dc549bacdce53a7690e984f6736b46dfbeb55a75ed6caaeaf16d1e39de8"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/j7_profile_result_and_cost_revision_20261021T064215Z.md",
+  "review_sha256": "462b6d8535ca69de68e448f0c60c45804bee5348e416a34fdc440011b02a907c",
+  "milestone": "portfolio_recurrent_compression_v2",
+  "scope": "Completed correctness/profile evidence only; original resource_admission=false retained. Prospective 1.30CPUh resource revision accepted for preparation, not executable submission.",
+  "original_resource_admission": false,
+  "prospective_cpu_cap": 1.3,
+  "prospective_requests_seconds": [
+    1860,
+    2640
+  ]
+}

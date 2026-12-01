@@ -1,0 +1,21 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T11:23:15.957377+00:00",
+  "evidence": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/archive/historical_setup_inclusion_20261020T112223Z/fresh_accounting.json",
+      "sha256": "9fdeb66d30f808daa2a1eae23a9814f5bab86e91753aa01eb1534734d3b095cd"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/archive/historical_setup_inclusion_20261020T112223Z/pilot_budget_before.json",
+      "sha256": "fe800f6acf1e8934bfc97625ab5eba5dc982996deba53c2a72256d71acc5e412"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/archive/historical_setup_inclusion_20261020T112223Z/pilot_budget_after.json",
+      "sha256": "16593795294d4079c0e136d485041b74b1bcb49b2350880ae69c1d3624feac31"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/historical_preparation_accounting_accept_20261020T112315Z.md",
+  "review_sha256": "df82189d710800ad973b61a966e3f525d227ab72f7a03ceae45f3ae50fd5885b",
+  "scope": "Exactly-once historical accounting import only; no submission authorization"
+}

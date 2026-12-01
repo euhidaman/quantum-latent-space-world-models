@@ -1,0 +1,18 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-21T14:11:53.151557+00:00",
+  "milestone": "portfolio_local_dynamics_v2",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_local_dynamics_fit_cpu_20261021T134808Z_e0bcb7e9/report.json",
+      "sha256": "bf7731604065e8ef419e222979dd1ac684e8edf2189354be0438ac1a462b44d5"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_local_dynamics_audit_cpu_20261021T140747Z_e200523e/report.json",
+      "sha256": "472d6d87019ed6355390a305461c96b251997ee0b5511a732ff83e2b253dc276"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/d1_final_result_accept_20261021T141153Z.md",
+  "review_sha256": "014032e4eea794d32673a4c92a9b14fea57de2413590214498045f0644b82237",
+  "scope": "Final independently validated negative fixed D1 recipe; mechanism/practical criteria false; no family rejection or automatic new execution."
+}

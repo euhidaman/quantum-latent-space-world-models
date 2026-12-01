@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T10:52:53.426500+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_capacity_produce_20261020T105124Z_f2c0a1b6",
+  "manifest_sha256": "2c66ddbd81b9cee4fdc7b0c420dfb0bb5b5a75e1f95107f534e3f0d2eadd9854",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_capacity_producer_accept_20261020T105253Z.md",
+  "review_sha256": "176eead379f0b65d2ca4303ff17d96d37d93a0268613b388680824bdf8b3e2ab",
+  "scope": "One F5 fixed CPU capacity producer only; dependent audit separately gated"
+}

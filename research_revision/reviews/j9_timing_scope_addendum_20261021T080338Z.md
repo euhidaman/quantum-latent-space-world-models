@@ -1,0 +1,3 @@
+# ACCEPT — timing-scope clarification to J9 material review
+
+The accepted sources record aggregate mixture-history and query timings, per-K retained bytes, and per-K structural-fixture timings. This is sufficient for the bounded correctness/task-selection and accuracy-versus-retained-memory question. It does not provide a per-K actual-run runtime frontier; structural timings must not be labeled as that frontier or used to claim actual K128 runtime superiority. No numerical rerun or source edit is required by this clarification. Before any later tensor decision whose practical case depends on per-K runtime, resolve that missing comparison explicitly. Material acceptance j9_material_accept_20261021T080308Z.md otherwise stands.

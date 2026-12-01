@@ -1,0 +1,18 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-21T04:39:30.019017+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_reference_evaluate_20261021T043238Z_b5c0888b/report.json",
+      "sha256": "81162ff26cbe4f5b5f435a0a15a40be21d4e67474695a43f8e5cd2e91205a168"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_reference_audit_20261021T043531Z_052173e3/report.json",
+      "sha256": "2646c90b1b112ea49962eb2eb291b2d5822217a697eb5cf3a95e333de9146d87"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/j3_final_result_accept_20261021T043930Z.md",
+  "review_sha256": "0b0592f5ae14fcce492cfdf785a18f2058f3ec5ee4e139582256cab1c03a0fd8",
+  "scope": "Audited finite reference/oracle classical compression target only; no quantum or deployed filtering advantage",
+  "milestone": "portfolio_joint_reference_v2"
+}

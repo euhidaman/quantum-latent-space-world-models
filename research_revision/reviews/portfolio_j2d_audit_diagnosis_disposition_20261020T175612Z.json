@@ -1,0 +1,13 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T17:56:12.656616+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_predictive_refinement_audit_diagnose_20261020T174355Z_b1b53b82/report.json",
+      "sha256": "2e5dd28c655530a2efedcc8aa47e37ccfc38eb6c162e0c325d7f9fa188bc7dd5"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2d_audit_diagnosis_disposition_20261020T175612Z.md",
+  "review_sha256": "0c065be26532f889a9ef8f672b934225644557cdf526a2e023dc0e7d15840f96",
+  "scope": "Diagnostic evidence only. J2d optimizer replay/scientific validation remains FAILED; no producer-result acceptance."
+}

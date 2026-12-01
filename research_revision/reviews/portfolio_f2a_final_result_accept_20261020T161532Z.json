@@ -1,0 +1,17 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T16:15:32.812428+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_observation_interface_produce_20261020T155828Z_80ef8e03/report.json",
+      "sha256": "781b6f8092c275d5a21f1113a7568bad6b5ce83ff0f10618c15b60d43cb8380c"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_observation_interface_audit_20261020T160648Z_80a99ff5/report.json",
+      "sha256": "4c2706a980b73086436551695a37b49cb68ef49c50c550d34037d46e8999138f"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f2a_final_result_accept_20261020T161532Z.md",
+  "review_sha256": "f287b492fb72b4103bfd38ac3cd2736d0cf9f28ce3b7ed1d900aefcb58d02cb5",
+  "scope": "F2a completed continuous-observation interface correctness; no learning, reachable-history or quantum-benefit claim"
+}

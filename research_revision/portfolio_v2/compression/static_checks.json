@@ -1,0 +1,9 @@
+{
+  "syntax": "passed",
+  "sha256": {
+    "audit.py": "bbb4577a905b7371479064c0709fc1b89f2c0c176b3345b8cc46a63ef9677be9",
+    "build.py": "77bc3dde40a81ca602ed2781f8b139b189ec0c1e71619ad0275643618e6d22f7",
+    "produce.py": "8e46fcdaafac02f60aea249206c5937e0432efffd7c05889766b9cd6288f6946"
+  },
+  "numerical_checks": "Slurm only"
+}

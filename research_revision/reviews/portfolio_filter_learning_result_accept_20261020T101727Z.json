@@ -1,0 +1,17 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T10:17:27.420904+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_filter_learning_train_20261020T100521Z_d83df861/report.json",
+      "sha256": "6b81f894d407b203f236f6925ef35edb197b1d704fa3817ec776de8271ef02fa"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_filter_learning_audit_20261020T101136Z_f27b3bc1/report.json",
+      "sha256": "4bc00699fd6cfea9344feed453f8ad2d75bdc7bcf3d5353b05a64fcdd439fd7d"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_filter_learning_result_accept_20261020T101727Z.md",
+  "review_sha256": "05837dfdbaccbef398387d653b13e23dc49ee761de1b47fbc5152b2bfd02e327",
+  "scope": "Audited F2 configuration contrasts; classical competence failed, no quantum-mechanism attribution."
+}

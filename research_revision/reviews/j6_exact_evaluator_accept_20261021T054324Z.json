@@ -1,0 +1,21 @@
+{
+  "milestone": "portfolio_kraus_reduction_v2",
+  "task": "evaluate",
+  "protocol_sha256": "7778e25ec01ada1bfe55fd4b406ff416bc6e5630ee9c9cce0613ab20e6836ddf",
+  "authorization_sha256": "f30d81fb6b71e1218ca2c69a3dd1485fc8d79f87907ce929e0667722ef74e8d5",
+  "request": {
+    "account": "rrg-lajoiepy_cpu",
+    "partition": "cpubase_bycore_b1",
+    "cpus": 1,
+    "gpus": 0,
+    "wall_seconds": 120,
+    "memory_gib": 4
+  },
+  "verdict": "ACCEPT",
+  "utc": "2026-10-21T05:43:24.449612+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_kraus_reduction_evaluate_20261021T053924Z_e0811635",
+  "manifest_sha256": "d778dcc94567b479d25b9a0e608a313c52a84dba8c036ec7de9373dd3b4c1de3",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/j6_exact_evaluator_accept_20261021T054324Z.md",
+  "review_sha256": "d110966ab7ea7b957a24f914e97401d9ac9f1d40fd182d0ce49874a6c8f711ec",
+  "scope": "Exact J6 evaluator submission gate; not result acceptance"
+}

@@ -1,0 +1,83 @@
+{
+  "utc": "2026-10-20T03:48:37.001947+00:00",
+  "status": "passed",
+  "scope": "CPU saved tensor inspection only; no model import/forward/backward/optimizer execution",
+  "elapsed_seconds": 0.09761468996293843,
+  "records": {
+    "purified_initial.pt": {
+      "sha256": "d884f809c3a55362607e4cb57796080fc788187286e3c0a99de210f35b5d0a27",
+      "parameters": 72482,
+      "parameter_digest": "b1b023ebe2f1890c846fb275414b57a59d83bb98b3a89311af86898cbd346b64",
+      "step": 0,
+      "rng_present": true
+    },
+    "orthogonal_initial.pt": {
+      "sha256": "8f2ccd8e1dea3917f1128d31878c1abd24fa0971c4c260f6e40a6139da20c942",
+      "parameters": 72482,
+      "parameter_digest": "b1b023ebe2f1890c846fb275414b57a59d83bb98b3a89311af86898cbd346b64",
+      "step": 0,
+      "rng_present": true
+    },
+    "purified_final.pt": {
+      "sha256": "f690571f280c0259b94c264d09e302c6218e6e9db9bdc44814d8dfc607a5c18d",
+      "parameters": 72482,
+      "parameter_digest": "e630c5c0121788f13f57c9ba7e4f809029d0115e744ae7e2ad77766aaeadf3ce",
+      "step": 13,
+      "rng_present": true,
+      "optimizer_steps": [
+        13.0
+      ],
+      "probability_sum_maxabs": 1.1920928955078125e-07,
+      "output_shapes": {
+        "features": [
+          2,
+          3,
+          256,
+          384
+        ],
+        "proprio": [
+          2,
+          3,
+          2
+        ],
+        "probabilities": [
+          2,
+          3,
+          4,
+          4
+        ]
+      }
+    },
+    "orthogonal_final.pt": {
+      "sha256": "aad23fc71577a06cf88914d0d3ea248f223a0bca010652d5af2bac4f965eabdb",
+      "parameters": 72482,
+      "parameter_digest": "74650ad3d67d82b857696e1a04ce9aef3879b6859da9ed16f533e195f1414feb",
+      "step": 13,
+      "rng_present": true,
+      "optimizer_steps": [
+        13.0
+      ],
+      "probability_sum_maxabs": 5.960464477539063e-08,
+      "output_shapes": {
+        "features": [
+          2,
+          3,
+          256,
+          384
+        ],
+        "proprio": [
+          2,
+          3,
+          2
+        ],
+        "probabilities": [
+          2,
+          3,
+          4,
+          4
+        ]
+      }
+    }
+  },
+  "initial_parameter_tensors_equal": true
+}

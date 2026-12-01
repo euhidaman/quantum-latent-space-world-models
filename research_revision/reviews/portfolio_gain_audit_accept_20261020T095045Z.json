@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T09:50:45.125203+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_gain_audit_20261020T094959Z_3c6d1fdc",
+  "manifest_sha256": "d64eba7aac37a0f8c14d96323dd9c406126ee869a059a990466085fad40c3faf",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_gain_audit_accept_20261020T095045Z.md",
+  "review_sha256": "0ad55034297ee288aa9049370ae3a73347fd98e07dfc68c28854f238c4fce5c1",
+  "scope": "Exact 60-second CPU gain audit only."
+}

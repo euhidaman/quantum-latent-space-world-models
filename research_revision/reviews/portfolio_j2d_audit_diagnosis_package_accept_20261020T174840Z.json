@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T17:48:40.352510+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_predictive_refinement_audit_diagnose_20261020T174355Z_b1b53b82",
+  "manifest_sha256": "86d906e83445eb80cd6bfb6eac111454bb61343748eca2d4cee96f2c9237e31d",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2d_audit_diagnosis_package_accept_20261020T174840Z.md",
+  "review_sha256": "8d80f5b3219f607fd60c239aedc36a1d5f7c606f78ffa42f159927512fa76773",
+  "scope": "Read-only J2d audit failure diagnostic only; original numerical scientific gate remains failed."
+}

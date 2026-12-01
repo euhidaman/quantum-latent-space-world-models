@@ -1,0 +1,124 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-23T14:46:28.177833+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_profile_retry1_20261023T144506Z_1c76324c",
+  "manifest_sha256": "c82b56ac4c829d492b9fd204e69ce6b4ce44a99872c5fc0655ddba209bf77fbd",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/d2_profile_retry1_exact_accept_20261023T144628Z.md",
+  "review_sha256": "ba7fc26509c63c3558ec3f329be10f696845da86d0735402d9fe6802c9efae15",
+  "milestone": "portfolio_multiscale_memory_v2",
+  "task": "profile_retry1",
+  "protocol_sha256": "09ef7392d3fab74a9adf335300c1e0c49ddaed8ff95ef245751bae0ba301ec4d",
+  "authorization_sha256": "f30d81fb6b71e1218ca2c69a3dd1485fc8d79f87907ce929e0667722ef74e8d5",
+  "request": {
+    "account": "rrg-lajoiepy_gpu",
+    "partition": "gpubase_bygpu_b1",
+    "cpus": 2,
+    "gpus": 1,
+    "wall_seconds": 300,
+    "memory_gib": 16
+  },
+  "source_manifest_sha256": "cb4ee47fafc9181936723a98ad9dc495d615c57fc7253548046afcb4e2f84846",
+  "source_sha256": {
+    "AUTHORIZATION_ADDENDUM.md": "63779f1272480f8eea523893085d1a8bb37cc5a898520025fbb2333017eee620",
+    "PROTOCOL.md": "09ef7392d3fab74a9adf335300c1e0c49ddaed8ff95ef245751bae0ba301ec4d",
+    "SOURCE_MANIFEST.json": "cb4ee47fafc9181936723a98ad9dc495d615c57fc7253548046afcb4e2f84846",
+    "adaptive_coordinator.py": "90647dae34ce23bcaafbb6b089d04b1cf63a7e5c6f9b3fae4676fe6c9406cc70",
+    "adaptive_round_contract.py": "f9df353c045ce61e121db82836f0379cb598ae1f9df40d64e7535e859e9f7bad",
+    "approved_routing.py": "99a321a67ae7445b08e6f515058da40eb3107ec2807950b53bea4e278d8a0833",
+    "audit.py": "3095d28fb716158226abfc4d4f3a5d18e2d44c9e429be0ed8aaea94c599408dd",
+    "audit_schema.py": "b2f52503c870a226d4f6aec2aaa3095e6db0528e1efef8333ce6faea513f883a",
+    "budget_scopes.py": "0f6bb9be33fc874792af77033d8786e00ba102042512cf12244f107c8cb9ecfb",
+    "build.py": "07fefa6b240a6affb939327b416f41fe183e33ef056ad44d669ad9bdf1d2681b",
+    "check_evidence.py": "f0e10a2c5814aba420b3bd73a398df415ef17a01ae7e731e38004bb6750a8e45",
+    "checkpoint_validation.py": "ef66f963d842d49d0289c16b89fbd60091e0857dfeb8a4b187e3b12a6c5ac344",
+    "checks.py": "4601a5f510b8304dd85a4b026e937896cb3b19ac5682a87d4f833fe63ea9e89e",
+    "data.py": "0b3069d38609766be1727f3a43c002814cecad6eeb23a145709bba3323364d40",
+    "fit.py": "f2c5f8b2c605882f3ac4a995ce228c0b3b16af6168c6dea08e8738d209aa3001",
+    "independent.py": "e3c917468d48bb29e4a1d80271fc081a10f6e9e25f1967e10c526aa53b9b56cd",
+    "installed_client_evidence.json": "eb148cee0252ec45b383c6ae504327c3a78051c955599a29db862be9843d3523",
+    "job.sh": "c2df0c281856a442e897961e42ac559b6193f280eb6ee7e1b7ea2a00e2313e8e",
+    "learning.py": "7135672e25f78d67e4f91f7ab90c6c71a4d0571de1a376f8da0bc1c62283b190",
+    "metrics.py": "1aa9aec2e558d316aef33e178aae18cce24c93a54cef910d0382b4aee8deca08",
+    "model.py": "bc98862e4d0db151e363597ff89bec5e4b0dcbc47df5a646ca41190148d0f071",
+    "portfolio_contract.py": "90e10fcdea9ef68d01a6e399e150d0d0647653d654fec8fcf7dec4794fd308f3",
+    "profile_study.py": "e88f25808bef682bcdc805c36a468184cb25797e72d0ea1566d4726b526a782d",
+    "profile_worker.py": "9e1fb25f72552fc79cf93d5cff30ac90adf8b05ae42d9956bab28b58cd288763",
+    "register.py": "12b14d87e9c4af6d556d853a0282d90b0f05565d84e235ce4b96791a85f8f676",
+    "runtime.py": "1ae05bccc4792d542e31281aa540e3c5e3589a6f6e67c791a1c3364f7cfaa709",
+    "scheduler_preflight.py": "1399078929cc583845929eddbc90b51d36f3fb152e1ea56f7edcd76bcabf7446",
+    "verify_allocation.py": "7cdde7707386581cacfd687c1e4cb2d2989564e3aad4ff4f5170b608cf1d3f49",
+    "workload_profile.py": "3dfb80ed91295a8eca709fd7c1f6a1d202090e17eb7c58d6b1feb296d3e90eea"
+  },
+  "prerequisite_reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_checks_20261023T092518Z_76deacae/report.json",
+      "sha256": "f0a675aa7f04fbd6b9177d3b96f32c0508e18ae54c7f2a6ca58b96f569c6768b"
+    }
+  ],
+  "target": {
+    "manifest": {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_checks_20261023T092518Z_76deacae/manifest.json",
+      "sha256": "c736385dc06784ce1bb625b36ffc45f1a4e64b102e47413a788a590f4236ce1a"
+    },
+    "report": {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_checks_20261023T092518Z_76deacae/report.json",
+      "sha256": "f0a675aa7f04fbd6b9177d3b96f32c0508e18ae54c7f2a6ca58b96f569c6768b"
+    },
+    "allocation": {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_checks_20261023T092518Z_76deacae/allocation_check.json",
+      "sha256": "c8a3d839db185afccbbfb0628be3ef2ce522007c31bba987505257622b12ce7b"
+    },
+    "accounting": {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_checks_20261023T092518Z_76deacae/accounting_20261023T093041839073Z.json",
+      "sha256": "eaee9babb8f6c007677f501a670656c9d30d05af37d36708ce421af8fab42219"
+    }
+  },
+  "retry_evidence": {
+    "0": {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_profile_20261023T093321Z_e932ba5d/manifest.json",
+      "sha256": "400804e371aee751e0488ca18f319a5f578fa05b54be908050dbed94a4a1404a"
+    },
+    "1": {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_profile_20261023T093321Z_e932ba5d/report.json",
+      "sha256": "ccd07b664c28338fe8aea29ac0e2167f1908a7055709d85bd8468daf3ab8b95c"
+    },
+    "2": {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_profile_20261023T093321Z_e932ba5d/allocation_check.json",
+      "sha256": "3ee53c05bfe248314300da018435318f1ffbca31cf50e4f4a8d6a2a136659af3"
+    },
+    "3": {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_profile_20261023T093321Z_e932ba5d/accounting_20261023T143402282690Z.json",
+      "sha256": "5e40ceea099436fdb7906910a3e89cb3216567252d2bafc37f73a88f681cdf19"
+    },
+    "4": {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_profile_20261023T093321Z_e932ba5d/slurm.out",
+      "sha256": "780cee9d9729c5a9c78e14586e1967851159add911b387c41ba84e1f553dc336"
+    },
+    "5": {
+      "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_multiscale_memory_v2_profile_20261023T093321Z_e932ba5d/q_tree_profile_checkpoint.pt",
+      "sha256": "02c167b81640708c2e0e9333d0901de10ecdaa1cc2ef785484a96f5b8ac27bdf"
+    },
+    "6": {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_profile_20261023T093321Z_e932ba5d/checkpoint_validation.py",
+      "sha256": "6a0d57e553bd439f4daaf5312e628d2ecf82577b63ab98d59edbad42766cff33"
+    },
+    "7": {
+      "path": "/home/euhid/qiwm_nibi/research_revision/scripts/portfolio_contract.py",
+      "sha256": "90e10fcdea9ef68d01a6e399e150d0d0647653d654fec8fcf7dec4794fd308f3"
+    },
+    "8": {
+      "path": "/home/euhid/qiwm_nibi/research_revision/scripts/adaptive_coordinator.py",
+      "sha256": "90647dae34ce23bcaafbb6b089d04b1cf63a7e5c6f9b3fae4676fe6c9406cc70"
+    },
+    "correction_review": {
+      "path": "/home/euhid/qiwm_nibi/research_revision/reviews/d2_profile_failure_correction_plan_accept_20261023T143703Z.json",
+      "sha256": "daf4eab58d26260581d4251251dc32aa42248daf19283fec8e6e97c108ec1327"
+    },
+    "correction_review_text": {
+      "path": "/home/euhid/qiwm_nibi/research_revision/reviews/d2_profile_failure_correction_plan_accept_20261023T143703Z.md",
+      "sha256": "79c14d8670f7e0ad2b6c52a31d1e513192cf8c10d183e7f20ffcb793a478a4ed"
+    }
+  },
+  "retry_of_job_id": "24851617",
+  "scope": "Exact one bounded implementation-only profile_retry1; mandatory fresh coordinator preflight/full reservation; no resource result or fit acceptance"
+}

@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T14:45:08.476991+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_common_em_audit_20261020T144403Z_e0d12815",
+  "manifest_sha256": "045e1e0e90f35f48f434ed1636602aa7aab5a98d5a9dbbf93b011ef0d46908ec",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_common_em_audit_accept_20261020T144508Z.md",
+  "review_sha256": "cb23e7803867fc825300fbaabd3f73da5bd4f081746e414c622d526b2f093058",
+  "scope": "Exact F11 independent no-fitting CPU audit only; final competence/result acceptance pending."
+}

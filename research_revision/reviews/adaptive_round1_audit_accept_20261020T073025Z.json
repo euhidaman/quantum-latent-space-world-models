@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T07:30:25.833863+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r1_audit_20261020T072934Z_8d056421",
+  "manifest_sha256": "a993d9333b451aa62a1dcd7f2fc894a721bee4841e4b2e3c20b896cbf1705872",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/adaptive_round1_audit_accept_20261020T073025Z.md",
+  "review_sha256": "ab309761c1c991f1bc021d5f6a19fa40acae4bb6a5b70925d12ab0c3267c7c69",
+  "scope": "One180-second CPU saved-output audit only; fresh preflight/reservation required"
+}

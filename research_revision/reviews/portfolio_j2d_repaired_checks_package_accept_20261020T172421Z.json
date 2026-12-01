@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T17:24:21.204903+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_predictive_refinement_checks_repaired_20261020T172321Z_02c8e124",
+  "manifest_sha256": "0587422dfb006318cc9631cd74d5d0bc6ffe0ce24486c2b3a3d194b00e5b73e1",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2d_repaired_checks_package_accept_20261020T172421Z.md",
+  "review_sha256": "3cc5ada01d18db5929f5546c11fea64072fc7cc00b920371540b1ebac57c5a98",
+  "scope": "Revision2 correctness/profile only; no producer or scientific-result admission."
+}

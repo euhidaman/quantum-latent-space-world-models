@@ -1,0 +1,21 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T18:15:15.998822+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_visual_interface_checks_20261020T181407Z_01536543",
+  "manifest_sha256": "c91b86a5eb9eb304642d188b48fd01b38f0e2fddc31102ac507b6474b59b9bb3",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_v2_visual_checks_exact_accept_20261020T181515Z.md",
+  "review_sha256": "20d884d9e2cc81ee0c3f30befebb0cb23d0910e324d05a18c8640462fa777d43",
+  "scope": "Exact CPU checks only; corrected V2 material source reviewed; future producer and audit require their own gates",
+  "milestone": "portfolio_visual_interface_v2",
+  "task": "checks",
+  "protocol_sha256": "434ec2d680cc73018f59959305e50a55e52d5be0ce491f30cf2444859c6eabf2",
+  "authorization_sha256": "f30d81fb6b71e1218ca2c69a3dd1485fc8d79f87907ce929e0667722ef74e8d5",
+  "request": {
+    "account": "rrg-lajoiepy_cpu",
+    "partition": "cpubase_bycore_b1",
+    "cpus": 1,
+    "gpus": 0,
+    "wall_seconds": 60,
+    "memory_gib": 4
+  }
+}

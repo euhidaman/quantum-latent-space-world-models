@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T14:27:50.426213+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_common_law_produce_20261020T142651Z_0af6317f",
+  "manifest_sha256": "50699d76c4437e6e4372c6cfc9497d079dc663b3639cffff93f580de1482d2ad",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_common_law_producer_accept_20261020T142750Z.md",
+  "review_sha256": "c6ace67f70a096ce296afc89988741277588801f52601ea4027a8c8905b3a005",
+  "scope": "Exact F10 CPU correctness/profile producer only; 9x25 fixed engineering updates; dependent audit and downstream fitting separately gated."
+}

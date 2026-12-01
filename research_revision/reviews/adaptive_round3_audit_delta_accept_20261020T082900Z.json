@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T08:29:00.404587+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r3_audit_20261020T082805Z_e27ece2d",
+  "manifest_sha256": "9fce77e65d57eea3a538ee197599285163441e3d09d0beb71984118d6aaedd46",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/adaptive_round3_audit_delta_accept_20261020T082900Z.md",
+  "review_sha256": "f9bfe93442441b2d1ac95ce1202a2de024953a86d81f2e95b5bb4b09670cde41",
+  "scope": "Replacement final-round CPU audit snapshot, 60 seconds only."
+}

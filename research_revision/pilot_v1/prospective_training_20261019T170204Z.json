@@ -1,0 +1,14 @@
+{
+  "utc": "2026-10-19T17:02:04.547710+00:00",
+  "status": "AST syntax checks only; training runtime pending",
+  "sha256": {
+    "/home/euhid/qiwm_nibi/research_revision/pilot_v1/train_auxiliary.py": "ecbaea3e345384d7dbc9d1a27a978ccbe1adbe8f93436cdadf5d2babd7ce80ff",
+    "/home/euhid/qiwm_nibi/research_revision/pilot_v1/analyze_report.py": "989a0d5bb557688f97f6fca94b659ff43f06bd8a373747d6633752d4af6aa37a",
+    "/home/euhid/qiwm_nibi/research_revision/pilot_v1/MATH_MAPPING.md": "352352e3c6ab5ce5f1944f5d7e20f1adaa30ff46f0cb8742c2682f3bf39cc7f0",
+    "/home/euhid/qiwm_nibi/research_revision/pilot_v1/PROTOCOL.md": "798a85ab25c1b93071fbff5230393fef38f79a444f9b12dea020e680c857bae9",
+    "/home/euhid/qiwm_nibi/research_revision/pilot_v1/config.json": "c8b04a11803c22a2e0a7c88cb487a6efbdc33c15c780a983bfd5f7c1fbd311ad",
+    "/home/euhid/qiwm_nibi/research_revision/pilot_v1/data_manifest.json": "2da95b2cb55035bb48ab08016098ed54144f4bdea4030c40f927161f16a63d0f",
+    "/home/euhid/qiwm_nibi/src/qiwm_nibi/auxiliary.py": "f4da9c3a176558d33078bf5e095e27b90cb0c6efcc7e0900b4f34c243f1e154e"
+  },
+  "operational_amendment": "Explicitly assert4complete arm/seed pairs and matched initial weight/batchstream hashes; implements existing matched-control requirement beforefeaturescores."
+}

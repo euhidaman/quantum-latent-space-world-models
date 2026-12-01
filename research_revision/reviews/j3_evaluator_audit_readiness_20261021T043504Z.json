@@ -1,0 +1,14 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-21T04:35:04.500158+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_reference_evaluate_20261021T043238Z_b5c0888b/report.json",
+      "sha256": "81162ff26cbe4f5b5f435a0a15a40be21d4e67474695a43f8e5cd2e91205a168"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/j3_evaluator_audit_readiness_20261021T043504Z.md",
+  "review_sha256": "4cf186e1f3e9903aa1c431bc34d494aee9c89664484da500a8e8fab3dda65cd1",
+  "scope": "J3 producer completeness/provenance and audit readiness only; scientific conclusion pending",
+  "milestone": "portfolio_joint_reference_v2"
+}

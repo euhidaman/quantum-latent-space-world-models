@@ -1,0 +1,19 @@
+{
+  "verdict": "ACCEPT",
+  "disposition": "accepted_failed_record_and_closure",
+  "utc": "2026-10-21T07:38:08.704717+00:00",
+  "milestone": "portfolio_representative_diagnostic_v2",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_representative_profile_20261021T073120Z_66b60849/report.json",
+      "sha256": "5973a9bf409647fe248d96d6e58e490269824cac4773a08b0a0ff38155b9b6f1"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/j8_final_failed_disposition_20261021T073808Z.md",
+  "review_sha256": "2813ba501fec0384e50d76db0e40510a56914faa340f604f0fa4a547649b1204",
+  "scientific_validation_passed": false,
+  "resource_admission_passed": false,
+  "eligible_as_passed_execution_prerequisite": false,
+  "permitted_follow_on_execution": false,
+  "scope": "Integrity/accounting/frozen-stop acceptance of failed J8 profile only; no numerical or scientific acceptance"
+}

@@ -1,0 +1,13 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-21T03:41:28.827785+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_numerics_diagnose_20261021T033633Z_a0c50aa4/report.json",
+      "sha256": "7449ff401dd9a7324242f52009082bfaa9b2c9a64bdee724ada516aa7be31cd2"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f3_numerics_result_accept_20261021T034128Z.md",
+  "review_sha256": "00318a3f5c8777ec0689f3a606a351acda0f5fb880ff99747023fd89f0a90c54",
+  "scope": "Diagnostic completion/evidence only; original F3 numerical gate failed and final scientific acceptance blocked."
+}

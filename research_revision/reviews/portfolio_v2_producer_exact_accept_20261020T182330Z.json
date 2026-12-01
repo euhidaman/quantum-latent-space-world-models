@@ -1,0 +1,21 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T18:23:30.186519+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_visual_interface_produce_20261020T182238Z_7ee24eee",
+  "manifest_sha256": "31e6038a8b27ac3c1cd7faa0e5fdd1ebbaf46dff80401b68658706b162914644",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_v2_producer_exact_accept_20261020T182330Z.md",
+  "review_sha256": "f90102780f6a1f28a2a61efed6e0d0c6ab5d292e99ca7787754c17e380d12277",
+  "scope": "Exact V2 GPU producer only; scientific interpretation and dependent audit await independent result gates",
+  "milestone": "portfolio_visual_interface_v2",
+  "task": "produce",
+  "protocol_sha256": "12b9b687b2cd06d2ac4a3a3c4d81d47983920e3f9fcf808805415f05f3863a1d",
+  "authorization_sha256": "f30d81fb6b71e1218ca2c69a3dd1485fc8d79f87907ce929e0667722ef74e8d5",
+  "request": {
+    "account": "rrg-lajoiepy_gpu",
+    "partition": "gpubase_bygpu_b1",
+    "cpus": 2,
+    "gpus": 1,
+    "wall_seconds": 240,
+    "memory_gib": 16
+  }
+}

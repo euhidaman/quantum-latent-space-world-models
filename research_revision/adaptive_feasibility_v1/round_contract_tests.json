@@ -1,0 +1,1 @@
+{"status": "passed", "rejected_cases": ["missinghead", "unacceptedhead", "missingreview", "missinggate", "wrongprotocol", "wrongtask", "duplicate_tasklist", "duplicate_round", "fourthround", "wrongnumber", "duplicate_submission", "out_of_order"], "valid_first_round_admitted": true}

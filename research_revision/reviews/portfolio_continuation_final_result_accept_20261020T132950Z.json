@@ -1,0 +1,17 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T13:29:50.331398+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_continuation_train_20261020T103302Z_debada98/report.json",
+      "sha256": "5aa9de3fa7cb824bb5474985d314cb04cb6f55541ea7bd5b7d84693da190e64f"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_continuation_audit_20261020T132606Z_698f3c77/report.json",
+      "sha256": "a391ac8bdd5e34c1af469395538bb215132b8d417f96487da7930b5eabed00a9"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_continuation_final_result_accept_20261020T132950Z.md",
+  "review_sha256": "b25caf94d46d7bcd1076cb0ae3d5ff2db5c6e8780c1c6c430510333dfd6518f8",
+  "scope": "F4 complete validated duration improvement with both scientific competence gates failed; next test recommendation only"
+}

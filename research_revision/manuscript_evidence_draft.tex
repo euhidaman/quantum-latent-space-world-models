@@ -1,0 +1,463 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,hyperref}
+\title{Structured Recurrent States for Action-Conditioned Visual Prediction:\\
+Evidence and Open Questions}
+\author{Internal research draft; authorship and venue not finalized}
+\date{20 October 2026}
+\begin{document}
+\maketitle
+\noindent\textbf{Status.} This is an evidence-backed methods and limitations draft,
+not a submission-ready paper. No positive-results abstract is claimed.
+The visual diagnostics fail their competence gates. The separate categorical
+complex filter passes basic competence but loses to a competent classical EM
+reference and fails its predeclared improvement screen; independent final review accepts the verified negative evidence. Planned experiments
+are identified explicitly; no SOTA, calibrated uncertainty, planning improvement,
+or quantum computational advantage is established.
+
+\section{Problem and contribution boundary}
+We seek a useful action-conditioned visual world model whose recurrent memory
+supports a precise, falsifiable structured-belief hypothesis. The present evidence
+does not establish that hypothesis. DINO-WM and JEPA-WM distinguish pretrained
+visual features from a trained action-conditioned predictor and planner
+\cite{zhou2025dinowmworldmodelspretrained,terver2026drivessuccessphysicalplanning}.
+V-JEPA's action-conditioned branch is likewise separate from video representation
+pretraining \cite{assran2025vjepa2selfsupervisedvideo}.
+Current efficiency alternatives include jointly trained LeWM and adaptive latent
+capacity \cite{maes2026leworldmodelstableendtoendjointembedding,achituve2026adaptivelatentcapacityworld}.
+Their data, planner, history, representation and tuning protocols must be aligned
+before numerical comparison.
+
+Density-state or unitary JEPA framing alone is not novel:
+UWM-JEPA and Quantum-Structured World Models directly overlap this premise
+\cite{radha2026uwmjepapredictiveworldmodels,jiang2026quantumstructuredworldmodelsqswms}.
+Born and purified tensor models and their representation relationships are prior
+work \cite{han2018unsupervisedgenerativemodelingusing,glasser2019expressivepowertensornetworkfactorizations,
+srinivasan2020quantumtensornetworksstochastic}.
+The candidate contribution is instead a demonstrable mechanism and practical
+cost boundary under strong classical controls. It remains a proposal.
+
+\section{Historical visual-core implementation and exact classical representation}
+Frozen DINO features are $z_0\in\mathbb{R}^{256\times384}$, normalized initial
+proprioception $u_0\in\mathbb{R}^2$, and each action block $a_t\in\mathbb{R}^{10}$
+contains five elementary two-dimensional actions. The current bridge mean-pools
+patches and maps the resulting 386-dimensional input through widths 64 and 128.
+Its normalized output defines $A\in\mathbb{C}^{16\times4}$ and
+\[
+ \rho=AA^\dagger,\qquad \operatorname{tr}\rho=\|A\|_F^2=1,\qquad
+ \rho\succeq0,\quad\operatorname{rank}\rho\leq4.
+\]
+There are 128 stored real coordinates and 111 generic exact-rank-four density
+degrees of freedom. The normalized factor has a right-unitary $U(4)$ gauge.
+Action-conditioned skew-Hermitian generators give $A_{t+1}=\exp(G(a_t))A_t$.
+This preserves the full density spectrum and von Neumann entropy; it does
+not imply invariant fixed-basis outcome entropy or invariant subsystem spectra.
+
+The readout $p_i=\sum_\alpha |A_{i\alpha}|^2$ feeds a positional neural decoder
+for features and proprioception. These normalized internal populations are not
+declared probabilities of physical outcomes. The objective is deterministic
+feature MSE plus $0.1$ times normalized proprioception MSE. No host prediction
+or future observation enters replacement inference. There is no observation
+instrument, tensor-chain compression or calibrated likelihood in this code.
+
+For $U=X+iY$ and $A=B+iC$, define
+\[
+ R(U)=\begin{bmatrix}X&-Y\\Y&X\end{bmatrix},\qquad
+ R(A)=\begin{bmatrix}B\\C\end{bmatrix}.
+\]
+Then $R(UA)=R(U)R(A)$ and $R(\exp G)=\exp R(G)$.
+The same computation and gradients have an exact real-arithmetic representation.
+A numerical CPU test gave maximum forward difference $1.33\cdot10^{-15}$ and
+gradient difference $1.43\cdot10^{-13}$ in float64. A generic real orthogonal
+control is a different operator family, not this equivalence oracle.
+No classical-hardware quantum advantage follows.
+
+\section{Observed failure and bounded diagnosis}
+The untouched official Wall baseline passed loading, action-causality,
+repeatability, weight-integrity and CPU/GPU consistency checks.
+This is interface evidence, not a reproduction of planning performance.
+The subsequent learned purified and orthogonal replacements both lost to
+persistence on four reused development trajectories. Their feature MSEs were
+approximately $1.885$ against persistence $0.5143$, with no consistent
+purified-family advantage. All runs and negative outcomes are retained.
+
+The new diagnostic fixed two seeds, three tiny-subset windows and separate
+development trajectories before execution. It performed 14 fits and 13,000
+updates, separating initial reconstruction from future prediction. For
+$e_0=\hat z_0-z_0$ and
+$e_\Delta=(\hat z_t-\hat z_0)-(z_t-z_0)$,
+\[
+ \operatorname{MSE}_t=
+ \mathbb{E}e_0^2+\mathbb{E}e_\Delta^2+
+ 2\mathbb{E}(e_0e_\Delta).
+\]
+Cross terms are retained; this identity does not causally allocate percentages
+of failure to components.
+
+The classical diagnostic uses a per-patch GRU with width 32, identical paired
+initial weights, and absolute, initial-input-residual and trained action-blind
+arms. The residual head adds the initial observation, not a host prediction.
+It carries 8192 evolving state scalars and retains the initial feature tensor.
+This is not a memory-matched comparison to the 128-scalar original core.
+
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Frozen prerequisite & Observed quantity & Required value\\
+\midrule
+Old H0 feature error / target energy & $0.1827$--$0.1837$ & $\leq0.01$\\
+Tiny residual H1 feature / persistence & $0.2073$--$0.2212$ & $\leq0.10$\\
+Tiny residual H3 feature / persistence & $0.1463$--$0.1502$ & $\leq0.10$\\
+Development H1 feature / persistence & $\approx0.971$ & $\leq0.90$\\
+Development H3 feature / persistence & $0.8317$--$0.8400$ & $\leq0.90$\\
+\bottomrule
+\end{tabular}
+\end{center}
+All four aggregate gates failed: H0 reconstruction, tiny future fitting,
+development competence and action-information improvement on both endpoints.
+Proprioception improves with recorded actions, but the trained blind control
+has lower development feature error. This is endpoint-dependent action
+information, not an absence of action use.
+The preserved thresholds are not weakened after inspection.
+
+GPU allocation was 147 seconds on one H100 and two CPUs; runner time was
+114.625 seconds. Patch-GRU checked training updates took approximately
+3.85--3.95 ms each in this small workload. Reported allocator peaks include
+resident data and are not total-device memory. Saved-tensor CPU verification
+recomputed metrics, prior-result parity, decomposition and all 21 tensor hashes.
+Independent review is recorded separately from these automated checks.
+
+\subsection{Conditional visual-head diagnosis}
+With the learned recurrent features fixed, an affine visual-head least-squares
+refit reduces tiny training feature MSE from 0.047632722 to 0.044632894
+(seed 17) and 0.046837789 to 0.043655953 (seed 29). Both still miss the
+historical tiny-fit criterion. The 2304-by-33 designs have full column rank;
+FP64 solutions and their actual FP32 replay were audited independently from
+saved tensors. All nonvisual parameters and proprioceptive predictions remain
+unchanged. This establishes conditional head suboptimality, not generalization
+or a quantum-inspired benefit. A failed cross-device numerical-parity check,
+its explicitly revised arithmetic tolerance, and its compute cost are retained.
+The completed stage used 41 CPU allocation seconds, including that failure.
+
+\subsection{Adaptive continuation and state-conditioned readout}
+A fixed-duration continuation compared recorded and blind action inputs with
+three paired seeds. Twelve final fits completed; continued seeds improved tiny
+fit but worsened development feature error at both endpoints. All three
+scientific gates remained failed. Forty same-backend GPU replays were bit-exact;
+the original CPU elementwise parity failure remains recorded, although its
+largest aggregate MSE drift was only $7.17\cdot10^{-9}$.
+
+A second, fixed train-only anchored Gaussian readout retained all recurrent
+parameters and proprioceptive forecasts. It improved tiny visual fit but still
+missed the H1 threshold. On development data, recorded-action H1 feature MSE was
+$0.333$--$0.438$, against persistence $0.292$; H3 was $0.764$--$0.886$, against
+$0.643$. All twelve H1/H3 recorded/blind comparisons worsened against the saved
+recurrent visual heads. A future-state oracle query also lost to persistence.
+The fixed kernel, sparse spatial coverage and coefficient storage are substantial
+confounds; this does not rule out all readouts. Independent FP64 replay agreed
+within $9.11\cdot10^{-13}$ and saved metrics were verified. No quantum comparison
+is justified by these results.
+
+Repeated recorded positions sometimes had different cached visual features.
+The completed final raw timing/cache diagnostic found no qualifying offset.
+This is not a claim of stochastic uncertainty or an established data bug. Official interface fidelity and intrinsic
+archive timestamp semantics are different questions.
+
+\section{Prospective mechanism and experimental programme}
+A valid candidate channel has
+$\Phi_a(\rho)=\sum_kK_k(a)\rho K_k(a)^\dagger$ and
+$\sum_kK_k^\dagger K_k=I$, for operators selected independently of the state
+being updated. Observation conditioning additionally needs a declared outcome
+space and complete instrument. Factor propagation increases rank; normalized
+truncation is nonlinear and must be separately analyzed.
+These established constructions are not a contribution by themselves.
+
+The prospective hypothesis is that structured recurrent filtering preserves
+action-relevant ambiguous hypotheses at lower measured cost than a strong
+classical filter with the same observations, history and decoder.
+It is weakened if gains disappear under normalized GRU/RSSM controls, a shared
+stronger decoder, equal retention, or matched effective memory and tuning.
+World-model alternatives include recurrent stochastic models and reward-free
+latent planning \cite{hafner2024masteringdiversedomainsworld,
+sobal2025learningrewardfreeofflinedata}.
+
+Two tracks are planned, not authorized as a full campaign: controlled mechanism
+comparisons and standard-protocol published-method comparisons on visual
+goal-conditioned PushT, with a second ambiguity/generalization setting.
+Closed-loop planning claims require actual control success under matched
+planner information and search budgets. The paper-level PushT planning settings have been verified; their exact executable
+reproduction and split/goal identifiers remain dependencies. A constrained efficiency result is
+distinct from general task SOTA.
+
+\section{Limitations, reproducibility and next decision}
+All evaluation so far is exploratory development on one geometry. Windows from
+one trajectory are correlated; two or three seeds and four trajectories cannot
+support broad statistical or generalization claims. No untouched test,
+calibrated outcome distribution, downstream planning comparison or positive
+quantum-inspired mechanism result exists.
+The scaling gate is closed. A separately frozen no-fit affine-readout bound analysis is complete. Its
+residual rank-32 and old H0 rank-64 oracle bounds lie below their thresholds;
+rank alone therefore does not rule out these fits. This is not proof that the
+causal hidden states can attain the bounds. Absolute rank-32 bounds exceed the
+contextual residual threshold. All calculations concern exact-arithmetic affine
+families with FP64 numerical checks, not an IEEE-exact impossibility certificate.
+The original failed gates remain unchanged. A conditional
+least-squares head refit is now completed and audited, with the narrow negative competence finding above. A separately authorized adaptive programme permits at most three subsequent decision rounds within the unchanged global ceiling. Its first two rounds are now complete and independently audited; both fail the frozen competence gates. The third and final raw temporal-alignment/cache diagnostic is complete, with no additional world-model training. No tested offset met the frozen criterion; raw same-state image disagreement remained. Source generator/evaluator gain differences motivate a prospective provenance test but do not establish archive semantics. Those historical rounds remain closed. A later user authorization permits a bounded research portfolio within the same cumulative resource ceiling; it does not retroactively pass the failed gates.
+
+Exact source/configuration hashes, split manifests, data provenance, checkpoint
+and optimizer/RNG states, predictions, per-trajectory metrics, job identifiers,
+allocation accounting and independent reviews are linked in the project
+\texttt{RESULTS.md} and \texttt{DIAGNOSTIC\_REPORT.md}. Failed historical runs
+remain counted. Research and writing were AI-assisted; human authors must
+verify claims, approve authorship and apply the actual venue's disclosure,
+anonymity and formatting rules. This generic article layout is not a
+conference template. No external submission or publication is authorized.
+
+
+\section{Observation-conditioned filtering: supporting feasibility stage}
+A separately specified classical controlled process provides a reproducible
+partial-observation test independent of the unresolved Wall exporter semantics.
+The new implementation uses complete action/outcome Kraus instruments with
+normalized conditional likelihoods and marginalized updates through missing
+observations. These are established HQMM constructions, not a novelty claim.
+The finite correctness/profile stage passed positivity, normalization, causal
+prefix, masking, real-block likelihood and gradient checks. Independent oracle
+and checkpoint replay errors were below $7\times10^{-16}$. The three-dimensional
+complex density state has eight intrinsic real degrees of freedom but stores
+18 real scalars; the nine-state classical control has eight intrinsic degrees
+of freedom and stores nine. Measured tiny FP64 training steps were 25.1ms versus
+16.2ms for that classical control. This is engineering evidence, not a visual
+world-model benchmark or practical advantage. Paired-seed learning completed twelve fits at 500 updates. Mean development
+oracle KL was approximately 0.216 for the density filter, 0.534 for the
+nine-state classical filter and 0.236 for GRU8. Both classical competence
+criteria failed. The density filter also had greater initial memory response
+than the classical stochastic filter. These results cannot establish a useful
+quantum-inspired mechanism. An independently audited decomposition attributes
+93.3 percent of the density-versus-nine-state signed KL gap to parity error,
+but only 5.4 percent of its smaller GRU gap. These are predictive arithmetic
+decompositions, not causal fractions. One density seed failed the frozen
+parity-similarity screen. The duration-only diagnostic and subsequent fitting-contract controls are
+reported below; they substantially change this interpretation.
+The generic locally purified joint-belief proposal was retired after mapping
+its probability and update construction to established squared tensor-train
+filtering. This is a novelty decision about that proposal, not empirical
+refutation of tensor beliefs. Reopening requires a distinct dynamic compression
+algorithm and a resource/error discriminator.
+
+
+\section{A capacity check that changes the interpretation}
+Coordinate counting did not establish realizability of the controlled process.
+Its exact linear predictive rank is eight, giving necessary complex-density
+matrix dimension at least three. A stronger standard information bound applies
+when the density is the complete persistent memory. For fixed future actions,
+each future word is a POVM outcome on the history-conditioned density state.
+Consequently
+\[
+ I(H;F)\leq\chi(\{p(h),\rho_h\})\leq\ln d.
+\]
+This is an application of the established Holevo bound, not a new theorem.
+An exact population calculation for disjoint four-symbol past and future blocks
+of the declared process gives $I(H;F)=1.33491193\ldots>\ln3$.
+Independent eight-state and sixteen-state integer recurrences agree exactly;
+outward-rounded entropy and direct-log-ratio calculations enclose the same
+value. The latter interval width is $3.68\times10^{-97}$, conditional on the
+reviewed recurrence and documented correctly rounded Decimal arithmetic.
+The two jobs consumed nine allocated CPU seconds and no GPU time.
+
+Thus the current three-dimensional density instrument cannot exactly realize
+this process. Dimension four is necessary but has not been proved sufficient.
+The result does not quantify a lower bound on the finite masked marginal-score
+loss used in learning, and does not establish a quantum-inspired benefit.
+It prevents treating equal intrinsic state coordinates as equal operational
+predictive capacity. Full proofs, arithmetic assumptions and hashes are in the
+internal capacity protocol and accepted report. No visual or planning claim
+is inferred from this controlled symbolic process.
+
+\section{Infrastructure cost is part of experimental fairness}
+An independently audited single-CPU replay of four saved 25-update training
+fixtures matched the prior GPU loss and gradient traces, final weights and
+predictions within the frozen elementwise tolerance $10^{-8}+10^{-7}|x|$.
+Independent forward replay of each final CPU checkpoint was bit-exact.
+Mean CPU step times were 13.50, 8.34, 6.25 and 7.05 milliseconds for the
+three-dimensional density, nine-state classical, four-state classical and
+GRU8 models respectively. These measurements used one Intel Xeon 6972P thread;
+the prior GPU measurements used one H100 with synchronization. Five warmup
+and twenty measured steps per arm do not establish general hardware superiority
+or guarantee longer-run timing. Setup and audit costs are reported separately:
+the two jobs used 48 allocated CPU seconds, including process startup.
+
+This evidence supports selecting a CPU for comparable small reviewed workloads.
+It changes neither scientific acceptance thresholds nor the resources of an
+already queued experiment. All historical setup failures and successful jobs
+are now included in the cumulative resource ledger; no incremental allowance
+is treated as a new global budget.
+
+
+\section{A competent classical filter reverses the early comparison}
+Extending the unchanged classical recipes to 2,000 updates improved every seed
+but did not pass the preregistered competence gate: median oracle KL was
+0.250929 for C9 and 0.217372 for GRU8. Thus the early density lead remained
+confounded by poor classical learning.
+
+A separate classical expected-count experiment used the exact three saved C9
+initial instruments and all available observable training labels. Five hundred
+full-batch EM updates yielded KL values 0.073597, 0.025296 and 0.023294.
+All three were below 0.1 and the original competence gate passed. The weaker
+first seed is retained. The endpoint differs from the earlier recipe in
+training history, sequence objective, update geometry, batching and access to
+boundary probabilities. It proves a competent classical pipeline exists on
+this task, not which of these changes caused the improvement. Producer and
+independent replay audit consumed 59 allocated CPU seconds.
+
+We then isolated training visibility within paired CPU Adam runs: identical
+initial parameters, 2,000 minibatches and updates, learning rate and clipping,
+with masked development evaluation unchanged. Fully observed training
+histories gave KL 0.263354, 0.262563 and 0.264518, versus 0.250929, 0.250718
+and 0.251803 for masked training. All three paired means worsened. The mean
+change was +0.012328 nats with seed standard deviation 0.000443. A trajectory
+bootstrap interval [0.009747,0.015900] is conditional on the fixed trained
+seeds and reused development sample, not a population training-seed interval.
+Neither arm passed competence. Full-history conditioning alone is insufficient
+under this specific recipe; no universal objective or EM necessity claim
+follows. Independent final prediction replay was exact and score disagreement
+was below $9\times10^{-16}$. This contrast consumed 142 allocated CPU seconds.
+
+These negative controls remove the weak Adam baseline as evidence for a
+quantum-specific benefit. They do not refute every density-filter approach.
+A common observable initialization control is being checked before considering
+another mechanism comparison. Neither its algebra nor a correctness pass
+would establish predictive utility, novel methodology, visual planning or SOTA.
+
+
+\section{Common observable-law categorical comparison}
+This is a separate controlled hidden-state prediction experiment, not a visual
+planning result. Complete complex instruments operate on a four-dimensional
+density state; real positive-semidefinite instruments use dimension six, and
+classical nonnegative instruments use eight states. All begin with the same
+observable two-state HMM law, while nonsymmetric hidden coordinates permit
+learning outside that initial family. This matches initial observable memory,
+not hidden capacity or optimization geometry. The valid common-law construction
+is an experimental control, not an asserted novel realization theorem.
+
+After a separately audited classical EM prerequisite, each gradient-trained
+family receives 2,000 Adam updates for three paired seeds. The competent EM
+reference receives 500 full-batch updates from the same classical initial
+states. All use the same 256 training trajectories and full observable history;
+evaluation reuses 128 development trajectories with a missing-observation gap.
+No hidden state or oracle enters fitting. Oracle KL over steps 4--23 is primary.
+The fixed screen requires the complex model to pass competence and improve both
+the real-PSD and EM references by 0.01 nats in every paired seed.
+
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+Model & Seed17 & Seed29 & Seed43 & Mean\\
+\midrule
+Complex4, Adam & .098136 & .101306 & .099192 & .099544\\
+RealPSD6, Adam & .044745 & .045640 & .109811 & .066732\\
+Classical8, Adam & .252896 & .249647 & .186478 & .229674\\
+Classical8, EM & .020259 & .021160 & .021174 & .020865\\
+\bottomrule
+\end{tabular}
+\end{center}
+The basic median-based competence criterion passes for complex4 and realPSD6,
+but the improvement screen fails. The complex-minus-EM KL difference is positive
+in every seed: mean .078680 nats, seed standard deviation .001271. The conditional
+trajectory bootstrap interval is [.074457,.083704]; it conditions on the three
+fitted seeds and reused development and is not confirmatory inference. Complex4
+beats classical Adam, demonstrating why that weak optimizer alone would give a
+misleading account of practical competitiveness. RealPSD6 wins two of three seeds.
+
+The common-law fixture, EM prerequisite and comparison including independent
+audits cost 379 allocated CPU seconds, zero GPU hours. All earlier setup,
+unsuccessful runs and prototypes remain counted separately in the cumulative
+ledger. The comparison itself costs 286 CPU seconds. Dense state storage is
+256/288/64 bytes and raw parameter counts are 800/900/776 for complex/real/classical.
+Matched parameter count is not equal effective state size or cost. EM and Adam optimize the same full-observation likelihood in this comparison,
+with different batching, update counts, boundary access and optimization.
+This supports a pipeline-level result, not a pure phase-effect claim.
+
+The generic common-initializer categorical candidate closes on this negative
+screen without extending fitting or selecting seeds. This does not establish an
+impossibility for quantum-inspired belief representations. A distinct algorithm,
+credible visual task contract and competitive classical controls are still needed
+before another method study or a main-track/SOTA claim.
+
+
+\section{Theory-to-experiment reassessment and structured classical controls}
+The previous closed screens do not reject every quantum-inspired representation.
+Known tensor/measurement ingredients and exact classical implementation restrict
+novelty claims but do not exclude useful approximation, learning or integration
+procedures. We distinguish physical quantum memory entropy, classical factor
+storage, complete working memory, approximation error and learnability.
+Squared-tensor Bayesian filtering already exists\cite{zhao2024sequentialtt};
+its conditional approximation bounds do not guarantee that a particular optimizer
+achieves the required local errors.
+
+Our subsequent controlled diagnostics use independently defined classical binary
+processes with known action-conditioned transitions and noisy observations. Each
+compressor carries its own recurrent posterior; hidden states and oracle laws are
+evaluation-only. Size, contact geometry and observation gaps were varied in bounded
+predeclared settings. These are synthetic filtering diagnostics, not learned visual
+world-model benchmarks or SOTA comparisons.
+
+The independently audited J2c comparison adds dynamic Chow--Liu trees\cite{chow1968tree}
+to root/direct tensor-SVD, product and particle controls on 48 paired-mask cases,
+representing 24 underlying trajectories. The tree has lower future-pair KL than
+the rank-two root compressor in every case. At 12 hidden variables without a gap,
+mean KL is .000148 for the tree, .006374 for root rank two and .000156 for root
+rank four. These selected-query scores do not establish full posterior sufficiency:
+rank four retains lower full-state error in relevant cells. The tree stores392bytes
+including topology versus704bytes for root rank two, but its instrumented dense
+update costs approximately53ms versus20ms for the root variants. All retain dense
+state/workspace. Neither factor counts nor these single-process timings establish
+a general efficiency claim.
+
+A separate observation-interface check verifies the declared continuous Gaussian
+instrument and its missing-outcome marginalization. It establishes mathematical
+and numerical consistency only; its exact classical realization and supplied states
+are not evidence of a learned visual advantage. Physical generative instruments
+and approximate recurrent inference also have different consistency requirements.
+
+The J2d objective adaptation remained negative at its frozen validation gate
+and is closed. Its independent optimizer-replay failure was not repaired by
+changing acceptance thresholds. Historical source and failed outputs are retained.
+
+\section{Predictive Fourier compression: qualified F3 findings}
+The fixed nine-fit comparison completed without a training rerun. Predictive
+supervision reduced the amplitude compressor's mean recurrent query KL from
+$0.0602014$ (reconstruction training) to $0.0488158$. The equally informed
+six-coefficient exponential pipeline obtained $0.0284842$, and the untrained
+twelve-coefficient amplitude projection obtained $0.0189866$. Thus the frozen
+objective-adaptation criterion C1 is descriptively positive, while C2 fails.
+The exponential comparator wins the aggregate; the amplitude method has lower
+errors at horizons four and eight in this specific query set. These submetrics
+do not change the primary result or establish planning performance.
+
+Crucially, F3 failed its predeclared elementwise cross-precision audit: eight KL
+arrays contain 61 entries above $10^{-5}$, with maximum discrepancy
+$1.188\times10^{-4}$. A complete adjudication checked all 99 checkpoints,
+reference and control arithmetic, training streams, aggregate decisions and
+bootstrap summaries, retaining failed numerical status. Matched FP64 NumPy and
+Torch replay agree within $3.25\times10^{-13}$; basis and operator rounding do
+not resolve the original discrepancy. Aggregate C1/C2 stability is qualified
+observational evidence, not a passed numerical gate. Exact runs and independent
+review are linked in the project F3 report.
+
+Immediate reference-input error is already higher for the amplitude model,
+so learner-input distribution shift alone cannot explain its comparative gap.
+A separate prospective TRAIN-only coefficient-optimization diagnostic will test
+constructively attainable accuracy at fixed and increased bandwidth. Direct
+per-input solutions are privileged approximation diagnostics, not deployable
+filters or global-optimum certificates. No result for that diagnostic is yet
+claimed. Actual F3 recurrence caches expanded densities and shared operators;
+logical coefficient bytes are not total operational memory.
+
+A credible main-track method still needs a useful adaptation beyond strong
+classical controls, genuine observation/dynamics integration, adequate independent
+evaluation and comparable recognized-task performance. None is inferred from
+these small controlled observations.
+
+\bibliographystyle{plain}
+\bibliography{literature/references_verified_20261020}
+\end{document}

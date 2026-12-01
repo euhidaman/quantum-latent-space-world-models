@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_head_fit_20261020T064832Z_10d3e91e",
+  "manifest_sha256": "3439062112e41ad034196da34e94ec7bd52308c1b917676c463b02e86a3c8c9a",
+  "utc": "2026-10-20T06:50:38.833896+00:00",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/adaptive_head_fit_accept_20261020T065038Z.md",
+  "review_sha256": "99391ab010ec6c2fd932a6942f242b265001432e954e660817497992ab25b9a0",
+  "scope": "exact fit only; dependent audit and later round packages require separate acceptance"
+}

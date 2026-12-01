@@ -1,0 +1,18 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "20261021T070827Z",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_recurrent_compression_evaluate_20261021T064541Z_b9be63c0/report.json",
+      "sha256": "5bedbdffdb791191674a02718a386f38e10a320c6cbae508bf0d2a209a403bbc"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_recurrent_compression_audit_20261021T065814Z_f00013b6/report.json",
+      "sha256": "8cd76f07275efde136b7e2c3452ca8eca0655e5faa7b8a2eaa1b28029e2b8923"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/j7_final_result_accept_20261021T070827Z.md",
+  "review_sha256": "0a63eec50fde10b47d43e5465d9265ec81cb2171635322b18dee10c5fc587b23",
+  "milestone": "portfolio_recurrent_compression_v2",
+  "scope": "Final independently validated fixed J7 comparison; primary scientific criterion FALSE; no practical quantum-inspired advantage or family-wide rejection; stage ready for closure."
+}

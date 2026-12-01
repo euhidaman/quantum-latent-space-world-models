@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T15:59:33.986437+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_observation_interface_produce_20261020T155828Z_80ef8e03",
+  "manifest_sha256": "beb9a1aa491559b971a53aca1d283d6e8de4fb589de463f84b38b05f4505f2ab",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f2a_producer_accept_20261020T155933Z.md",
+  "review_sha256": "e48dad2f059b8235f6497328127d833180b52428e4653351782d15812dba9828",
+  "scope": "One exact F2a producer, after active CPU job accounting and fresh coordinator preflight/reservation; no dependent experiment acceptance."
+}

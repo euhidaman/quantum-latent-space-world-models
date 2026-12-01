@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantum-latent-space-world-models"
+version = "0.1.0"
+description = "Quantum-inspired belief representations and latent dynamics with classical controls"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Euhid Aman"}]
+dependencies = ["torch==2.7.1", "numpy==2.4.2"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "build>=1.2,<2"]
+
+[project.urls]
+Repository = "https://github.com/euhidaman/quantum-latent-space-world-models"
+Issues = "https://github.com/euhidaman/quantum-latent-space-world-models/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "--strict-markers"

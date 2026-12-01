@@ -1,0 +1,15 @@
+# Gain screen final result — ACCEPT audited inconclusive evidence
+
+UTC:2026-10-20T09:56:10.000325+00:00
+
+Producer report `659e2a373a4b38a5ec975688aeecd628ba4daebaf9270daea7b6f1aa644fa863`; audit `71772707065ae53c265540df67eb403a0ed31ce49c5c800f1d11cbbec60d9295`. Report paths in attached acceptance JSON. Both home/scratch reports match; all12 sources per package matched. Producer24653379 COMPLETED/0:0,7seconds1CPU8GiB; audit24653555 COMPLETED/0:0,5seconds1CPU8GiB; approved CPUbase. Total12CPU-seconds=.003333333333CPU-hours,0GPU,accounted. Reviewer compared7963analysis floats with maxdifference3.9218628344883655e-14, within frozen1e-8absolute/1e-9relative; exact categorical/structure fields agree. Audit reports provenance and synthetic fixturespassed. Shared observation extraction is inherited from reviewed R3; independent gain audit uses normal equations and dot reductions, not a separate physical sensor model.
+
+The frozen scientific screen is INCONCLUSIVE. Development initial mapping RMSE:1119=.01921097,1232=.14667016,772=.16346216,858=.10775708; onlyone meets≤.1. State first-transition gain1 wins in allfour; visual gain2 meets separation in three, but episode772 has no decisive winner. Both required conjunctions fail. Three suggestive cases do not replace the predeclared allfour rule. No gains/indices/labels/checkpoints changed. This neither proves equal gains nor establishes exporter corruption; unknown rendering/configuration/collision/centroid effects remain. Close this particular empirical gain screen without changing thresholds. Portfolio authority permits a separately justified new question, not repetition until this screen passes.
+
+Global ledger at review: spent.300555555556GPU-hours/.9975CPU-hours. F1job24653688 retains.05GPU/.10CPUreservation; unreserved3.649444444444GPU/10.9025CPU. Do not equate gain closure with no active portfolio job. Parent continues bounded F1 monitoring; review on result/failure or within30minutes active.
+
+## J feasibility note
+
+Reviewed MATHEMATICAL_FEASIBILITY.md SHA256 `fa2f91d5e4f4d1499b2e08a3cc55ee2e522abeb74c5f0573986868920e24a223`. Its diagonal sqrt-likelihood congruence/classical Bayes equivalence and local row/column amplitude scaling are correct. A generic stochastic transition can expand required amplitude rank; dense probability propagation followed by sqrt-SVD is not an implemented scalable latent transition. Different approximation objectives, normalization after truncation, signed amplitude freedom and solver budgets must be counted. The64-entry table includes forbidden collision states with zero support; specify that support before any task implementation. Keeping J design-only until a useful dynamic rule/fair control is fixed is appropriate; no compute acceptance inferred.
+
+Highest-priority next experiment is the already accepted F1 correctness/profile and its dependent audit, independent of Wall gain failure. No observed advantage, calibrated visual belief or main-track readiness follows from gain diagnosis. Reviewer ran only hashes/JSON/scalar comparisons, no model/jobs.

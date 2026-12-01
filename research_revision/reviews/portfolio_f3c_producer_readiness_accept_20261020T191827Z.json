@@ -1,0 +1,13 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T19:18:27.832746+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_capacity_produce_20261020T191512Z_b6779dc8/report.json",
+      "sha256": "13175e9638898ff8d10db433e747c6225c425b643897063dde67b441cdeb091c"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f3c_producer_readiness_accept_20261020T191827Z.md",
+  "review_sha256": "91650eda536eca4383b1b243c84e1bc253ca2e2d9519a43f0068c845ebeef2c1",
+  "scope": "Producer integrity/accounting and readiness for independent audit only; scientific conclusions provisional"
+}

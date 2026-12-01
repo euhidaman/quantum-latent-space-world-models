@@ -1,0 +1,39 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-23T14:44:26.949937+00:00",
+  "scope": "Exact three-file implementation correction and unique profile_retry1 lineage material only; registration and fresh exact package gates pending",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/d2_profile_retry_material_accept_20261023T144426Z.md",
+  "review_sha256": "050d52b9879fce5e4f2252d174cbf3888b6735861f338973f99cc97fb4c57162",
+  "source_manifest_path": "/home/euhid/qiwm_nibi/research_revision/portfolio_v2/multiscale_memory/SOURCE_MANIFEST.json",
+  "source_manifest_sha256": "cb4ee47fafc9181936723a98ad9dc495d615c57fc7253548046afcb4e2f84846",
+  "source_sha256": {
+    "AUTHORIZATION_ADDENDUM.md": "63779f1272480f8eea523893085d1a8bb37cc5a898520025fbb2333017eee620",
+    "PROTOCOL.md": "09ef7392d3fab74a9adf335300c1e0c49ddaed8ff95ef245751bae0ba301ec4d",
+    "audit.py": "3095d28fb716158226abfc4d4f3a5d18e2d44c9e429be0ed8aaea94c599408dd",
+    "audit_schema.py": "b2f52503c870a226d4f6aec2aaa3095e6db0528e1efef8333ce6faea513f883a",
+    "build.py": "07fefa6b240a6affb939327b416f41fe183e33ef056ad44d669ad9bdf1d2681b",
+    "check_evidence.py": "f0e10a2c5814aba420b3bd73a398df415ef17a01ae7e731e38004bb6750a8e45",
+    "checkpoint_validation.py": "ef66f963d842d49d0289c16b89fbd60091e0857dfeb8a4b187e3b12a6c5ac344",
+    "checks.py": "4601a5f510b8304dd85a4b026e937896cb3b19ac5682a87d4f833fe63ea9e89e",
+    "data.py": "0b3069d38609766be1727f3a43c002814cecad6eeb23a145709bba3323364d40",
+    "fit.py": "f2c5f8b2c605882f3ac4a995ce228c0b3b16af6168c6dea08e8738d209aa3001",
+    "independent.py": "e3c917468d48bb29e4a1d80271fc081a10f6e9e25f1967e10c526aa53b9b56cd",
+    "learning.py": "7135672e25f78d67e4f91f7ab90c6c71a4d0571de1a376f8da0bc1c62283b190",
+    "metrics.py": "1aa9aec2e558d316aef33e178aae18cce24c93a54cef910d0382b4aee8deca08",
+    "model.py": "bc98862e4d0db151e363597ff89bec5e4b0dcbc47df5a646ca41190148d0f071",
+    "profile_study.py": "e88f25808bef682bcdc805c36a468184cb25797e72d0ea1566d4726b526a782d",
+    "profile_worker.py": "9e1fb25f72552fc79cf93d5cff30ac90adf8b05ae42d9956bab28b58cd288763",
+    "register.py": "12b14d87e9c4af6d556d853a0282d90b0f05565d84e235ce4b96791a85f8f676",
+    "runtime.py": "1ae05bccc4792d542e31281aa540e3c5e3589a6f6e67c791a1c3364f7cfaa709",
+    "workload_profile.py": "3dfb80ed91295a8eca709fd7c1f6a1d202090e17eb7c58d6b1feb296d3e90eea"
+  },
+  "correction_plan": {
+    "path": "/home/euhid/qiwm_nibi/research_revision/reviews/d2_profile_failure_correction_plan_accept_20261023T143703Z.json",
+    "sha256": "daf4eab58d26260581d4251251dc32aa42248daf19283fec8e6e97c108ec1327"
+  },
+  "test_file": "/home/euhid/qiwm_nibi/research_revision/tests/test_d2_cuda_rng_schema.py",
+  "test_sha256": "af237e38fb8878d2147e2fc10d4b58fd2baef392d038f760f4206a61f3c800ec",
+  "test_result": "3 tests passed; CPU metadata only; CUDA hidden/uninitialized",
+  "exact_package_accepted": false,
+  "numerical_success": false
+}

@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T13:48:58.211347+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_classical_em_audit_20261020T134756Z_daa55405",
+  "manifest_sha256": "b174469883006b71f6ec63cf1f8972a9b776486fce5823b98ba97e3dc67750ed",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_classical_em_audit_accept_20261020T134858Z.md",
+  "review_sha256": "dd701b73e1e761c5f9edb29437f7cb87d5f6fb68dc09aa92ca7269f2dbf007b3",
+  "scope": "F8 exact dependent CPU saved-output audit only; final scientific acceptance pending"
+}

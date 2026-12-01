@@ -1,0 +1,17 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T16:48:30.680756+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_tree_control_produce_20261020T163316Z_ad1e3841/report.json",
+      "sha256": "a1a9a7fb31b2485cc79f3e7e09f24886d8adf6d8ec620193c16d9b956d1d7b41"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_tree_control_audit_20261020T163959Z_57d11003/report.json",
+      "sha256": "57ebe837ac37794c96211c17727a7dc8c76abc59f9bec431569e421977c7a05d"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2c_final_result_accept_20261020T164830Z.md",
+  "review_sha256": "9edbaf6fcd6736d9f2a9c41c53546d5e8d6cf611224a0002751c1084f4160301",
+  "scope": "J2c audited structured-classical-control result; no broad superiority or next-experiment execution acceptance"
+}

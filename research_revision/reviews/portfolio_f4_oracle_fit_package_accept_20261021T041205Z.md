@@ -1,0 +1,13 @@
+# ACCEPT — exact F4 TRAIN-only coefficient-fit package
+
+UTC: 2026-10-21T04:12:05.713911+00:00. Run `/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_oracle_fit_20261021T041105Z_12d1f4b9`. Manifest SHA256 `6edc677609b9b47677433ae4f12ac34054e213e1cad935b307156f3e55364a4d`. Protocol `bb19d19acb45b1d7d5334089b0746463568def4f8aef858ab0761768e7e03371`. Submission gate only; no fit result exists or was executed by reviewer.
+
+Rehashed all20 source files, prerequisite reports, four target-profile bindings, four original-anchor bindings and qualified failed-F3 closure. Scientific source, builder, runtime and protocol are byte-identical to accepted/passed profile; only dated research-log additions and task/run-specific job wrapper differ. Output scratch directory resolves within the authorized project, is owned and empty. Current ledger experiment is frozen with the exact protocol/authority, accepted profile report and reviewer sidecar bound; no non-accounted jobs appeared in the inspected ledger.
+
+Exact work remains four family/degree arms, three fixed starts,64 TRAIN posteriors/16 independent trajectories,1000 FP64 Adam steps,44 saved optimization checkpoints; TRAIN composite-objective selection and fixed six-plan nonselection scores. Existing amortizer weights are read-only anchors. No new assets, recurrence fit, development input or F3 tolerance change. Local failure cannot prove family capacity limits.
+
+Wrapper disables GPU visibility, fixes single CPU library threads and offline tracking/assets, uses supported project environment, verifies actual allocation before work and has unique cache/temp/output locations. Runtime guard is200s post-import inside requested240s. Measured profile formula, not scheduler priority, determines request: one CPU,4GiB,240s,approved CPU account/base partition,0GPU. Request costs .066666667CPUh;61spent plus240fit plus120future audit =421CPU seconds within720-second stage cap and remaining original global budget. Fresh eligibility/test-only comparison and atomic reservation/single submission are still required by the main coordinator. Dependent audit requires its own exact gate after accounted fit completion.
+
+Manifest contains the same passed profile report twice in gate_reports because the bound prerequisite and explicit target overlap. Both identical hashes were verified; this is redundant validation, not duplicate job execution or spending. No mutation of this accepted snapshot is needed.
+
+Next action: permitted coordinator preflight/reservation and one submission of this exact package. Next reviewer check on result/material state change, or30minutes after submission if active. No additional experiment recommended.

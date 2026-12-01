@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T14:39:04.014625+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_common_em_produce_20261020T143803Z_22c5537e",
+  "manifest_sha256": "5442bad86227110f2dec2d2e219e044c45e9d255a7cf863adfca6c4162ea44be",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_common_em_producer_accept_20261020T143904Z.md",
+  "review_sha256": "4f6a3934c590adcc3f89ee6717a588955d4b267099fdb20f4b2557882ac86539",
+  "scope": "Exact F11 fixed common-initializer classical EM producer only; audit and any density fitting separately gated."
+}

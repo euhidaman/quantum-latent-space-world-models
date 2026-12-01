@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T15:48:20.970824+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_compression_regime_produce_20261020T154719Z_076f0946",
+  "manifest_sha256": "7fdcaa2463564642c40b651c0131dee094d36fae3b5fbdebad7244ede84702b4",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2a_producer_accept_20261020T154820Z.md",
+  "review_sha256": "41d8fda106ed43b6dc14503190853b86b78ae70a884b9b90b8666deed0d68b7b",
+  "scope": "One exact J2a producer submission; fresh preflight and reservation required; dependent audit separately reviewed."
+}

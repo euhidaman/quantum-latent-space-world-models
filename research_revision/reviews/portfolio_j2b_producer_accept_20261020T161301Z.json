@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T16:13:01.652291+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_contact_range_produce_20261020T161214Z_6c5b3a56",
+  "manifest_sha256": "a9ae3d8be05a7246fb15ddb9d018ee7f214f53a4b5c6550927a8dd2115dd00bb",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2b_producer_accept_20261020T161301Z.md",
+  "review_sha256": "248b95e303352091a65459401e4cd610953a334883bb281804b730bb6d4c8252",
+  "scope": "One J2b CPU producer; subject to current coordinator concurrency, budget and fresh scheduler preflight"
+}

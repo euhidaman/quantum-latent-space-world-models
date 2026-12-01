@@ -1,0 +1,11 @@
+{
+  "utc": "20261023T144348Z",
+  "test": "tests/test_d2_cuda_rng_schema.py",
+  "test_sha256": "af237e38fb8878d2147e2fc10d4b58fd2baef392d038f760f4206a61f3c800ec",
+  "exit_code": 0,
+  "tests": 3,
+  "seconds": 0.121,
+  "CUDA_VISIBLE_DEVICES": "",
+  "scope": "saved own checkpoint metadata only; no numerical replay",
+  "new_source_manifest_sha256": "cb4ee47fafc9181936723a98ad9dc495d615c57fc7253548046afcb4e2f84846"
+}

@@ -1,0 +1,46 @@
+{
+  "version": "core-profile-v1",
+  "seed": 17,
+  "arms": [
+    "purified",
+    "orthogonal"
+  ],
+  "joint_states": 16,
+  "purification_rank": 4,
+  "real_rows": 32,
+  "bridge_hidden": 64,
+  "transition_hidden": 32,
+  "transition_coefficients": 256,
+  "generator_scale": 0.05,
+  "decoder_hidden": 64,
+  "feature_dim": 384,
+  "patches": 256,
+  "horizon": 3,
+  "batch_size": 2,
+  "source_training_rows": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "warmup_updates_per_arm": 3,
+  "timed_updates_per_arm": 10,
+  "inference_repeats_per_arm": 5,
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0,
+  "gradient_clip_norm": 1.0,
+  "loss": "feature_mse + 0.1 * normalized_raw_proprio_mse",
+  "expected_real_parameters_per_arm": 72482,
+  "gates": {
+    "probability_sum_atol": 1e-05,
+    "cpu_dense_atol": 1e-09,
+    "cpu_gradient_atol": 1e-05,
+    "cpu_gradient_rtol": 0.001,
+    "repeat_prefix_atol": 1e-06,
+    "cpu_gpu_atol": 0.0005,
+    "cpu_gpu_rtol": 0.0005,
+    "initial_memory_atol": 1e-06,
+    "action_response_fixture_min": 1e-08
+  }
+}

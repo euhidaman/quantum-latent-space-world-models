@@ -1,0 +1,27 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-23T09:32:59.344955+00:00",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/d2_checks_result_accept_20261023T093259Z.md",
+  "review_sha256": "a8cbe544bb7ae9d7cd4671bb39b32508be539d2c71c569e5835e59fece7ff48b",
+  "milestone": "portfolio_multiscale_memory_v2",
+  "scope": "Checks numerical correctness plus frozen memory-information admission only; no comparative scientific conclusion or full-fit resource admission",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_checks_20261023T092518Z_76deacae/report.json",
+      "sha256": "f0a675aa7f04fbd6b9177d3b96f32c0508e18ae54c7f2a6ca58b96f569c6768b"
+    }
+  ],
+  "correctness_passed": true,
+  "task_admission_passed": true,
+  "job_id": "24851291",
+  "bound_files_sha256": {
+    "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_checks_20261023T092518Z_76deacae/report.json": "f0a675aa7f04fbd6b9177d3b96f32c0508e18ae54c7f2a6ca58b96f569c6768b",
+    "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_checks_20261023T092518Z_76deacae/manifest.json": "c736385dc06784ce1bb625b36ffc45f1a4e64b102e47413a788a590f4236ce1a",
+    "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_checks_20261023T092518Z_76deacae/allocation_check.json": "c8a3d839db185afccbbfb0628be3ef2ce522007c31bba987505257622b12ce7b",
+    "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_checks_20261023T092518Z_76deacae/accounting_20261023T093041839073Z.json": "eaee9babb8f6c007677f501a670656c9d30d05af37d36708ce421af8fab42219",
+    "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_checks_20261023T092518Z_76deacae/scheduler_preflight.json": "35d7bfc9c85f8c66407c5c61dd5d6f6fd3d58327cd6a22d1d15e60d9d011fc27",
+    "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_checks_20261023T092518Z_76deacae/submission.json": "8514fea53fef3a08f48803b7d83bc052eed6befac7914cce6ed5ec5e6590e82f",
+    "/scratch/euhid/qiwm_nibi/runs/portfolio_multiscale_memory_v2_checks_20261023T092518Z_76deacae/named_checks.jsonl": "e0750ce5f0472c1aadf0234c9b9828870fff828a7b0359d40624480c0c77b939",
+    "/scratch/euhid/qiwm_nibi/runs/portfolio_multiscale_memory_v2_checks_20261023T092518Z_76deacae/cal_reference.npz": "bf568a1bd17d23c79dc0f3e2262ae3e1b49ebd21245f367bc44b9b2ed6ca8fe8"
+  }
+}

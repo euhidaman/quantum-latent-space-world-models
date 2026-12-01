@@ -1,0 +1,21 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-21T04:54:33.826234+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_compression_evaluate_20261021T045335Z_8850ee97",
+  "manifest_sha256": "c2a5e9e4878e8757c4c1005d5f0cd087e5e48a05b5784a1bbd4a4ada7a99e4b9",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/j4_exact_evaluator_accept_20261021T045433Z.md",
+  "review_sha256": "9b0d339f85879ee1722b2e0c024080df119f83ceb3893d97703512b8b32be025",
+  "scope": "Exact J4 CPU evaluator submission only; independent output audit pending",
+  "milestone": "portfolio_joint_compression_v2",
+  "task": "evaluate",
+  "protocol_sha256": "d14abda7fdf3714606bcb655bd2b31756a2df282479fbf440db4d06a6a9fd827",
+  "authorization_sha256": "f30d81fb6b71e1218ca2c69a3dd1485fc8d79f87907ce929e0667722ef74e8d5",
+  "request": {
+    "account": "rrg-lajoiepy_cpu",
+    "partition": "cpubase_bycore_b1",
+    "cpus": 1,
+    "gpus": 0,
+    "wall_seconds": 120,
+    "memory_gib": 4
+  }
+}

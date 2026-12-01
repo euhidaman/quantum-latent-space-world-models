@@ -1,0 +1,138 @@
+{
+  "utc": "2026-10-21T08:29:59.922916+00:00",
+  "status": "static_source_audit_only",
+  "python": "3.11.5 (main, Sep 19 2023, 16:07:22) [GCC 12.3.1 20230526]",
+  "python_executable": "/home/euhid/qiwm_nibi/research_revision/envs/wall_py311_20261019_v1/bin/python",
+  "repository": "https://github.com/facebookresearch/jepa-wms",
+  "commit": "13cf1d9c7e476f53c17714d2e0f1dc239a883ce0",
+  "license": "MIT; copyright headers retained",
+  "files": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/literature/sources_20261020/official_pusht_wrap.py.reference",
+      "sha256": "ed4689253c571c66250503bfaea4c67f3accf88228141096d7de7971f5215942",
+      "bytes": 3966,
+      "methods": [
+        {
+          "class": "PushTWrapper",
+          "name": "prepare",
+          "line": 73,
+          "end_line": 82
+        },
+        {
+          "class": "PushTWrapper",
+          "name": "reset",
+          "line": 84,
+          "end_line": 88
+        },
+        {
+          "class": "PushTWrapper",
+          "name": "step",
+          "line": 90,
+          "end_line": 96
+        }
+      ]
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/literature/sources_20261020/official_pusht_env.py.reference",
+      "sha256": "6ba34790b6c2ce017a76322c2f1c205ef97d4d3b08a620f844a57075c608a723",
+      "bytes": 43432,
+      "methods": [
+        {
+          "class": "PushTEnv",
+          "name": "reset",
+          "line": 432,
+          "end_line": 474
+        },
+        {
+          "class": "PushTEnv",
+          "name": "step",
+          "line": 476,
+          "end_line": 524
+        },
+        {
+          "class": "PushTEnv",
+          "name": "_get_obs",
+          "line": 542,
+          "end_line": 554
+        },
+        {
+          "class": "PushTEnv",
+          "name": "_get_info",
+          "line": 566,
+          "end_line": 576
+        },
+        {
+          "class": "PushTEnv",
+          "name": "_set_state",
+          "line": 646,
+          "end_line": 668
+        },
+        {
+          "class": "PushTEnv",
+          "name": "_setup",
+          "line": 684,
+          "end_line": 716
+        },
+        {
+          "class": "PushTKeypointsEnv",
+          "name": "_get_obs",
+          "line": 1183,
+          "end_line": 1217
+        }
+      ]
+    }
+  ],
+  "dependency_metadata": {
+    "numpy": {
+      "distribution_version": "2.2.2+computecanada"
+    },
+    "gym": {
+      "distribution_metadata": "not_found"
+    },
+    "pygame": {
+      "distribution_metadata": "not_found"
+    },
+    "pymunk": {
+      "distribution_metadata": "not_found"
+    },
+    "shapely": {
+      "distribution_metadata": "not_found"
+    },
+    "scikit-image": {
+      "distribution_metadata": "not_found"
+    },
+    "opencv-python": {
+      "distribution_metadata": "not_found"
+    },
+    "opencv-python-headless": {
+      "distribution_metadata": "not_found"
+    },
+    "matplotlib": {
+      "distribution_version": "3.10.1+computecanada"
+    }
+  },
+  "limitations": [
+    "No numerical modules or simulator imported/executed",
+    "Distribution metadata absence is not proof module unavailable via cluster modules",
+    "No complete runtime dependency closure or snapshot correctness certified",
+    "No checkpoint or dataset downloaded"
+  ],
+  "findings": [
+    {
+      "classification": "source_observed",
+      "finding": "_get_obs exports agent position, block position, block angle and optional agent velocity; not block linear/angular velocity."
+    },
+    {
+      "classification": "source_observed",
+      "finding": "_set_state assigns agent velocity and poses, then advances space by one simulator step; does not explicitly restore block velocities or contact solver state."
+    },
+    {
+      "classification": "derived_requirement",
+      "finding": "Use deterministic full-history replay from controlled initialization or validated complete physics snapshots for counterfactual rollouts; exported observation alone is insufficient evidence of full-state restoration."
+    },
+    {
+      "classification": "unverified",
+      "finding": "Whether a practically useful hidden-state predictive distribution remains after common history; source does not establish this."
+    }
+  ]
+}

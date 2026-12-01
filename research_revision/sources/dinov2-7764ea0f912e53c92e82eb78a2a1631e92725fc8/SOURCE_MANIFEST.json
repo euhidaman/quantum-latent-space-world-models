@@ -1,0 +1,208 @@
+{
+  "repository": "https://github.com/facebookresearch/dinov2",
+  "commit": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+  "commit_date": "2026-06-03T15:28:49Z",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "600cc67cc4cb2f5ea317dcfc687ad1c74dc4bec8782bbe9db0afd83513b935b7",
+      "git_blob_sha1": "5471dc10377b76db85a2feca7a99a7eef4980ba8",
+      "bytes": 11359
+    },
+    {
+      "path": "README.md",
+      "sha256": "d1bc2e9686522bbd66ed6123dc81eb36b3a98e8ea9a2ca97778f54a1c641c9e1",
+      "git_blob_sha1": "906cd08c55b33306da438df3da837c0f9bf94ff0",
+      "bytes": 32799
+    },
+    {
+      "path": "dinov2/__init__.py",
+      "sha256": "0d2b87b7e71c7f7279ccc4b4f8b541d26071425284a0ea01a5a435fac4511cfe",
+      "git_blob_sha1": "ae847e46898077fe3d8701b8a181d7b4e3d41cd9",
+      "bytes": 218
+    },
+    {
+      "path": "dinov2/hub/__init__.py",
+      "sha256": "2932e94a2d67be87b717c49468214c1127be7864aedf37f5891d26be7bc1437f",
+      "git_blob_sha1": "b88da6bf80be92af00b72dfdb0a806fa64a7a2d9",
+      "bytes": 195
+    },
+    {
+      "path": "dinov2/hub/backbones.py",
+      "sha256": "871fca671b12a9ff02e810654baf509e97ccf461bf8196ce5ddeefff2fd87d3e",
+      "git_blob_sha1": "af5fd95d38eb33f73a85b92a94a715773a4e70bc",
+      "bytes": 5586
+    },
+    {
+      "path": "dinov2/hub/cell_dino/backbones.py",
+      "sha256": "5e2be2a84f04bab20050f8e9c6e14870d5a2d3e7894631dd8747e00f3b5299d2",
+      "git_blob_sha1": "ce476f822c34caac13fa2e0451a881d946678399",
+      "bytes": 5082
+    },
+    {
+      "path": "dinov2/hub/classifiers.py",
+      "sha256": "e2dcf8c2aaec1c695bb20dae8f808811e28f27032338f3450f2ac17e309e0e1d",
+      "git_blob_sha1": "1ac6b1c0e6b64248e71d9944a498039c7887c3a8",
+      "bytes": 8223
+    },
+    {
+      "path": "dinov2/hub/depth/__init__.py",
+      "sha256": "de8f3fbecabae6552ebb8f3d7dee27987b1dbc11e94143c95137c438e86a9123",
+      "git_blob_sha1": "91716e58ab6158d814df8c653644d9af4c7be65c",
+      "bytes": 287
+    },
+    {
+      "path": "dinov2/hub/depth/decode_heads.py",
+      "sha256": "04eb9639a4441409b80651c3d019a6e850c32b7e709236ceb6dbbaeb9fa17713",
+      "git_blob_sha1": "f455accad38fec6ecdd53460233a564c34f434da",
+      "bytes": 29268
+    },
+    {
+      "path": "dinov2/hub/depth/encoder_decoder.py",
+      "sha256": "1baf6f59269fb99faf274900f12910a22e038a3bb6d81c6fc712c0c482041a57",
+      "git_blob_sha1": "eb29ced67957a336e763b0e7c90c0eeaea36fea8",
+      "bytes": 13909
+    },
+    {
+      "path": "dinov2/hub/depth/ops.py",
+      "sha256": "85d58e303eff9a0a306d97101c8b35c24196bfe55e8da019df1e4817411a4dc7",
+      "git_blob_sha1": "15880ee0cb7652d4b41c489b927bf6a156b40e5e",
+      "bytes": 1229
+    },
+    {
+      "path": "dinov2/hub/depthers.py",
+      "sha256": "098e10859c1e8188d5245318911025eef1c5f37331d01e6014167027b25cd5b7",
+      "git_blob_sha1": "3109ec844a88771a7ae3c16e34868bb73ca0ea35",
+      "bytes": 8159
+    },
+    {
+      "path": "dinov2/hub/dinotxt.py",
+      "sha256": "9124df0f7f8f21995f33a86a4e6545c11e25591f7bafcbe96a299ae6bd070677",
+      "git_blob_sha1": "5678539f05ab98fe2ef29c1c78aa36d753ea15f9",
+      "bytes": 2997
+    },
+    {
+      "path": "dinov2/hub/text/dinotxt_model.py",
+      "sha256": "7ef7bfceaacfd1566a3984038a691edeaf9b9f42910583e5de62a00e3cf852d0",
+      "git_blob_sha1": "e561e1915485d30aee3cd04fb65da0e3db55dd36",
+      "bytes": 5657
+    },
+    {
+      "path": "dinov2/hub/text/dinov2_wrapper.py",
+      "sha256": "834423f869038ce7c2b1794564018e0d3ca8194faa6d4c17f0d208b1625d0c64",
+      "git_blob_sha1": "2689dc2fdd73c5be0b32d7f60abb6c11b760e3c2",
+      "bytes": 2600
+    },
+    {
+      "path": "dinov2/hub/text/text_tower.py",
+      "sha256": "fa591e45ad0e7400290e716ff0ddca102fd646edc2da448807c1006a5b94744f",
+      "git_blob_sha1": "a74c15f0eb64092728e245bbce08958e75ddc82c",
+      "bytes": 3513
+    },
+    {
+      "path": "dinov2/hub/text/text_transformer.py",
+      "sha256": "7138271bc95251d33a172cead1392434b9f8f7b1401fe1e0b4c37e64ff2bf354",
+      "git_blob_sha1": "7f836481b1a9fe98271d894423c4fd79644dd487",
+      "bytes": 2424
+    },
+    {
+      "path": "dinov2/hub/text/tokenizer.py",
+      "sha256": "85078188841107932343123f29104288615b41ca4e5d1eb2d8623e02a8ac749a",
+      "git_blob_sha1": "97a6b32eae76e5a1fcf63964d6ff9bf482dfeb0e",
+      "bytes": 1662
+    },
+    {
+      "path": "dinov2/hub/text/vision_tower.py",
+      "sha256": "2496418c885c01ba7b7b9172d72906911ad950211c08a6e085ef2ee574405ebb",
+      "git_blob_sha1": "8777aa9d27546da5c31cf2c995c6c1ed6a24ac37",
+      "bytes": 6844
+    },
+    {
+      "path": "dinov2/hub/utils.py",
+      "sha256": "579613e3d7b82c2a387eddc215ad9f076b8740f9618229628395fe5755dbd131",
+      "git_blob_sha1": "c6fa705f31736069cd68c5f642253cb5ad7fbe10",
+      "bytes": 1598
+    },
+    {
+      "path": "dinov2/hub/xray_dino/backbones.py",
+      "sha256": "23c4513ac900815772d6076d2dd8c6e8564cd85ec11873c8ebe62e5de0647d03",
+      "git_blob_sha1": "f49b54be1c3aa5a0fbe17427b86f9277598aa925",
+      "bytes": 838
+    },
+    {
+      "path": "dinov2/layers/__init__.py",
+      "sha256": "1b55deed39d5ab0b589bef421bbfe06f24a10cd590a0f8403234c9ee4e34109d",
+      "git_blob_sha1": "d640d145fbfb8993d6e7ceec4eb22b5b0a3e62fa",
+      "bytes": 498
+    },
+    {
+      "path": "dinov2/layers/attention.py",
+      "sha256": "79c7be7a452b3aad96698ec38d5d5150b9f4d8ac084fa93324510dc9f624775d",
+      "git_blob_sha1": "f1d3dabf14ffbd5eb68c3c16edc56d0da19b1265",
+      "bytes": 3298
+    },
+    {
+      "path": "dinov2/layers/block.py",
+      "sha256": "60c0ac7dfa4474be313fabfa5a23d82faf6f0cecd4e720a88be35de9788cb636",
+      "git_blob_sha1": "7e83b71ccb428ca099d2d1d49933dc837faeecfa",
+      "bytes": 11609
+    },
+    {
+      "path": "dinov2/layers/dino_head.py",
+      "sha256": "9fdb1fa61c0609dc0876f711f9d0d828c33bf9fd972aab3d9c968d44e16b98d1",
+      "git_blob_sha1": "0ace8ffd6297a1dd480b19db407b662a6ea0f565",
+      "bytes": 2007
+    },
+    {
+      "path": "dinov2/layers/drop_path.py",
+      "sha256": "b9f8236e86054b9d9a71275efcad2a9ecaa1f86b529d4b8d6109ddb5e806f67a",
+      "git_blob_sha1": "1d640e0b969b8dcba96260243473700b4e5b24b5",
+      "bytes": 1157
+    },
+    {
+      "path": "dinov2/layers/layer_scale.py",
+      "sha256": "dadd5aafe178f1bf72a205a02a6645c7e635cacbad585d4a7369c200c6e89135",
+      "git_blob_sha1": "0b38971302b3c8fb3d4c05a5f0912fafe0e80816",
+      "bytes": 1097
+    },
+    {
+      "path": "dinov2/layers/mlp.py",
+      "sha256": "255825c73b60a916dd00eb1e38aacbcdbf316e40d6a005efb46e245b7edb43aa",
+      "git_blob_sha1": "bbf9432aae9258612caeae910a7bde17999e328e",
+      "bytes": 1269
+    },
+    {
+      "path": "dinov2/layers/patch_embed.py",
+      "sha256": "40da6add3d811198ea3e17cb99cdd4e5cda59e369efbbe3d18d89308618cf142",
+      "git_blob_sha1": "8b7c0804784a42cf80c0297d110dcc68cc85b339",
+      "bytes": 2829
+    },
+    {
+      "path": "dinov2/layers/swiglu_ffn.py",
+      "sha256": "e46d2948fb97e497cf991ff82ce30cb59b59fdf2e12a19568417113716b4f119",
+      "git_blob_sha1": "340cee356cb4ad7cb3c8bbefa121f39f7c4e5c6f",
+      "bytes": 3200
+    },
+    {
+      "path": "dinov2/models/__init__.py",
+      "sha256": "b93329ce676f3eb0c9a7790d1b3b2b114a0855ea8dc76e32e262d1a7dc6c55ae",
+      "git_blob_sha1": "817a63aeb07802ca02f75c9cef674b97355deb3f",
+      "bytes": 1574
+    },
+    {
+      "path": "dinov2/models/vision_transformer.py",
+      "sha256": "7799a260f2d7d0fe197331d08502fb8c542f9b7424723650f6a39b64fa2639ea",
+      "git_blob_sha1": "34694244ae4e6467a4aa315180a89b323336bf0b",
+      "bytes": 16438
+    },
+    {
+      "path": "hubconf.py",
+      "sha256": "c1f5090e78ff940b72c076d2bf9c0310d1707c946b3d10e2d6f2b0bdf56a6f64",
+      "git_blob_sha1": "da2acfebb30032977903944fbb3fbdfcaad36d5c",
+      "bytes": 1126
+    }
+  ],
+  "license": "Apache-2.0; LICENSE preserved",
+  "execution": "not yet; inspect before import",
+  "weights_downloaded": false
+}

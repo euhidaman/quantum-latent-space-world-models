@@ -1,0 +1,20 @@
+{
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "arms": [
+    "hqmm3",
+    "classical9",
+    "classical4",
+    "gru8"
+  ],
+  "updates": 500,
+  "runner_seconds": 200,
+  "batch_size": 32,
+  "learning_rate": 0.003,
+  "gradient_clip": 1,
+  "bootstrap_seed": 41001,
+  "bootstrap_resamples": 500
+}

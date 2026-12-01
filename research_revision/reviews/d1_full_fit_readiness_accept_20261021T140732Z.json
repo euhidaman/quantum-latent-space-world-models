@@ -1,0 +1,14 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-21T14:07:32.609637+00:00",
+  "milestone": "portfolio_local_dynamics_v2",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_local_dynamics_fit_cpu_20261021T134808Z_e0bcb7e9/report.json",
+      "sha256": "bf7731604065e8ef419e222979dd1ac684e8edf2189354be0438ac1a462b44d5"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/d1_full_fit_readiness_accept_20261021T140732Z.md",
+  "review_sha256": "6dc14bdfc45f3a79f3b2770896412df78f08463c0d2b7a37639bf4d57e1a13fe",
+  "scope": "Producer completeness/provenance readiness for independent audit only; scientific findings provisional."
+}

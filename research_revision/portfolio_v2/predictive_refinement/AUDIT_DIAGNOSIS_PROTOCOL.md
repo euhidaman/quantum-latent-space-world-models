@@ -1,0 +1,5 @@
+# J2d audit failure diagnosis — prospective20October2026
+
+Audit24681819 completed24replaysteps then FAILED the unchanged combined1e-8 numerical gate.31allocatedCPU seconds are accounted. Neither metric nor trajectory agreement is accepted. Original producer/audit/source/failure preserved.
+
+One read-only60second1CPU4GiB diagnosis (45s guard) replays the same producer artifact with unchanged independent helpers and numerical tolerances. Save fsynced JSONL maxima/indices for preprojection, norm curves, objective curves, selected densities/objectives, posterior/forecast and each metric. Return diagnostic completion separately from correctness_gate_passed; no research means/threshold interpretation or model fitting. Stage144CPU seconds spent; full requestadds60, within720secondcap/globalclosure. No automaticretry. If discrepancy is material, diagnose and explicitly reject affected scientific evidence; never relax tolerance to pass. Any repaired validator needs separate review and a costed unique task.

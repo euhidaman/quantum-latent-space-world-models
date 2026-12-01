@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T17:31:32.746658+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_predictive_refinement_produce_20261020T173024Z_e67e6e83",
+  "manifest_sha256": "a96febc512cf5b5feb73c4eddf288d6b0fd95f6c6d240cf8b24ea9981e03049d",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2d_producer_package_accept_20261020T173132Z.md",
+  "review_sha256": "597b5259d76ab3cb502666b1b8ae3008c4809e3ab6fc91595f8f742613febb0a",
+  "scope": "Exact revision2 J2d producer; fresh scheduler/atomic reservation required; independent postrun audit remains prerequisite to interpretation."
+}

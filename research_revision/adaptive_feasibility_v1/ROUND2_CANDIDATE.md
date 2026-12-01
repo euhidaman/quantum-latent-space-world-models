@@ -1,0 +1,15 @@
+# Unfrozen candidate for Round2 — no execution authority from this note
+
+Draft2026-10-20 pending Round1 saved-output audit and independent interpretation. One candidate, not a sweep. Question: under this single-geometry data, is weak visual prediction primarily associated with the learned visual mapping or the available future-state forecast?
+
+Existing context: approved original host cached visualMSE .01306/.01403/.01272 on the same development horizons, compared with persistence .29161/.60827/.64312. This is not a resource-matched comparison and pretrained training/evaluation overlap is not independently ruled out. It demonstrates competent cached prediction under that system, not generalization of ours. Do not rerun it solely to collect a new number.
+
+Candidate controlled decomposition: fit one fixed Gaussian-kernel ridge mapping g(s) from normalized proprio state to full frozen visual features on only120unique trainingframes derived from the existing36trainingwindows. No additional dataset member or encoder inference. All120frames are training; same physicalstate at distinct frames remains distinct observations. Select kernel scale deterministically from positive nearest-neighbor distances in trainingstates; fixed regularization, no devselection. Freeze exact constants/checks only after review.
+
+Retain each already trained GRU's entire state/action pathway and predictedproprio, then replace only its visual output with z0 + g(shat_t) - g(s0). Causal inputs are initialobservation/proprio and actions through the frozen GRU; no host or futuretarget inputs. Evaluate recorded and actionblind3seeds using the same g. Compare saved originalvisual heads and featurepersistence. State outputs must remain bitunchanged. Also query same g at true futureproprio as a clearly separated oracle diagnostic. It is not a realizable inference arm, not a control-performance result and not a theoretical upper bound on arbitrary renderers.
+
+If oracle beats currentvisualbutcausaldoesnot, stateforecast/coverage remain candidates. If oraclealsofails, this train-only renderer/data coverage cannot explain/predict features well; do not attribute failure to latent dynamics. Improvement of the causalreadout would demonstrate a useful particular sharedreadout repair under reuseddevelopment, not quantum benefit, novel filtering, planning or newgeneralization.
+
+Confounds: replacing a learnedpatchreadout with state-conditionedkernel changes representationalprior and capacity, uses privilegedbutalreadyavailable2Dproprio, and exploitsonegeometry. Three seeds share a fittedrenderer; they are not independentrendererreplicates. Datasetexpansion/kernelbandwidthsearch would be separate decisions. Old criteria cannot be retroactively passed. Protect tests and retain everyoldhead/checkpoint.
+
+Potential requested cost (not yet reserved): one bounded GPUorCPU fitting/evaluation job and separateCPU savedoutput audit, captofreezeafterdimension/runtimeanalysis. No new quantumtraining is proposed. Atmosttwo decisionrounds remain after Round1; this draft does not register a round or allow submission.

@@ -1,0 +1,17 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T09:56:10.000325+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_gain_produce_20261020T094455Z_65bbe029/report.json",
+      "sha256": "659e2a373a4b38a5ec975688aeecd628ba4daebaf9270daea7b6f1aa644fa863"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_gain_audit_20261020T094959Z_3c6d1fdc/report.json",
+      "sha256": "71772707065ae53c265540df67eb403a0ed31ce49c5c800f1d11cbbec60d9295"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_gain_final_result_accept_20261020T095610Z.md",
+  "review_sha256": "5126fce1f087c609f6a6347a11bdafdd65bf5ffa8f8242ba81ab869d0fe505f4",
+  "scope": "Validated inconclusive gain screen; no relabeling/correction. Other portfolio work retains separate gates."
+}

@@ -1,0 +1,18 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T19:24:01.526159+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_capacity_produce_20261020T191512Z_b6779dc8/report.json",
+      "sha256": "13175e9638898ff8d10db433e747c6225c425b643897063dde67b441cdeb091c"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_capacity_audit_20261020T191738Z_3de62102/report.json",
+      "sha256": "515b07d61b216f8dfca461fe6084d08f26c23031b21992e4e34797a10435341b"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f3c_final_result_accept_20261020T192401Z.md",
+  "review_sha256": "b7734c7502a6458d86e6c2c2a24c10c307425ecf01ecc1a4edfbed890a45b673",
+  "scope": "Final independently audited TRAIN-only ideal Fourier capacity bounds; no learned performance or FP32 certificate",
+  "next_review_utc": "2026-10-20T19:54:01.526159+00:00"
+}

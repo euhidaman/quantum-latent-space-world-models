@@ -1,0 +1,128 @@
+{
+  "source": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r2_fit_20261020T075154Z_fd7d2963/report.json",
+  "source_sha256": "13eba2b1588c63f97658876743e79787a711b75f5c113c35eed96ff0fa42fa8e",
+  "status": "arithmetic_summary_of_independently_audited_metrics",
+  "uncertainty": "descriptive SD, not confidence interval; four reused development trajectories, three paired seeds",
+  "summary": [
+    {
+      "arm": "residual",
+      "horizon": 1,
+      "independent_development_trajectories": 4,
+      "seed_averaged_per_trajectory_effects": [
+        0.0012527463785299564,
+        0.0493750744791964,
+        -0.03872491223974172,
+        0.257954830740121
+      ],
+      "effect_mean": 0.06746443483952641,
+      "trajectory_effect_sd": 0.13200250125229757,
+      "per_seed_effect_means": [
+        0.012964091994660677,
+        0.12468698043425835,
+        0.06474223208966018
+      ],
+      "seed_effect_sd": 0.05591116830455461,
+      "positive_means_refit_worse": true
+    },
+    {
+      "arm": "residual",
+      "horizon": 2,
+      "independent_development_trajectories": 4,
+      "seed_averaged_per_trajectory_effects": [
+        0.1485639553744925,
+        0.14882302176895704,
+        0.0408566258723155,
+        0.5052876276300492
+      ],
+      "effect_mean": 0.21088280766145356,
+      "trajectory_effect_sd": 0.20274627566650952,
+      "per_seed_effect_means": [
+        0.22123124863571708,
+        0.19864368744616717,
+        0.21277348690247644
+      ],
+      "seed_effect_sd": 0.011411857040694185,
+      "positive_means_refit_worse": true
+    },
+    {
+      "arm": "residual",
+      "horizon": 3,
+      "independent_development_trajectories": 4,
+      "seed_averaged_per_trajectory_effects": [
+        0.1302083978524837,
+        0.11660705702767726,
+        0.009009354695332058,
+        0.7562885440420127
+      ],
+      "effect_mean": 0.25302833840437644,
+      "trajectory_effect_sd": 0.3398585994196517,
+      "per_seed_effect_means": [
+        0.30034444518528486,
+        0.1856508972019429,
+        0.2730896728259015
+      ],
+      "seed_effect_sd": 0.05992074216271852,
+      "positive_means_refit_worse": true
+    },
+    {
+      "arm": "residual_blind",
+      "horizon": 1,
+      "independent_development_trajectories": 4,
+      "seed_averaged_per_trajectory_effects": [
+        -0.028982691573172164,
+        0.07609479511985928,
+        0.03266697995106199,
+        0.48841090274221477
+      ],
+      "effect_mean": 0.14204749655999097,
+      "trajectory_effect_sd": 0.23489912064253218,
+      "per_seed_effect_means": [
+        0.13421315217817928,
+        0.1750431547362161,
+        0.11688618276557754
+      ],
+      "seed_effect_sd": 0.029859522118045156,
+      "positive_means_refit_worse": true
+    },
+    {
+      "arm": "residual_blind",
+      "horizon": 2,
+      "independent_development_trajectories": 4,
+      "seed_averaged_per_trajectory_effects": [
+        0.07270141754036304,
+        0.14940018074123296,
+        0.10333148100354696,
+        0.5597080333899334
+      ],
+      "effect_mean": 0.22128527816876908,
+      "trajectory_effect_sd": 0.22780670928705207,
+      "per_seed_effect_means": [
+        0.22037617748055327,
+        0.19245901232973697,
+        0.251020644696017
+      ],
+      "seed_effect_sd": 0.02929139881256645,
+      "positive_means_refit_worse": true
+    },
+    {
+      "arm": "residual_blind",
+      "horizon": 3,
+      "independent_development_trajectories": 4,
+      "seed_averaged_per_trajectory_effects": [
+        0.05302232485374566,
+        0.11076024823241244,
+        0.09644438127205501,
+        0.47559276566492925
+      ],
+      "effect_mean": 0.18395493000578558,
+      "trajectory_effect_sd": 0.1959689872228373,
+      "per_seed_effect_means": [
+        0.14498120705804962,
+        0.19688268187823543,
+        0.21000090108107178
+      ],
+      "seed_effect_sd": 0.034383647698703786,
+      "positive_means_refit_worse": true
+    }
+  ]
+}

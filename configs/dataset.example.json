@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "implementation": "qiwm_nibi_new",
+  "purpose": "development_only",
+  "contains_fir_registered_data": false,
+  "dataset_id": "REPLACE_WITH_NEW_DATASET_ID",
+  "d": 17,
+  "n_slots": 2,
+  "absent_label": 16,
+  "slot_names": [
+    "REPLACE_SLOT_0_MEANING",
+    "REPLACE_SLOT_1_MEANING"
+  ],
+  "label_meanings": {
+    "0": "REPLACE_WITH_CATEGORY_MEANING_OR_unused",
+    "1": "REPLACE_WITH_CATEGORY_MEANING_OR_unused",
+    "2": "REPLACE_WITH_CATEGORY_MEANING_OR_unused",
+    "3": "REPLACE_WITH_CATEGORY_MEANING_OR_unused",
+    "4": "REPLACE_WITH_CATEGORY_MEANING_OR_unused",
+    "5": "REPLACE_WITH_CATEGORY_MEANING_OR_unused",
+    "6": "REPLACE_WITH_CATEGORY_MEANING_OR_unused",
+    "7": "REPLACE_WITH_CATEGORY_MEANING_OR_unused",
+    "8": "REPLACE_WITH_CATEGORY_MEANING_OR_unused",
+    "9": "REPLACE_WITH_CATEGORY_MEANING_OR_unused",
+    "10": "REPLACE_WITH_CATEGORY_MEANING_OR_unused",
+    "11": "REPLACE_WITH_CATEGORY_MEANING_OR_unused",
+    "12": "REPLACE_WITH_CATEGORY_MEANING_OR_unused",
+    "13": "REPLACE_WITH_CATEGORY_MEANING_OR_unused",
+    "14": "REPLACE_WITH_CATEGORY_MEANING_OR_unused",
+    "15": "REPLACE_WITH_CATEGORY_MEANING_OR_unused",
+    "16": "absent"
+  },
+  "split_provenance": "REPLACE_WITH_SOURCE_AND_INDEPENDENT_SPLIT_PROCEDURE",
+  "rows": {
+    "train": 4096,
+    "validation": 4096
+  }
+}

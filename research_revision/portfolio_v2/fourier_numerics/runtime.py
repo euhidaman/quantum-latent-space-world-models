@@ -1,0 +1,120 @@
+"""Owned immutable package and output guard; all callers execute through Slurm."""
+import hashlib
+import json
+import os
+import resource
+import time
+import traceback
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+M = json.loads((ROOT/"manifest.json").read_text())
+OUT = Path(M["output_directory"])
+START = time.monotonic()
+
+def storage(additional=0):
+    """300MiB per immutable run, including file-container allowance before writes."""
+    actual = sum(p.stat().st_size for p in OUT.iterdir() if p.is_file())
+    assert actual+additional <= 300*1024**2, ("storage cap", actual, additional)
+    return actual
+
+def sha(path):
+    h = hashlib.sha256()
+    with Path(path).open("rb") as f:
+        for b in iter(lambda: f.read(1024**2), b""):
+            h.update(b)
+    return h.hexdigest()
+
+
+def deadline():
+    limit = {"checks": 150, "fit": min(500, M["request"]["wall_seconds"]-30),
+             "audit": 150, "diagnose": 150}[M["task"]]
+    if time.monotonic()-START > limit:
+        raise TimeoutError(f"F3 {limit}s runner boundary")
+
+
+def verify():
+    assert ROOT.resolve() == ROOT and ROOT.is_relative_to(
+        Path("/home/euhid/qiwm_nibi/research_revision/runs"))
+    assert OUT.resolve() == OUT and OUT.is_relative_to(
+        Path("/scratch/euhid/qiwm_nibi/runs"))
+    assert OUT.stat().st_uid == os.getuid()
+    for name, value in M["sha256"].items():
+        p = ROOT/name
+        assert p.resolve() == p and sha(p) == value
+    for ref in M["references"].values():
+        p = Path(ref["path"])
+        assert p.resolve() == p and sha(p) == ref["sha256"]
+
+
+def target():
+    item = M["target"]
+    for ref in item.values():
+        p = Path(ref["path"])
+        assert p.resolve() == p and sha(p) == ref["sha256"]
+    manifest = json.loads(Path(item["manifest"]["path"]).read_text())
+    report = json.loads(Path(item["report"]["path"]).read_text())
+    assert report["status"] == "passed"
+    ledger = json.loads(Path(
+        "/home/euhid/qiwm_nibi/research_revision/pilot_budget.json").read_text())
+    job = next(j for j in ledger["jobs"] if j["job_id"] == report["job_id"])
+    assert job["status"] == "accounted" and job["scheduler_state"] == "COMPLETED"
+    assert job["exit_code"] == "0:0" and job["request"] == manifest["request"]
+    assert job["accounting_receipt"] == item["accounting"]["path"]
+    assert job["run_directory"] == str(Path(item["manifest"]["path"]).parent)
+    assert job["manifest_sha256"] == item["manifest"]["sha256"]
+    allocation = json.loads(Path(item["allocation"]["path"]).read_text())
+    assert allocation["status"] == "passed"
+    assert allocation["job_id"] == report["job_id"]
+    from approved_routing import validate_actual_route, validate_gpu_type
+    receipt = json.loads(Path(item["accounting"]["path"]).read_text())
+    rows = [line.split("|") for line in receipt["sacct_stdout"].splitlines()
+            if line.split("|")[0] == report["job_id"]]
+    assert len(rows) == 1
+    row = rows[0]
+    request = manifest["request"]
+    assert row[1:3] == ["euhid", request["account"]]
+    validate_actual_route(row[2], request["partition"], row[3])
+    assert row[4] == "COMPLETED" and row[8] == "0:0"
+    assert int(row[6]) == request["cpus"]
+    tres = dict(x.split("=", 1) for x in row[7].split(","))
+    validate_gpu_type(request["gpus"], tres)
+    assert int(tres.get("gres/gpu", 0)) == request["gpus"]
+    assert int(tres["cpu"]) == request["cpus"] and int(tres["node"]) == 1
+    assert tres["mem"] == str(request["memory_gib"])+"G"
+    assert int(row[5]) == job["elapsed_allocation_seconds"]
+    assert int(row[5]) <= request["wall_seconds"]
+
+    assert allocation["manifest_sha256"] == job["manifest_sha256"]
+    for name, value in manifest["sha256"].items():
+        assert sha(Path(job["run_directory"])/name) == value
+    for ref in report["created_files"]:
+        p = Path(ref["path"])
+        assert p.resolve() == p and p.parent == Path(manifest["output_directory"])
+        assert sha(p) == ref["sha256"]
+    return manifest, report
+
+
+def main(work):
+    result = dict(status="running", job_id=os.environ["SLURM_JOB_ID"],
+                  task=M["task"])
+    try:
+        print("F3 stage: package prehash", time.monotonic(), flush=True)
+        verify()
+        assert {p.name for p in OUT.iterdir()} == {"dependencies.json"}
+        result.update(work())
+        print("F3 stage: external posthash", time.monotonic(), flush=True)
+        deadline()
+        result["actual_output_bytes_before_report"] = storage()
+        verify()
+        result["status"] = "passed"
+    except Exception:
+        result.update(status="failed", failure=traceback.format_exc())
+        raise
+    finally:
+        result.update(elapsed_seconds=time.monotonic()-START,
+                      peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
+        result["created_files"] = [
+            dict(path=str(p), sha256=sha(p))
+            for p in OUT.iterdir() if p.is_file() and p.name != "report.json"]
+        (OUT/"report.json").write_text(json.dumps(result, indent=2, allow_nan=False))

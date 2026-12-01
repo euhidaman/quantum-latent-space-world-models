@@ -1,0 +1,14 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "20261021T065647Z",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_recurrent_compression_evaluate_20261021T064541Z_b9be63c0/report.json",
+      "sha256": "5bedbdffdb791191674a02718a386f38e10a320c6cbae508bf0d2a209a403bbc"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/j7_producer_readiness_and_audit_summary_20261021T065647Z.md",
+  "review_sha256": "ce5f3a5b361ca9e51735e7b220561fdc228ee889ac491673d5b0721d9bef58f9",
+  "milestone": "portfolio_recurrent_compression_v2",
+  "scope": "Producer provenance/readiness for independently gated audit only; scientific results provisional. Reporting-only audit-summary design accepted, executable not yet reviewed."
+}

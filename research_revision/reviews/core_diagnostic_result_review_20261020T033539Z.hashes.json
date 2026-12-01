@@ -1,0 +1,37 @@
+{
+  "utc": "2026-10-20T03:35:39.606444+00:00",
+  "verdict": "ACCEPT_DIAGNOSTIC_AND_REMEDY_PREPARATION",
+  "files": {
+    "approved_routing.py": "99a321a67ae7445b08e6f515058da40eb3107ec2807950b53bea4e278d8a0833",
+    "budget_scopes.py": "0f6bb9be33fc874792af77033d8786e00ba102042512cf12244f107c8cb9ecfb",
+    "build_diagnostic.py": "42d021144ed7db313f8c2c8f5884f0575f6cdaae54aff651e15132efb0dfbaee",
+    "diagnose_slurm.py": "bb64e86c9b84cf48a26b09416e6ead88e663752821dd6b56a04016936586a004",
+    "job.sh": "d5b120d03a0f229b0b35a4a12729636b40f10119bb250d9a2dfb740a5a05756b",
+    "reconcile_pilot.py": "6f85161dbcd074e3280b5fd401b8b5827ef7590219096865348a9b691264db86",
+    "scheduler_preflight.py": "1399078929cc583845929eddbc90b51d36f3fb152e1ea56f7edcd76bcabf7446",
+    "submit_core_profile.py": "ce36388fd0655813727fb244db1f2ae31bca86e4690090860ac44b9d0af40f62",
+    "manifest.json": "a9dde6538b71f132eadc7d529769f9c75c379197dc22768b4bd90c1746fe0c50",
+    "before_modules.json": "532cfea0ca18d4de06fdeae87961a45a35e706af61fef2cf3f10e8cdaf724ed1",
+    "postrun_verification.json": "04fcd729a7940cad1b329f10679377f9adb139b0288bc2a9a8c22a30bcf1637f",
+    "slurm.out": "37dd41b922da42efd912c81d0d6b0c3ca25ef49fdc377730af486f65c1f69735",
+    "accounting_20261020T033410710023Z.json": "1395acc9178987535caaee4dde8b249e0f3be01206e4c94d7ab03a48e9c184e1",
+    "project/pilot_budget.json": "c2c997842f1b41800dfe4ee3dcb64f7e8527883d5870e85d2943e1a2d4894a2c"
+  },
+  "installed_readonly_provenance": {
+    "/opt/software/slurm/bin/scontrol": {
+      "resolved": "/opt/software/slurm/25.11.7p/bin/scontrol",
+      "sha256": "afb924e712fe4defe66cd17a885e88776bd2d8fd442732143428dfafd4b3801c",
+      "owner_uid": 0
+    },
+    "/opt/software/slurm/25.11.8/bin/scontrol": {
+      "resolved": "/opt/software/slurm/25.11.8/bin/scontrol",
+      "sha256": "75a802563896e8d8da6ba5eb74b465433154fc72c45a2986e83e081c8dcabdd7",
+      "owner_uid": 0
+    },
+    "/opt/software/slurm/25.11.8/lib/slurm/auth_munge.so": {
+      "resolved": "/opt/software/slurm/25.11.8/lib/slurm/auth_munge.so",
+      "sha256": "65e592085faaf50e7b18e14a8f6bbdc4bf260eec68fc25c5d8419098b3f658c2",
+      "owner_uid": 0
+    }
+  }
+}

@@ -1,0 +1,13 @@
+# Population validity versus finite fitting — derived interpretation boundary
+
+Written while F9runs, before its outputs are read. This changes no protocol, metric, gate or model.
+
+Let h_t be the declared masked observed history and supplied action prefix, and let q_t(y|h_t) be the true conditional outcome law. Expected masked marginal log loss decomposes at each time into H(q_t|h_t)+E_h KL(q_t||p_theta,t). It is a proper conditional predictive objective when the model outputs normalized distributions. The true conditional marginals minimize its population value if realizable. This statement needs the usual finite/defined log-score conditions; zero probabilities against positive truth incur infinite loss.
+
+For a coherent action-conditioned sequence model, complete-output negative log likelihood likewise decomposes as H(q_sequence|do(a))+KL(q_sequence||p_theta,sequence(.|do(a))). Its chain factors condition on all previous training outputs. In our simulator actions are exogenous; there is no policy-induced action-conditioning ambiguity. It is also proper. Both targets are available from the same training trajectories, but the loss uses temporal correlations and history differently.
+
+Consequently an F9full-history improvement would not prove the masked objective invalid. It would establish an effect of training history/objective under these finite data, model, initialization, minibatches and optimizer. Conditioning during training changes the state trajectory and gradients. It is not future-observation leakage when prediction at time t uses only labels before t, and development inference still uses the fixed mask. A greater training-only likelihood is not by itself the primary success criterion.
+
+Complete-sequence likelihood constrains joint paths. A sum of conditional marginal scores is not automatically that joint likelihood; one must not multiply its hidden-gap marginals and call the result the correct joint future distribution. Whether this fixed mask and stationary model family identify a unique joint law is not proved here. Exact classical/density instruments support consistent marginalization, while an arbitrary recurrent missing-token predictor requires its own joint semantics.
+
+The population decompositions are established log-score algebra, reproduced here as a derivation/application, not proposed novelty. F8changed both the objective and the optimizer/boundary; F9changes only the training visibility/objective within matched CPUAdam. Even if F9fails, EM's components are unresolved rather than proved necessary. No quantum advantage, generalization to visual observations or new run follows from this note.

@@ -1,0 +1,21 @@
+{
+  "milestone": "portfolio_recurrent_compression_v2",
+  "task": "profile_retry1",
+  "request": {
+    "account": "rrg-lajoiepy_cpu",
+    "partition": "cpubase_bycore_b1",
+    "cpus": 1,
+    "gpus": 0,
+    "wall_seconds": 120,
+    "memory_gib": 4
+  },
+  "protocol_sha256": "932e6e7530586de49a8986503f4cb426c3a3b8fcef951b8eb1157c06f18c9790",
+  "authorization_sha256": "f30d81fb6b71e1218ca2c69a3dd1485fc8d79f87907ce929e0667722ef74e8d5",
+  "verdict": "ACCEPT",
+  "utc": "2026-10-21T06:36:34.777446+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_recurrent_compression_profile_retry1_20261021T063546Z_ba20e8ff",
+  "manifest_sha256": "ddea4acad9895092244b96347917f2315694b64b57e4d4173a8f73f71348011e",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/j7_exact_profile_retry1_accept_20261021T063634Z.md",
+  "review_sha256": "675cbf9893137908e909aa4cd5168cad3a4e91b05f4ba16e96dd040d168c43ee",
+  "scope": "Exact diagnosed J7 profile retry1 submission gate only"
+}

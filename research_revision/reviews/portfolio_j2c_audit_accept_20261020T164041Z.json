@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T16:40:41.332749+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_tree_control_audit_20261020T163959Z_57d11003",
+  "manifest_sha256": "85a6bdca9bba87b0978d4aec7797e57c8c2e691030b306f98d67d35b903fa034",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2c_audit_accept_20261020T164041Z.md",
+  "review_sha256": "8cc54478a28f113c397c0bbe987db0567e939e351f62f138b7437fdc4878b533",
+  "scope": "One J2c independent CPU audit; final scientific interpretation pending"
+}

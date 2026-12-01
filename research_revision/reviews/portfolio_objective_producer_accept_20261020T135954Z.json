@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T13:59:54.280902+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_objective_produce_20261020T135819Z_87fd4b06",
+  "manifest_sha256": "6927fd4df9b20c973dead108e162eed53c5706aafa15a20b0b311f8a4c382069",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_objective_producer_accept_20261020T135954Z.md",
+  "review_sha256": "8378b43ce774eaa2fcda62dcd2d62cb069f9c4fc5f1465cfd84b79ef69ea726d",
+  "scope": "F9 exact paired CPU producer only; independent audit and scientific result acceptance pending"
+}

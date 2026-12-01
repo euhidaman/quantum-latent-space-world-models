@@ -1,0 +1,20 @@
+{
+  "phase": "CPU construction and task checks only; later executable gates separately required",
+  "sha256": {
+    "build.py": "a4ca2bce745671a70d8f678694e013ca08128224ab20490f9d3568544f281837",
+    "check_evidence.py": "f0e10a2c5814aba420b3bd73a398df415ef17a01ae7e731e38004bb6750a8e45",
+    "checks.py": "4601a5f510b8304dd85a4b026e937896cb3b19ac5682a87d4f833fe63ea9e89e",
+    "data.py": "0b3069d38609766be1727f3a43c002814cecad6eeb23a145709bba3323364d40",
+    "fit.py": "08b8f383559ace40d1708205157d7b2e82f315899cea020676d63386230d73f8",
+    "independent.py": "e3c917468d48bb29e4a1d80271fc081a10f6e9e25f1967e10c526aa53b9b56cd",
+    "learning.py": "7135672e25f78d67e4f91f7ab90c6c71a4d0571de1a376f8da0bc1c62283b190",
+    "metrics.py": "1aa9aec2e558d316aef33e178aae18cce24c93a54cef910d0382b4aee8deca08",
+    "model.py": "bc98862e4d0db151e363597ff89bec5e4b0dcbc47df5a646ca41190148d0f071",
+    "profile_study.py": "567636189c3c89efc14c383cdb3c33a6a9cc02efe9603b45ffbdb437de7b58b8",
+    "profile_worker.py": "b5d93e8fa317ef82764699530a63ff47a7a9e5c94afbe4f12391f91e2a93de74",
+    "register.py": "12b14d87e9c4af6d556d853a0282d90b0f05565d84e235ce4b96791a85f8f676",
+    "runtime.py": "d335274819d5e43e2167dbcaf614a0c5677f70951055952884a24141bbf1a1ed",
+    "PROTOCOL.md": "09ef7392d3fab74a9adf335300c1e0c49ddaed8ff95ef245751bae0ba301ec4d",
+    "AUTHORIZATION_ADDENDUM.md": "63779f1272480f8eea523893085d1a8bb37cc5a898520025fbb2333017eee620"
+  }
+}

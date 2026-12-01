@@ -1,0 +1,11 @@
+# ACCEPT — F4 producer audit readiness, not scientific validation
+
+UTC: 2026-10-21T04:15:34.964583+00:00. Producer job24721186; report `2a229bc9ba74762b3065d3960d6f032beb611a78f90107b24806e83a30eba5f7`; manifest `6edc677609b9b47677433ae4f12ac34054e213e1cad935b307156f3e55364a4d`.
+
+Inspected report, stdout, allocation, terminal receipt and current accounted ledger. Rehashed all20 immutable sources and47 reported artifacts, including all44 checkpoint NPZs and final outputs. Four arms each record steps0,100,...1000; declared64 TRAIN inputs/16 trajectories/three starts/FP64 contract remains unchanged. No runtime failure or missing artifact is evident. The60s faulthandler stack in stdout is the declared diagnostic timer, not an exception or job failure; posthash completed and terminal state is COMPLETED0:0.
+
+Allocation/job/manifest/receipt bind euhid,approved CPU base/account,oneCPU4GiB,zeroGPU,116allocation seconds; ledger charges .032222222CPUh and releases reservation. Along with61 profile seconds, stage spent177CPU seconds;120s planned audit brings worst additional total297seconds within720-second stage cap. Runner97.6843s,peak762488KiB fit the240s allocation.
+
+Producer provisional decisions are internally scoped correctly: amplitudeK3 direct optimization misses the frozen material improvement threshold versus learned anchors; amplitudeK6 achieves a large constructive improvement versusK3. ExponentialK3 exposes achievable anchor headroom; its smaller furtherK6 improvement misses the absolute .001nat threshold. These are not accepted independent numerical findings yet. Similar solutions from several starts or flat late curves do not certify global optima or a representation lower bound. All comparisons are on the fixed TRAIN inputs; six additional plans are nonselection queries, not new held-out trajectories. F3 failed numerical gate remains failed.
+
+Accept this passed producer report solely as a prerequisite for preparing/reviewing its120s independent saved-output audit. No additional fit, changed threshold or unseen audit package accepted. Next action is exact audit-package review, followed by complete scientific disposition only if independent verification succeeds.

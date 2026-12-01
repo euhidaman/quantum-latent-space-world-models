@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T17:06:28.932398+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_predictive_refinement_checks_20261020T170145Z_daa759ec",
+  "manifest_sha256": "1e53d38c4ce4b5bd561c1ce6f0cbf9da63317c72f5d5317810b12b602eb4aa28",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2d_checks_package_accept_20261020T170628Z.md",
+  "review_sha256": "5860fb40a0b66c376de7adfe38427cef2a2a34ceb73fa250b1b06663803ec1c0",
+  "scope": "Exact J2d CPU correctness/profile only; dependent execution requires passed admission and separate package review."
+}

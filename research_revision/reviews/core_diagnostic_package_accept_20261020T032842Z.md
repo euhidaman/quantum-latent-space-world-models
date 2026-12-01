@@ -1,0 +1,19 @@
+# Independent one-shot GPU scheduler diagnostic review
+
+UTC: 2026-10-20T03:28:42.165597+00:00
+
+Verdict: **ACCEPT — diagnostic-only package**, subject to fresh approved-base eligibility/test-only, concurrency check and durable dual-budget reservation. **The model/profile retry remains BLOCKED pending diagnosis and a new exact-package verdict.**
+
+Package `runs/core_gpu_diagnostic_20261020T032747Z_494742ea`; manifest SHA256 `a9dde6538b71f132eadc7d529769f9c75c379197dc22768b4bd90c1746fe0c50`. All8manifest-listed file hashes, passed CPU gate and current fully accounted ledger were independently checked; owned resolved scratch output is empty. Companion hashes identify the exact package. No jobs or tests were run by this reviewer.
+
+The diagnostic imports only standard-library modules. It reads its own package/manifest and ledger, binds SLURM_JOB_ID to the exact run/milestone/request, and queries only that recorded allocation. It resolves the ordinary PATH scontrol client, records its path/version, then runs `show job -o` for this one ID with15-second per-command timeout. It captures returncode/stdout/stderr/timing into an exclusively created phase JSON. The first failed version/query or timeout stops the diagnostic; the shell's set-e prevents the after-module phase if before-module checking fails. Successful initial checks are followed only by the existing approved module/project-environment setup and the same standard query. There is no model/torch import, tensor/asset access, alternative client/configuration, network probe, repeated submission or fallback that disables validation.
+
+The explicit environment whitelist contains **12 variables**, not13: job ID/account/partition/nodes/CPU/memory/GPU metadata, SLURM_CONF, SLURM_PLUGIN_DIR and LOADEDMODULES. It records configured paths, not configuration-file contents, and contains no authentication-token variable or environment dump. Capture failures before subprocess execution (for example missing Python/client or failed ledger binding) can still stop before phase JSON; the shell log should be retained. This limitation does not undermine the targeted diagnosis of the previously observed scontrol return-code failure.
+
+The updated submission wrapper adds exactly the fixed gpu_diagnostic request and uses resource_kind=gpu for approved account/partition lookup. Existing CPU/GPU requests, immutable-file checks, CPU prerequisite, failure/queued accounting, lock, duplicate/concurrency prevention, single durable reservation and one sbatch attempt remain intact. Unchanged budget/routing/preflight/reconciliation helpers retain their prior review. The diagnostic cannot invoke the profiler.
+
+Fixed request: **1fullH100,2CPU,16GiB,60seconds**, reserving **.0166666667GPUh/.0333333333CPUh** in both budgets. Current remaining core .2488888889GPUh/.5402777778CPUh and global3.9466666667GPUh/11.6186111111CPUh cover this targeted failure diagnosis. Prior failed GPU job is already charged; this is not a fresh budget. One-minute walltime is reasonable for the bounded local-version and own-job queries plus module setup. Timeout/failure must remain recorded and charged; no automatic retry or enlarged allocation follows.
+
+The sole next dependency is identifying whether the supported compute-node client can query this user's own allocation and, if not, obtaining its exact error. This is diagnostic evidence, not a research result. A permission/policy error must be reported without workaround. Client success alone does not retroactively identify the prior cause; compare the recorded phases before deciding a concrete supported remedy. Any model profile retry needs its own corrected immutable package review and fresh preflight.
+
+Next review: prompt diagnostic state/error/terminal output plus accounting, or within30minutes while queued/running as coordinated by the parent. No training or new scientific hypothesis is authorized by this verdict.

@@ -1,0 +1,111 @@
+{
+  "label": "descriptive reductions of audited existing metrics, not new evaluation or selection",
+  "source_sha256": {
+    "summary.json": "1ffa7ad42aeca0ddbea497f15d2e1e6713713757df7e0b5daf4b286750b8268f",
+    "records.json": "672c5aa205706cf282d6f20f4fc53684635f8d32840b8f5c24d6dc725ce7663e",
+    "curves.json": "a2326726e7a60f3260f8ad416578c2620c2e263f3a40ca7cda8d152a6407ef53",
+    "cheap_controls.json": "db95e9aad0518439da62817adb47d3894d57b576b748580c94934f283e03c90e",
+    "run_index.json": "efbd42cd3eb89608fc84fe4dff1728a1ceebac9256b09d859e6d5c4cfae44f40"
+  },
+  "arms": {
+    "Q-edge": {
+      "primary_mean": 0.4464939037958781,
+      "horizon_mean": {
+        "0": 0.0004101332063631465,
+        "1": 0.0004972480819560587,
+        "4": 0.0010187724449982245,
+        "8": 0.0024119747492174306,
+        "16": 0.1443160648147265,
+        "32": 1.4818805853525798
+      },
+      "optimization_flags": [
+        true,
+        true,
+        true
+      ],
+      "zero_action_primary_mean": 0.4023011893296293,
+      "intervention_displacement_mse_mean": 0.05693089331383641,
+      "native_q_mse_mean": 0.049544741835223206,
+      "native_p_mse_mean": 0.0750838953316876,
+      "recorded_fit_loop_seconds": 335.99824483366683,
+      "parameters": 5811
+    },
+    "Q-local": {
+      "primary_mean": 0.47068174680074054,
+      "horizon_mean": {
+        "0": 0.00043274363270029426,
+        "1": 0.0005198057721524189,
+        "4": 0.0010561429468604426,
+        "8": 0.0029156810293594995,
+        "16": 0.1418257455031077,
+        "32": 1.5886607964833577
+      },
+      "optimization_flags": [
+        true,
+        true,
+        true
+      ],
+      "zero_action_primary_mean": 0.43024170909172715,
+      "intervention_displacement_mse_mean": 0.053877990432726494,
+      "native_q_mse_mean": 0.06776799221744861,
+      "native_p_mse_mean": 0.053691329511223254,
+      "recorded_fit_loop_seconds": 296.3322744120378,
+      "parameters": 5796
+    },
+    "O-full": {
+      "primary_mean": 0.010553629448016485,
+      "horizon_mean": {
+        "0": 0.00024501919203127426,
+        "1": 0.0002745800205351164,
+        "4": 0.0005851453364205857,
+        "8": 0.0010521817991199593,
+        "16": 0.004091608726109068,
+        "32": 0.04416257950166861
+      },
+      "optimization_flags": [
+        true,
+        true,
+        false
+      ],
+      "zero_action_primary_mean": 0.008273697553985247,
+      "intervention_displacement_mse_mean": 0.0026380015608395207,
+      "native_q_mse_mean": 0.001147045236709946,
+      "native_p_mse_mean": 0.0017825800220892174,
+      "recorded_fit_loop_seconds": 238.05183517374098,
+      "parameters": 8216
+    },
+    "GRU": {
+      "primary_mean": 0.018625792115926743,
+      "horizon_mean": {
+        "0": 0.00021185170529255024,
+        "1": 0.00026353630528319627,
+        "4": 0.0005436004139482975,
+        "8": 0.0011435457466480632,
+        "16": 0.006333589709053437,
+        "32": 0.08325336376825969
+      },
+      "optimization_flags": [
+        true,
+        true,
+        true
+      ],
+      "zero_action_primary_mean": 0.010637933525001695,
+      "intervention_displacement_mse_mean": 0.007648393227426015,
+      "native_q_mse_mean": 0.001692749042841583,
+      "native_p_mse_mean": 0.0035934934451652724,
+      "recorded_fit_loop_seconds": 117.68589880294167,
+      "parameters": 9384
+    }
+  },
+  "cheap_primary": {
+    "ridge": 0.00011217480075618311,
+    "persistence": 1.7337230955498135,
+    "velocity": 3.3164404032505477
+  },
+  "criterion": {
+    "mechanism": false,
+    "practical": false
+  },
+  "notes": "Final independent review141153accepted negative disposition; descriptive reductions only, no numeric model work on login",
+  "final_review": "reviews/d1_final_result_accept_20261021T141153Z.md"
+}

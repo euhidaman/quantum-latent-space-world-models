@@ -1,0 +1,1 @@
+{"version":"adaptive-round2-v1","lambda":0.001,"lambda_convention":"Kdelta+lambda*I","bandwidth":"median_positive_nearest_neighbor_training_endpoint_frames","seeds":[17,29,43],"primary_dtype":"float64","cpu_threads_fit":2,"cpu_threads_audit":1,"psd_tolerance":1e-8,"relative_solve_tolerance":1e-10,"replay_atol":1e-8,"replay_rtol":1e-8,"metric_atol":1e-10,"metric_rtol":1e-10}

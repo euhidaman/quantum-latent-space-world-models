@@ -1,0 +1,11 @@
+# ACCEPT — exact J3 finite-reference evaluator package
+
+UTC: 2026-10-21T04:33:16.594116+00:00. Run `/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_reference_evaluate_20261021T043238Z_b5c0888b`; manifest `a69295affd8b1a0d4ea6ea880c4de79fa77c2d180a6e32dcbc2934d6dd83e02b`; protocol `536c8fed685aa9ff94d0c39ea62c87932c9a79d387f588061c4d638ebf8e32d2`; authority `f30d81fb6b71e1218ca2c69a3dd1485fc8d79f87907ce929e0667722ef74e8d5`.
+
+All16 manifest source hashes match; scientific protocol/core/evaluator/auditor/runtime/builder/registrar match corrected material ACCEPT043217Z. Ledger registration binds that exact review/protocol and .10CPUh/0GPU nested cap under the unchanged global4/12 ceiling. No prerequisite numerical report is needed for this independent branch; all mandatory correctness fixtures execute before fixed evaluation. No active unaccounted job appears in inspected ledger. Scratch output is empty, owned and resolved within authorized scope.
+
+Exact request120s1CPU4GiB0GPU on approved CPU account/base;80s runner guard,50MiB guarded output. Wrapper uses supported project environment, offline flags/GPU masking/single-thread libraries/unique temp and cache, actual allocation validation. Correctness and fixed192 paired cases/16 independent seed blocks/48 paths, n2/3/4, common observed histories, product/topK/uniform comparisons and horizons1/2/4 are unchanged. h4 is an explicit null-action control, not a claimed identity-discriminating query. No training, hidden-state supervision to inference, downloaded assets or compact deployed-filter claim.
+
+The independent auditor is frozen before results. Optimistic exact-posterior compression is a reference feasibility gate only; a positive screen cannot establish amplitude advantage or automatically select a learner. Existing scalar failed/qualified findings remain untouched.
+
+Two120s requests total .066666667CPUh, inside .10CPUh cap; the120s failure envelope is not an automatic retry. Global remaining3.568888889GPUh/9.865CPUh is pre-reservation. Main must still perform fresh eligibility/test-only comparison, atomic budget reservation and one submission. This review does not submit or reserve. Next review on terminal result/accounting and exact dependent audit, or30minutes after submission if active.

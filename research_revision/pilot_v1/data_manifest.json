@@ -1,0 +1,244 @@
+{
+  "version": "stage-c1-v1",
+  "created_utc": "2026-10-19T16:45:56.218782+00:00",
+  "selection_rule": "episode0 training; remaining IDs1..1919 sorted ascending SHA256(ASCII QIWM-StageC1-v1:<decimal ID>); first11 train,next4 validation",
+  "train": [
+    0,
+    40,
+    340,
+    645,
+    496,
+    274,
+    1035,
+    398,
+    1680,
+    4,
+    1154,
+    684
+  ],
+  "validation": [
+    1119,
+    1232,
+    772,
+    858
+  ],
+  "test": [],
+  "future_untouched_evaluation_exclusions": [
+    0,
+    40,
+    340,
+    645,
+    496,
+    274,
+    1035,
+    398,
+    1680,
+    4,
+    1154,
+    684,
+    1119,
+    1232,
+    772,
+    858
+  ],
+  "geometry_split": false,
+  "metadata_audit": "/home/euhid/qiwm_nibi/research_revision/runs/pilot_metadata_20261019T163414Z_aada80ff/data_audit.json",
+  "metadata_audit_sha256": "afdb2f65d8d7e4c49f2016a7b7314e3d5bc155af5ea5bf4a2bdc78dbe353c75c",
+  "dataset_revision": "6116f042ae7ae4c8e3f1fd2f194f432615664182",
+  "archive_sha256": "2b4ae4ed0ad03b337efac637f17752e7e7e27f864fec39dc25b51fef490c980d",
+  "member_sha256": {
+    "wall_single/states.pth": "4fd7e0b44dcd37e5adcc32a7f8f310cd0d9bc224cad1c150fe146240d0d6f004",
+    "wall_single/actions.pth": "c9620d6d5029f50b452d31fd04add070591379269903f67f7a4a38c24f718b07",
+    "wall_single/wall_locations.pth": "cc6a714d4599b067d4178e417b130f8ce7fcefbb75c90dbea1b2003268ac8473",
+    "wall_single/door_locations.pth": "1d6920542c0a986a68677145a91cc837b8de98bec7f30cd7e95be5a75f4da354"
+  },
+  "episodes": [
+    {
+      "episode": 0,
+      "geometry": [
+        32.0,
+        30.0
+      ],
+      "state_action_sha256": "2b03f4741a8b1fffddaa8ccfc4592a8f3ec32a804e343deb6c140dbce74ca16c",
+      "image_zip_crc32": 2363688574,
+      "image_expanded_bytes": 30708912
+    },
+    {
+      "episode": 40,
+      "geometry": [
+        32.0,
+        30.0
+      ],
+      "state_action_sha256": "9a337fe4ef2808bce2232513c757927e4f9273ab0a8e097262b876dd787c0160",
+      "image_zip_crc32": 1717805329,
+      "image_expanded_bytes": 30708912
+    },
+    {
+      "episode": 340,
+      "geometry": [
+        32.0,
+        30.0
+      ],
+      "state_action_sha256": "1a1d1782540949ffa0a1624ffb441297ca7c181604595b2cdb1fbef79c6d642b",
+      "image_zip_crc32": 331809663,
+      "image_expanded_bytes": 30708912
+    },
+    {
+      "episode": 645,
+      "geometry": [
+        32.0,
+        30.0
+      ],
+      "state_action_sha256": "557150d28c5ffbd91b2eb18627253376b3ac07ebc3a275cfade95f0873714e5a",
+      "image_zip_crc32": 2734102619,
+      "image_expanded_bytes": 30708912
+    },
+    {
+      "episode": 496,
+      "geometry": [
+        32.0,
+        30.0
+      ],
+      "state_action_sha256": "49685933134d2efc9ca4184ff6bf0e734b67df2c101a0f659087bc21cd8becba",
+      "image_zip_crc32": 3772870940,
+      "image_expanded_bytes": 30708912
+    },
+    {
+      "episode": 274,
+      "geometry": [
+        32.0,
+        30.0
+      ],
+      "state_action_sha256": "5c4d2de91140e8c40866910e55118ccb79b9c506fe48e1963c894629dd4c9468",
+      "image_zip_crc32": 2854294083,
+      "image_expanded_bytes": 30708912
+    },
+    {
+      "episode": 1035,
+      "geometry": [
+        32.0,
+        30.0
+      ],
+      "state_action_sha256": "39b26d0ed22795e2c6ca019d0e96eaa73f850e9dcc145aa554c8f499658b747a",
+      "image_zip_crc32": 1416907302,
+      "image_expanded_bytes": 30708917
+    },
+    {
+      "episode": 398,
+      "geometry": [
+        32.0,
+        30.0
+      ],
+      "state_action_sha256": "00d9b68f6f769ce941bf010e8be03e023512260539687ad6e6187bd029635e95",
+      "image_zip_crc32": 3280134077,
+      "image_expanded_bytes": 30708912
+    },
+    {
+      "episode": 1680,
+      "geometry": [
+        32.0,
+        30.0
+      ],
+      "state_action_sha256": "6a4f5cd3ede7aff635c1a9d7125ecebf911d77b49c0f5aa9c116570a0b043897",
+      "image_zip_crc32": 2491803841,
+      "image_expanded_bytes": 30708917
+    },
+    {
+      "episode": 4,
+      "geometry": [
+        32.0,
+        30.0
+      ],
+      "state_action_sha256": "c4784bdde9cf9a812fe7fa5b755fc27757a33257068bc647a4ed7e144f9f83f2",
+      "image_zip_crc32": 1649473435,
+      "image_expanded_bytes": 30708912
+    },
+    {
+      "episode": 1154,
+      "geometry": [
+        32.0,
+        30.0
+      ],
+      "state_action_sha256": "746eb47f2577f4cc19e9c1333b8f1c4755526da098f1cc00cae0b4c84005f0fa",
+      "image_zip_crc32": 1437923825,
+      "image_expanded_bytes": 30708917
+    },
+    {
+      "episode": 684,
+      "geometry": [
+        32.0,
+        30.0
+      ],
+      "state_action_sha256": "499b5563b845c985eb2f5a503c8ba913d38adfaae706bfc9f38d2b37b8f07355",
+      "image_zip_crc32": 2400756892,
+      "image_expanded_bytes": 30708912
+    },
+    {
+      "episode": 1119,
+      "geometry": [
+        32.0,
+        30.0
+      ],
+      "state_action_sha256": "a73dc75b966bea0d663621c920c7e1abebbba0d80bd7f45fcb7d525e4868e5cc",
+      "image_zip_crc32": 1609349935,
+      "image_expanded_bytes": 30708917
+    },
+    {
+      "episode": 1232,
+      "geometry": [
+        32.0,
+        30.0
+      ],
+      "state_action_sha256": "d5430824ee9186d2f32cb2e5dca95c8d3c1ac6857340ffee085129487adcaa93",
+      "image_zip_crc32": 1088581418,
+      "image_expanded_bytes": 30708917
+    },
+    {
+      "episode": 772,
+      "geometry": [
+        32.0,
+        30.0
+      ],
+      "state_action_sha256": "3679afec8e5e1e7522f933f81d5f4ed73ffc2bf99aa972c18cc06579013db800",
+      "image_zip_crc32": 853761869,
+      "image_expanded_bytes": 30708912
+    },
+    {
+      "episode": 858,
+      "geometry": [
+        32.0,
+        30.0
+      ],
+      "state_action_sha256": "2c45e253a63a7b712bcf791faacbc862da10f3624a76b7d97f15b16dba4d7742",
+      "image_zip_crc32": 4196575830,
+      "image_expanded_bytes": 30708912
+    }
+  ],
+  "near_duplicate_rule": {
+    "state_full_trajectory_rms_less_than": 1.0,
+    "action_full_trajectory_rms_less_than": 0.1,
+    "logic": "both conditions across any train/validation pair stops preparation; report, do not reselect"
+  },
+  "window_starts": [
+    0,
+    15,
+    30
+  ],
+  "horizon": 3,
+  "frameskip": 5,
+  "target_offsets": [
+    5,
+    10,
+    15
+  ],
+  "excluded_image": 50,
+  "support": [
+    0,
+    65
+  ],
+  "bin_boundaries": [
+    16,
+    32,
+    48
+  ]
+}

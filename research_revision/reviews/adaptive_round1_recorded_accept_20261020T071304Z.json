@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T07:13:04.079236+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r1_recorded_20261020T071141Z_16de3135",
+  "manifest_sha256": "a8f1f667d457dc4ea39c5efceb3a5de6ac02d171f7bede14944f50725ebdd286",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/adaptive_round1_training_accept_20261020T071304Z.md",
+  "review_sha256": "76e05d102e3d3d971d1d1eaaf7752eab36a396e2966731f90d212d720ee479bc",
+  "scope": "Round1 recorded fixed180-second training package only; fresh coordinator preflight/reservation required"
+}

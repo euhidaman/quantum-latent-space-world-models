@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T07:23:03.575369+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r1_recorded_retry1_20261020T072145Z_7b6117d1",
+  "manifest_sha256": "a1666e5f3567fba7899bb2e086b6a72cf7a589a5795ceb6c7c28cc79c2c4cd54",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/adaptive_round1_retry_accept_20261020T072303Z.md",
+  "review_sha256": "c822f63bd9f22cc79da984b986fa4561e1c4d33618b13b7c3820b6487a21e5ff",
+  "scope": "Exactly one180-second deterministic-environment corrected retry; fresh coordinator preflight/reservation required"
+}

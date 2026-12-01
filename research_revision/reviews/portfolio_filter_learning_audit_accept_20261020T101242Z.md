@@ -1,0 +1,11 @@
+# F2 dependent audit — ACCEPT
+
+UTC:2026-10-20T10:12:42.075206+00:00
+
+Exactrun `/home/euhid/qiwm_nibi/research_revision/runs/portfolio_filter_learning_audit_20261020T101136Z_f27b3bc1`; manifest `a08fcc016be8a18eae3120626df0a8e7f674e4ace6dc834d938618e62cb75778`; all18source hashes matched. Audit source400a58275279999f4edd9f0f6528b318da907e55b2d8d2b375f064715efb9d8b. Producerreport6b81f894d407b203f236f6925ef35edb197b1d704fa3817ec776de8271ef02fa and manifest7001bfaece22488683bf30c800bf529e26e2ea93d49fe46f2803f399cccfdc15 bound. Targetallocation/accounting hashes matched; producerrecord12fits completed,job24654197 accounted137s1H1002CPU. No trainingrerun.
+
+Reserved auditcorrections present:exact12entries/uniquekeys,28artifacts,checkpointfilename-kind-seedbinding,paired500batchstreamrecreation,initialseedstateequality,500finite records,positive timing,mean timing/initial-final memorysum checks,independent NumPymarginalKL/NLL/Brier arrays/primaryaggregates/uniform/oracle,all declared KLbins. CPUcheckpointreplay1e-9unchanged. Independentoracle reconstructs fromsameknownclassicalprocess; learnedmodelreplayshares implementation and is an integritycheck. Existingdatahash binds acceptedF1generator/splits. Bootstrap remains500whole-trajectory resamples conditional onthreefixedseedfits; no populationrununcertainty claim.
+
+ACCEPT one60s1CPU8GiB audit=.016666667CPUh,0GPU,within F2inclusive.10GPU/.25CPU andglobalbudget. Freshpreflight/fullreservation/onesubmissionrequired. Outputempty. Approximate primaryKLfromproducer shows bothclassicalcompetencegatesfail; preserve this regardless of HQMMvsClassical9contrast. Finalscientificinterpretation awaits auditedscores. No inference that this demonstrates quantumbenefit, capacityseparation or visualtransfer.
+
+Highestpriority next action is auditeddiagnosis of weakclassicallearning. A known-physics2parameterfilter would be a privileged-structure sanitycheck, not a fair replacement for the genericcontrols or isolation of their optimizerfailure. Decide one subsequent frozen experiment after audited initial-memory and learningevidence; do not chase a favorableHQMMcontrast. Nextreview promptlyonresult/failure, otherwise within30minutesactive. No reviewer jobs/modelcomputation.

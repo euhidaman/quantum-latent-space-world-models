@@ -1,0 +1,13 @@
+{
+  "arms": [
+    "classical9",
+    "gru8"
+  ],
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "updates": 2000,
+  "runner_seconds": 260
+}

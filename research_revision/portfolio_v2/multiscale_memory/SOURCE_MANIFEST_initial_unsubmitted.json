@@ -1,0 +1,14 @@
+{
+  "phase": "D2 construction and task checks; later training executable requires its own review",
+  "sha256": {
+    "build.py": "a4ca2bce745671a70d8f678694e013ca08128224ab20490f9d3568544f281837",
+    "checks.py": "da20e321674850be9353f151de112f8420d94344b5b5836fe66e077394abfc90",
+    "data.py": "5518af5761ad6c3265d3f7ead74f8773d83ad3bfabc89d1114573ccc674a4dbf",
+    "independent.py": "d2911968e461c92975e4f7afcfc545635547ea10efd6eb23f11bbc5cdd691e17",
+    "model.py": "12ee6b39e47b67ba5ca9bd5f9e8ec4475343e68481a3198afb78be85eade052d",
+    "register.py": "12b14d87e9c4af6d556d853a0282d90b0f05565d84e235ce4b96791a85f8f676",
+    "runtime.py": "d335274819d5e43e2167dbcaf614a0c5677f70951055952884a24141bbf1a1ed",
+    "PROTOCOL.md": "09ef7392d3fab74a9adf335300c1e0c49ddaed8ff95ef245751bae0ba301ec4d",
+    "AUTHORIZATION_ADDENDUM.md": "63779f1272480f8eea523893085d1a8bb37cc5a898520025fbb2333017eee620"
+  }
+}

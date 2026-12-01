@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T16:19:48.700105+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_contact_range_audit_20261020T161859Z_a851c5c1",
+  "manifest_sha256": "f7e7d4fe9e7a2ee32f55b38af101aa7c7f754ff593714b1dc9659d00a1dade4c",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2b_audit_accept_20261020T161948Z.md",
+  "review_sha256": "9844a2f4ed278c55fb0d17997256a16a8cb0d14c688d4bd81d18c3a46772d333",
+  "scope": "One J2b independent CPU audit; scientific result interpretation remains pending"
+}

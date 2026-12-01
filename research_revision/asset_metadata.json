@@ -1,0 +1,33 @@
+{
+  "date": "2026-10-19",
+  "method": "Hugging Face HfApi.repo_info(files_metadata=True) and authenticated get_hf_file_metadata HEAD; no payload GET",
+  "download_approval": "pending",
+  "assets": [
+    {
+      "request": "M1",
+      "repo_type": "model",
+      "repository": "facebook/jepa-wms",
+      "revision": "9b9c41ef249466630dbf1a20e78391865d07b3b9",
+      "file": "jepa_wm_wall.pth.tar",
+      "bytes": 211639231,
+      "sha256": "8efb0623cfba1cb3ca210de26f7579c83dd24936635f11989c515afcb23bea1e",
+      "license": "cc-by-nc-4.0",
+      "gated": false,
+      "authenticated_head_success": true
+    },
+    {
+      "request": "D1",
+      "repo_type": "dataset",
+      "repository": "facebook/jepa-wms",
+      "revision": "6116f042ae7ae4c8e3f1fd2f194f432615664182",
+      "file": "wall/wall_single.zip",
+      "bytes": 1668205895,
+      "sha256": "2b4ae4ed0ad03b337efac637f17752e7e7e27f864fec39dc25b51fef490c980d",
+      "license": "cc-by-4.0",
+      "gated": "auto",
+      "authenticated_head_success": true,
+      "expanded_bytes": null
+    }
+  ],
+  "total_payload_bytes": 1879845126
+}

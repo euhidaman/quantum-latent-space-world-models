@@ -1,0 +1,14 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-21T04:09:58.057125+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_oracle_checks_20261021T040417Z_37ae9d09/report.json",
+      "sha256": "ef5075fe4942f97d2547b509d0796206eaed2aac5ac0ae44c55f2840ab6797c2"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f4_oracle_checks_result_accept_20261021T040958Z.md",
+  "review_sha256": "4033d82a17789ed24e1bdf6a037a3a1a2bad1147387863d49dd0730655e674d1",
+  "scope": "F4 passed correctness/profile result only; not full-fit or F3 numerical acceptance",
+  "milestone": "portfolio_fourier_oracle_v2"
+}

@@ -1,0 +1,38 @@
+{
+  "version": "maintrack-diagnostic-v1",
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "absolute",
+    "residual",
+    "residual_blind"
+  ],
+  "hidden": 32,
+  "learning_rate": 0.001,
+  "gradient_clip_norm": 1.0,
+  "h0_steps": 2000,
+  "tiny_steps": 1000,
+  "development_steps": 500,
+  "tiny_episode": 0,
+  "tiny_starts": [
+    0,
+    15,
+    30
+  ],
+  "batch_size": 3,
+  "horizon": 3,
+  "target_offsets": [
+    5,
+    10,
+    15
+  ],
+  "stream_seed_offset": 20000,
+  "h0_relative_mse_threshold": 0.01,
+  "tiny_persistence_ratio_threshold": 0.1,
+  "development_feature_ratio_threshold": 0.9,
+  "development_proprio_ratio_threshold": 1.0,
+  "checkpoint_selection": "fixed final only; no score-based stop, selection, retry or tuning",
+  "max_jobs": "one CPU correctness, one GPU diagnostic; any correctness retry requires diagnosis and reviewer acceptance within same cap"
+}

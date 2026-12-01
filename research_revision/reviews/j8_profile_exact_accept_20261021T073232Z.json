@@ -1,0 +1,58 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-21T07:32:32.233642+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_representative_profile_20261021T073120Z_66b60849",
+  "manifest_sha256": "f3745ff664ca0c3877d313bed7e08367cead1e3938f306c1f6d83af6487a4d17",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/j8_profile_exact_accept_20261021T073232Z.md",
+  "review_sha256": "9ba5a220dccf17e8031fe08d7d4edd0d539ea92bb868eb8a7331239df3347c25",
+  "milestone": "portfolio_representative_diagnostic_v2",
+  "task": "profile",
+  "protocol_sha256": "dca35d95130ee4dc11dc13913075abd30bf3781c8d54902ca993286041a67621",
+  "authorization_sha256": "f30d81fb6b71e1218ca2c69a3dd1485fc8d79f87907ce929e0667722ef74e8d5",
+  "request": {
+    "account": "rrg-lajoiepy_cpu",
+    "partition": "cpubase_bycore_b1",
+    "cpus": 1,
+    "gpus": 0,
+    "wall_seconds": 60,
+    "memory_gib": 4
+  },
+  "scope": "Exact one-shot J8 CPU correctness/profile only; fresh preflight and reservation required; no dependent execution or scientific result acceptance",
+  "source_sha256": {
+    "PROTOCOL.md": "dca35d95130ee4dc11dc13913075abd30bf3781c8d54902ca993286041a67621",
+    "RESEARCH_LOG.md": "c48507860efab6e9bcdd6629aa652df56b76302aa1756e901bcaef91d4b9477b",
+    "adaptive_coordinator.py": "90647dae34ce23bcaafbb6b089d04b1cf63a7e5c6f9b3fae4676fe6c9406cc70",
+    "adaptive_round_contract.py": "f9df353c045ce61e121db82836f0379cb598ae1f9df40d64e7535e859e9f7bad",
+    "approved_routing.py": "99a321a67ae7445b08e6f515058da40eb3107ec2807950b53bea4e278d8a0833",
+    "audit.py": "e0e08cd3e69ba418d240c21d6a5e9cf4e16d218c8eddb6e8ca0deb2247da2f02",
+    "audit_ops.py": "b3af8be5b5a85353f2a0953de13558f0976815b3b6260abec5ff4bac3df67df4",
+    "auditor.py": "23fbb55f1e15da3b1fbce8647fe400f1a5ba333945328c1235c24b8abfd3517f",
+    "budget_scopes.py": "0f6bb9be33fc874792af77033d8786e00ba102042512cf12244f107c8cb9ecfb",
+    "build.py": "45ae0a69a6a5996d3c127769aab8b251894f6cd1021208f1c1825f8986d5c793",
+    "diagnostics.py": "84ccb700d28c73f9b686e7436c63627ccc554b48dc3a2a80c3eff8ac0ded7ff7",
+    "evaluate.py": "d3f543084da750c5b6705701cc72f8c7f132ab15d5f27c38b39c18dcff61b2cb",
+    "installed_client_evidence.json": "eb148cee0252ec45b383c6ae504327c3a78051c955599a29db862be9843d3523",
+    "job.sh": "977ab09632a74139cdf2974a2becfcd6ae0fd30b92c323b149737e0bc8e9cd53",
+    "kernel.py": "86582a242212bcd2a9be92666358063af8ff7396e13fa19301fa1ad4765754e9",
+    "portfolio_contract.py": "90e10fcdea9ef68d01a6e399e150d0d0647653d654fec8fcf7dec4794fd308f3",
+    "process.py": "36bd8f8f2ec714719896368fc6c5362cc41eb47f07280253a81a244dcf31e3de",
+    "producer.py": "a5b197c8b6559be53336a9ecebab83170c7e37229d44b00ab03d37318242fdda",
+    "profile.py": "e45c8b98044a1e5f7a0daca3b5ff9563a425ba82c63c3716f019b892b66c782e",
+    "register.py": "704259c8bc1466c8f408516d1589a726ce87d63d6fc1f2de6b038795a9ffb19d",
+    "replay.py": "56a1565bea9aea398f49fb8f0a9b7b756afaca9bcdadcacb455432d4aaef4500",
+    "runtime.py": "d20503a59960454abffd2a2fb3ab2e2a7e1012377ff166481732a6f665e7d7e8",
+    "scheduler_preflight.py": "1399078929cc583845929eddbc90b51d36f3fb152e1ea56f7edcd76bcabf7446",
+    "source_io.py": "088fb34350f11c732221e5582f464b4f9edf3286fa11e6a005758c5edbc52d40",
+    "verify_allocation.py": "7cdde7707386581cacfd687c1e4cb2d2989564e3aad4ff4f5170b608cf1d3f49"
+  },
+  "prerequisite_reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_recurrent_compression_evaluate_20261021T064541Z_b9be63c0/report.json",
+      "sha256": "5bedbdffdb791191674a02718a386f38e10a320c6cbae508bf0d2a209a403bbc"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_recurrent_compression_audit_20261021T065814Z_f00013b6/report.json",
+      "sha256": "8cd76f07275efde136b7e2c3452ca8eca0655e5faa7b8a2eaa1b28029e2b8923"
+    }
+  ]
+}

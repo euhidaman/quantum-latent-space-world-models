@@ -1,0 +1,13 @@
+{
+  "utc": "2026-10-20T06:17:15.709212+00:00",
+  "verdict": "ACCEPT",
+  "scope": "prospective research foundation only",
+  "files": {
+    "RESEARCH_THESIS.md": "af08a7004bdbf62c38f83aa1eebb8467d7b584fe9c10c24b437870aa2f1c4e21",
+    "LITERATURE_MATRIX.md": "faba0f31df47852f40bf4e39d21ee9b01cab63a040ed848058fe8323f62c8fa1",
+    "EXPERIMENT_PLAN.md": "d3dab4ea9c1c9b377b935d54f30465f3a60b4ea1935114d1ae6c989624aaaf24",
+    "CLAIM_EVIDENCE.md": "bc8ca3d4ca182d19d93115f04456be920e883ce052cc9044f8e0715154052cf1",
+    "literature/sources_20261020/retrieval_manifest.json": "7886f5eae3d648828b518a09819a6d52ff299476ff6961500dbce78dbe339cba"
+  },
+  "review_sha256": "6aefbded1a520408d0e5617cb51cd342c5491e3f8007d43e378779673f767293"
+}

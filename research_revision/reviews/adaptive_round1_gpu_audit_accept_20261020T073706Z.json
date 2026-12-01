@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T07:37:06.024417+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r1_audit_gpu_20261020T073621Z_d1269979",
+  "manifest_sha256": "ebcc520a32fd903bc2e91df7774cc1ba5bc255b6ac1062bd8e0bbec66bbd13f5",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/adaptive_round1_gpu_audit_accept_20261020T073706Z.md",
+  "review_sha256": "66870a974c06255f42aeff16c421f82865f86c694cfc1e0675a42e2dcf9b0efa",
+  "scope": "One120-second GPU saved-output diagnostic audit; original CPU parity failure remains explicit; fresh preflight/reservation required"
+}

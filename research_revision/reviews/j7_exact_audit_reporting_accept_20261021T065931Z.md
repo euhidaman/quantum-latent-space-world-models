@@ -1,0 +1,19 @@
+# ACCEPT — reporting-only material delta and exact independent audit
+
+UTC 20261021T065931Z. Exact run `/home/euhid/qiwm_nibi/research_revision/runs/portfolio_recurrent_compression_audit_20261021T065814Z_f00013b6`; manifest `29e23acbce2f1a9bab5a233c4d785c7518cdde178a7150d5f27874cef528c183`. Accept this immutable audit for one parent submission after bookkeeping reconciliation and mandatory fresh preflight/reservation. No final scientific result acceptance follows yet.
+
+All36 snapshot files, references, original evaluator/profile/J3 target manifests/reports/allocation/accounting and four prerequisite reports hash correctly. Owned resolved output directory is empty. Current stage is frozen under protocol `20d6a01028f9ee3b78725d197169162299850b534b57de656e08564f8bdb3fea` and standing authorization `f30d81fb6b71e1218ca2c69a3dd1485fc8d79f87907ce929e0667722ef74e8d5`. Audit task is unused; no active/reserved jobs. Existing evaluator readiness is bound.
+
+Compared with frozen evaluator sources, only audit.py and build.py changed. All independent numerical replay/schema/subspace/mixture functions remain byte-identical. Primary aggregates function AST is exactly identical. Added reporting executes after each case's independent audit, retains full operation contexts/input/post identities and labeled readouts, separates history/forecast and action/sensor timing distributions, and reports available/missing/event counts plus failures. Numeric state payload and history/operation weighting are documented. Full report writing is guarded under64MiB, finite JSON and unchanged runtime protection. No new inference, NPZ pass, selection criterion or optimizer is introduced. Descriptive timing is observed instrumented work, not validated optimized runtime or independent statistical replication.
+
+Audit source `85f962fdac8ea97876591d37882cac26b37aba81899bab7bd4417b9d4866724a` is explicitly allowed only for the audit task through the exact reporting hash in resource_plan.json `b2cf7551099a3ee027c7ba803ae495032fe6d2c51094e16e0a78bf24290392e2`. The evaluator package/resource plan remains immutable. Builder retains full protected cost/closure checks and original false profile admission. Request2640s1CPU4GiB0GPU, runner2610s, RLIMIT_AS3GiB. Remaining stage1.213611111CPUh covers.733333333CPUh request; global9.751111111CPUh preserves closure. No additional retry or experiment is accepted.
+
+## Required bookkeeping before submission
+
+At inspection, the live stage resource_plan_sha256 still referred to evaluator-era cb272330b32c926a0802da8a2eae53af187eb53ff615b5f9b5949ca22a903896, while its current reporting plan and this audit bind b2cf7551099a3ee027c7ba803ae495032fe6d2c51094e16e0a78bf24290392e2. Parent must archive/reconcile that current binding under the existing lock, preserving the evaluator's historical plan. This is a metadata correction, not a requested source/package change. Fresh eligibility/test-only estimate/reservation and exact review sidecar remain mandatory.
+
+## Provisional decision guidance
+
+If replay confirms the producer, the strongest immediate inference is that this fixed canonical positive-recurrence recipe loses the declared primary comparison to the positive mixture control at the stated payload budgets. There is no gradient training here, so inadequate gradient optimization is not an explanation of this run. Representation, truncation objective, local conditioning and task-specific control suitability remain distinct explanations. Canonical on-site auxiliary coordinate rotations cannot supply the previously proposed exact-spectrum rescue. Assess validated history/forecast errors and retained-state cost before selecting any follow-up; no family-level rejection, uniquely quantum conclusion or automatic new experiment is warranted. The next action is this independent audit.
+
+No job or numerical workload was run by reviewer; writes restricted to this review and sidecar.

@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T17:14:23.756231+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_predictive_refinement_diagnose_20261020T171343Z_62622a17",
+  "manifest_sha256": "7c8a942b609334e8995ed709deae46ac86dd144d0b02fae1cd56057f8a33ff19",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2d_diagnostic_package_accept_20261020T171423Z.md",
+  "review_sha256": "842df503883f1e31831098ce5a03c7b75dc7cc4fd5db5bd0aab63ac04bcd0c05",
+  "scope": "Single n4 correctness-failure diagnostic only; no producer/profile admission."
+}

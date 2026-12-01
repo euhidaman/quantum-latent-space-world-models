@@ -1,0 +1,17 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T18:04:49.409087+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_predictive_refinement_audit_diagnose_20261020T174355Z_b1b53b82/report.json",
+      "sha256": "2e5dd28c655530a2efedcc8aa47e37ccfc38eb6c162e0c325d7f9fa188bc7dd5"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_predictive_refinement_audit_isolate_20261020T175650Z_28addbe4/report.json",
+      "sha256": "9c8504279e625ebfcbf607a5a93a2b6f656c9b296c242bda75898008b20a6990"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2d_final_failed_disposition_accept_20261020T180449Z.md",
+  "review_sha256": "f2c19d6dcbf1d6ce189a8b2e612ccd2e96c7112c1db79dd8b5dd872c91d662ea",
+  "scope": "Accept final FAILED-validation disposition and diagnostic evidence only. J2d producer is NOT scientifically validated; close fixed recipe, separate V2 gates required."
+}

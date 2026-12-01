@@ -1,0 +1,10 @@
+{
+  "checked_utc": "2026-10-21T07:22:49.154749+00:00",
+  "source": "diskusage_report",
+  "home_used_mib": 8801,
+  "home_limit_gib": 50,
+  "scratch_used_gib": 13,
+  "scratch_limit_gib": 1024,
+  "planned_per_run_output_cap_mib": 128,
+  "scope": "Own home/scratch quotas only; no shared-storage writes"
+}

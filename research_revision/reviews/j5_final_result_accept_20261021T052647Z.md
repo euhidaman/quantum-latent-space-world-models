@@ -1,0 +1,13 @@
+# ACCEPT — J5 exact finite tensor-interface validation
+
+UTC: 2026-10-21T05:26:47.973493+00:00
+
+Producer report `04b51d97aee2acef4bb7d95c5abe7ddb55a496b2c2119a16c5008bc2d8dd227b` and independent audit report `c408af31c750799816c90b215258c08a95439c60236639ab4d58d67aedb5d363`. Rehashed all20 sources in each snapshot plus5 producer/2 audit reported outputs. Manifest/allocation/job bindings and terminal receipts identify own jobs24725744/24725952 on approved Lajoie CPU base, oneCPU4GiB/noGPU, COMPLETED0:0. Charges9+6=15CPU seconds=0.004166667CPUh; zero reservations. Global remaining3.568888889GPUh/9.845555556CPUh.
+
+Independent audit completes all72 saved states across12 declared fixtures, exact schemas/rank/auxiliary growth, full n2/n3 diagonals, n4 two declared cell-count marginals, all28 compact n2 sensor-law outputs, dense full sensor-law completeness, action/missing/zero/impossible and gauge/sign invariants. Its maximum replay error1.44329e-15 is below the frozen1e-10 tolerance. Logs reach state71 and posthash. Reviewer inspected code, reports, receipts and artifact hashes without rerunning numerical workloads.
+
+The supported conclusion is an implemented, finite tensor-native exact action/count interface for the specified classical process. The purified and nonnegative probability TT agree as they must. n4 is not fully certified by its two marginal readouts; no long-horizon, truncation, fitting, learned dynamics, image inference, planning or superiority claim is established. The control and process are classical; using known purification machinery remains a valid adaptation with utility still to be demonstrated.
+
+Maximum purified state684288bytes/core31104entries, instrumented array248832bytes. Producer3.34076s/RSS53760KiB; audit1.76876s/RSS56832KiB. The selected component totals0.36393s purified versus0.028389s classical expose overhead in this implementation, not a matched whole-program speed benchmark. Those timers exclude disclosed diagnostic/setup/serialization work; allocation is the cost charged. Logical storage alone is not deployment memory, and auxiliary growth is construction-specific rather than an intrinsic lower bound.
+
+Close J5 as the successfully audited finite engineering milestone. One next useful question is the proposed exact per-physical-label auxiliary reduction: can it preserve the classical observable law on these same fixed owned-state paths while removing avoidable local noise-label storage, after counting SVD and temporary costs? Its separate mathematical review follows; no lossy compression, learner or new executable is authorized by this result verdict. No active job remains to monitor; review resumes on a new concrete package/result or correction.

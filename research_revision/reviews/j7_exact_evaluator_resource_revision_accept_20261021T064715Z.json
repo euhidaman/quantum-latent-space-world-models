@@ -1,0 +1,21 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "20261021T064715Z",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_recurrent_compression_evaluate_20261021T064541Z_b9be63c0",
+  "manifest_sha256": "dab0960ee99e13bfd11f8b2feebfb412e2372ba8f7e932887a6e46450726dde1",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/j7_exact_evaluator_resource_revision_accept_20261021T064715Z.md",
+  "review_sha256": "a2ee11741e854c42a05acfc51eb29e214861b84d3a4f97b466378dc7454cac58",
+  "milestone": "portfolio_recurrent_compression_v2",
+  "task": "evaluate",
+  "protocol_sha256": "20d6a01028f9ee3b78725d197169162299850b534b57de656e08564f8bdb3fea",
+  "authorization_sha256": "f30d81fb6b71e1218ca2c69a3dd1485fc8d79f87907ce929e0667722ef74e8d5",
+  "request": {
+    "account": "rrg-lajoiepy_cpu",
+    "partition": "cpubase_bycore_b1",
+    "cpus": 1,
+    "gpus": 0,
+    "wall_seconds": 1860,
+    "memory_gib": 4
+  },
+  "scope": "Exact J7 evaluator only under explicit resource revision; original profile admission remains false; future audit separately reviewed."
+}

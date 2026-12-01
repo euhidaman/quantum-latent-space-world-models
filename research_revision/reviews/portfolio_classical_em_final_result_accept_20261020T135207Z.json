@@ -1,0 +1,17 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T13:52:07.621781+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_classical_em_produce_20261020T133923Z_0f0e9613/report.json",
+      "sha256": "c250056745eff61d89a81e728350e31d17914256a6e37c355f40317f946dd12a"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_classical_em_audit_20261020T134756Z_daa55405/report.json",
+      "sha256": "c8cce8eaba54da113828c822cfb4fef17bfe088c528971ac84613d7a09e7401f"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_classical_em_final_result_accept_20261020T135207Z.md",
+  "review_sha256": "402a6af22056d372eecdcbdaa62d761200dc839f664e1592b4f86cc5be4b2db5",
+  "scope": "F8 completed classical competence and paired improvement evidence; one next-test recommendation only, no execution authorization"
+}

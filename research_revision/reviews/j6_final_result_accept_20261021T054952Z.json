@@ -1,0 +1,18 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-21T05:49:52.381544+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_kraus_reduction_evaluate_20261021T053924Z_e0811635/report.json",
+      "sha256": "6b0151d3bd845e63b743dbb466baefbb18e377d57e446a4f45d9d3122861b20b"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_kraus_reduction_audit_20261021T054548Z_fd191d56/report.json",
+      "sha256": "325f6814beb87d2ad231bf62b414cbce654589ca8e6df8ecb147f17a9b4b4177"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/j6_final_result_accept_20261021T054952Z.md",
+  "review_sha256": "387c588046b5a84a4a4daaa375544f516ae95fae549aa61113b128dfec7e602f",
+  "milestone": "portfolio_kraus_reduction_v2",
+  "scope": "Final bounded exact diagonal-observable reduction evidence; no learned, quantum or classical-efficiency advantage"
+}

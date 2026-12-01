@@ -1,0 +1,19 @@
+{
+  "utc": "2026-10-20T05:57:06.932768+00:00",
+  "sha256": {
+    "/home/euhid/qiwm_nibi/AGENTS.md": "129c057e23c897a629454d4d33f0f2ab36346249e1fb6d27f42900d6094afb42",
+    "/home/euhid/qiwm_nibi/research_revision/ACTIVE_CONSTRAINTS.md": "c04c362be4a0edb311196591f2c46aa35f2f40a84df050ebcbd4f34c93126a8b",
+    "/home/euhid/qiwm_nibi/research_revision/archive/maintrack_diagnostic_authorization_20261020T055411Z/authorization.txt": "ca2a021a4f397ac1ef539253b1e00dddf173efa0c0d98d2678c68af41935a3b9",
+    "/home/euhid/qiwm_nibi/specs/05_mathematical_formulation.md": "fe5c80b78ff00986a53acabc8f86058976a6a464f4678399a4909d2541c0cbe0",
+    "/home/euhid/qiwm_nibi/SPECIFICATION.md": "0c1c3d0782409b6f03e56b3a13902d4044f5be8f3746cd42122381c407f65e2f",
+    "/home/euhid/qiwm_nibi/research_revision/MATHEMATICAL_SPEC.md": "550aa81dd87d287719684b0d24b4742890ece389e4c601c7e7f3cd733cd79abb",
+    "/home/euhid/qiwm_nibi/research_revision/LATENT_CORE_REPLACEMENT.md": "5e510cdc261d2f3aa9d67876dc767c20002c88abda84e72d7b16f3734be8776b",
+    "/home/euhid/qiwm_nibi/research_revision/CORE_TRAIN_REPORT.md": "2300cfdadc120852fc648b82305ae6c1d12b6039d09e585fc378e39c58e4a137",
+    "/home/euhid/qiwm_nibi/research_revision/CORE_BLIND_REPORT.md": "ccfa2dcb831754552c7bcc21069dc165bf8b4d38bee7ee0084ed32dda22c0f94",
+    "/home/euhid/qiwm_nibi/research_revision/core_profile_v1/latent_core.py": "2bab171ea597a6e08bdb80413e9b0ad5391cae22b878c9cdc2d3791dc97b81a2",
+    "/home/euhid/qiwm_nibi/research_revision/pilot_budget.json": "84ac416a637c98d8df9d0ab858be42d650e42a824a39428820e83aa03b9d2aba",
+    "/home/euhid/qiwm_nibi/research_revision/literature/source_notes.md": "3c474387e7abcd14cc34cef539450d5165f99fdd52e9b394724f7d8eee3dae1f",
+    "/home/euhid/qiwm_nibi/research_revision/runs/core_train_20261020T040604Z_0ec03226/report.json": "a688de62fee6c6dede4d2e65b736da1b872a8549b67bae81a8dcca074980e235",
+    "/home/euhid/qiwm_nibi/research_revision/runs/core_blind_20261020T042354Z_b498632c/report.json": "dd24358c67d2cf69dfed939a00894681822f8b9cc23bebd090b27e6c473237b2"
+  }
+}

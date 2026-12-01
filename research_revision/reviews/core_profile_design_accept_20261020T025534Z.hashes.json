@@ -1,0 +1,15 @@
+{
+  "utc": "2026-10-20T02:55:34.578446+00:00",
+  "verdict": "ACCEPT_DESIGN_ONLY",
+  "files": {
+    "core_profile_v1/PROTOCOL.md": "1c87881ef52150155b2b2d740e5eca184cfcb92b96359505c25bb70ed4ecea9e",
+    "core_profile_v1/config.json": "af9d6a007146f4c90f617e0a0c43bbd91c23f167d5cb73e49a60baf38eaae2d4",
+    "core_profile_v1/design_manifest.json": "ba40e5fa9f1145faa8fcf580470ade7bb7ea6b35c60cbeec92dff40669219f4b",
+    "archive/core_profile_authorization_20261020T024954Z/authorization.txt": "b6205154bb54c1683fb786d2793fe1542d2181070ff25314772e295882de5c7f",
+    "pilot_budget.json": "039d19e0b40df821b413c1baf5684de3d4faf8f00028c5e368108a25a3fd0218"
+  },
+  "independent_checks": {
+    "distinct_classical_edges": 256,
+    "real_parameters_per_arm": 72482
+  }
+}

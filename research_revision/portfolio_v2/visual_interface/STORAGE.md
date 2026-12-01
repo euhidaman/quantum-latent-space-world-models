@@ -1,0 +1,1 @@
+Quota checked 20261020T180453Z: personalhome8786MiB/50GiB,125K/500Kfiles; personalscratch8855MiB/1024GiB,934/1000Kfiles. PlannedlargestV2archive<400MiB, in authorizedscratchuniqueoutput. No cleanup or sharedfilesystemwrites. Existingapprovedencoder reused; no model/data downloads.

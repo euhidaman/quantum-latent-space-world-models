@@ -1,0 +1,19 @@
+# F3 draft: ordinary parity versus hidden-velocity learning
+
+Not frozen or executable accepted; depends on audited F2. F2 classical competence failed and any apparent HQMM lead remains confounded. This diagnostic uses the same generated development data openly as development; it is not a fresh confirmatory evaluation.
+
+## Question and competing explanations
+
+Does the HQMM/GRU performance mainly reflect a simple action-controlled parity invariant, while generic models fail to learn hidden velocity? Or do their predictions contain substantial information beyond a parity-only filter? A second sanity check asks whether a correctly specified classical dynamics family can learn its two unknown probabilities from the same observable training supervision. It has privileged structural knowledge and cannot replace a fair learned-model control.
+
+Derived: phase parity toggles exactly when action index=1, because velocity is always ±1. A two-state parity filter can propagate this invariant through missing observations. Emission over4symbols is uniform among the two matching-parity positions before .05 uniform sensor corruption. Initial parity uniform; update only with available outcomes. This is a valid classical predictor with known structural parameters, not fitted quantum data. Compare its saved probabilities with every F2 checkpoint prediction using the original primary oracle-KL and per-horizon total variation.
+
+Prospective descriptive screen for 'parity-only accounts for this level of prediction': for each HQMM seed, absolute primary-KL difference≤.02nat AND mean TV≤.10 versus parity-only predictor. Report both continuously even if the conjunction fails. These thresholds are a new explanation screen, not altered F2 competence criteria. Similar scores alone do not establish the same internal mechanism. Bootstrap paired trajectory differences500times seed41002, conditional on fitted models; preserve all128episodes/3seeds and bins.
+
+Fit a correctly specified8state phase×velocity classical filter with unknown flip probability f and observation corruption q, initializedf=.30,q=.20 via logits. Exact known transition topology; learned only from train256 actions/outcomes/availability, never hiddenstates/oracle probabilities. Same masked-history predictive NLL asF2, fullbatch, Adam lr.05,200fixedupdates, no development selection, no retries/sweep automatic. This is deterministic optimization, so onefit with seed17 recorded; it is not a3seed genericmodel comparison. Save all200losses/gradients, finalparameters/checkpoint/predictions, initial/final scores and resourcecost. Prospective sanity gate developmentprimaryKL≤.02nat; failure blocks extrapolation, does not weakenF2 thresholds. Any success establishes learnability with privileged correct dynamics, not a generally useful learned architecture.
+
+All input/data/F2prediction hashes bound; no new assets or protected data. NumPy independently implements parity transitions/emissions and8state learned-parameter filter for replay; compare at1e-9. Audit recomputes every score and explanation flag, counts artifacts/seeds/steps, verifies finalweights and terminal allocation. No futureoutcome enters prediction in gaps.
+
+Planned producer1CPU/8GiB/180s, audit1CPU/8GiB/60s=.066666667CPUh,0GPU; inclusivecap.15CPUh includingfailures/retries. F1CPUoracle/replay1.23runnerseconds and tiny8state2parameter200stepoptimization motivatebounded180s; runnerstop140s. Fullresources reserved throughsamecoordinator. Exactreview required before submission.
+
+Next decision: if a simpleparityfilter explains most performance, prioritize learning the remainingvelocity structure with a strongclassicalcontrolledbaseline and retentioncontrol before anyquantumclaim. If not, inspect the fixedscore/TV bins to identify the actual missing dependency. Do not expand to arbitraryfavorable tasks or call a knownphysicsfit a SOTAresult.

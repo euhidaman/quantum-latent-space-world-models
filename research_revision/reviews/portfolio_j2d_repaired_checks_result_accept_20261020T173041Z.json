@@ -1,0 +1,13 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T17:30:41.613422+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_predictive_refinement_checks_repaired_20261020T172321Z_02c8e124/report.json",
+      "sha256": "26a6a57a49195668776e98f27d507991c1a03580873da3c01eab254773acde4c"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2d_repaired_checks_result_accept_20261020T173041Z.md",
+  "review_sha256": "5153bf79aa0ba4870603b6607ba6088dda16c073416f445aec26205bd4ce83f2",
+  "scope": "Revision2 correctness/profile result accepted; historical failure preserved; exact producer review still required."
+}

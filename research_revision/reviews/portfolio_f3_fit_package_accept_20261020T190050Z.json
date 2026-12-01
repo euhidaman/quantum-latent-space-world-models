@@ -1,0 +1,21 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T19:00:50.287831+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_amortization_fit_20261020T185939Z_acadf798",
+  "manifest_sha256": "0ca532b0ba508cac2c55ce66dff0983340c6ef726d77ae7b83b362baecd31432",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f3_fit_package_accept_20261020T190050Z.md",
+  "review_sha256": "63fa13a287b3d31ed3cf5e2bb59d23a4cac3347918f68cbf125b199f6a24ca67",
+  "scope": "Exact frozen F3 nine-fit package only, dependent on accepted checks and fresh coordinator preflight",
+  "milestone": "portfolio_fourier_amortization_v2",
+  "task": "fit",
+  "protocol_sha256": "b247a8c367e7d9ec69df3927ce7f945ef98ac447b6b0840e4282793beeb32ae5",
+  "authorization_sha256": "f30d81fb6b71e1218ca2c69a3dd1485fc8d79f87907ce929e0667722ef74e8d5",
+  "request": {
+    "account": "rrg-lajoiepy_gpu",
+    "partition": "gpubase_bygpu_b1",
+    "cpus": 2,
+    "gpus": 1,
+    "wall_seconds": 240,
+    "memory_gib": 16
+  }
+}

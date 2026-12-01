@@ -1,0 +1,11 @@
+# F1 producer evidence and dependent audit — REVISE audit
+
+UTC:2026-10-20T10:00:15.317561+00:00
+
+Audit run `/home/euhid/qiwm_nibi/research_revision/runs/portfolio_filter_audit_20261020T095916Z_8444ac21`, manifest `802bbaffabf9cb98dcbdc92d42ad05840f9f4596bcf42d8020b4f78aec43420f`, all15source hashes matched. Audit source bbb046b23b4b9acd705603464f86586ab81e304c46d3068febde32af3b171981 is the original draft, so reserved correctness checks from profile acceptance remain absent. No sidecar issued.
+
+Before submission enforce exact four unique arms and all expected artifacts (data.pt,eight initial/final tensor files,dependencies); fixed split seeds/shapes/mask and action/outcome ranges with deterministic generator replay;25finite losses and positive finite gradient norms,20positive timings each; initial replay score versus recorded firstloss; saved outcome equality. Verify source/accounting bindings and preserve1e-9CPU/GPU tolerance. Current iteration over arbitrary report arms could omit an arm and still pass; oracle checks alone do not prove seed/split identity. Update rationale for the60sCPU audit, not180sGPU profile. These are saved-output integrity checks, not changed scientific metrics.
+
+Profile report0abd93f5734e034acab7ff0bf7bc671be0f23d3f71b3c5b7fa9a87f24fc328c5 inspected: allfourarms25updates,20timings; completeness4.44e-16,trace1.33e-15,realifiedlikelihood5.55e-17,finite-difference error1.64e-11; quotient/causality passed. Recorded job24653688COMPLETED/0:0,27s1H1002CPU8GiB=.0075GPUh/.015CPUh. No rerun needed; final acceptance awaits audit.
+
+F2 draft is a sensible prospective conditional-prediction feasibility comparison: oracleKL, fixed final checkpoints, paired batchstreams/seeds and classical competence gate; bootstrap trajectory intervals conditional on fixed trained seeds do not estimate population training-run uncertainty. HQMM-vsClassical9 screening must retain GRU8 results and actual storage/timing, not count densityDOF as memory bytes.500updates×3seeds×sum measuredarmstep≈112.36s is a point projection, with setup/evaluation/audit overhead and failures separately reserved. No claim of comparative performance follows profile losses. Exact learning package remains separately reviewed after accepted F1 audit.

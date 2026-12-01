@@ -1,0 +1,14 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-21T13:47:54.003232+00:00",
+  "milestone": "portfolio_local_dynamics_v2",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_local_dynamics_profile_cpu_20261021T134424Z_9bea8758/report.json",
+      "sha256": "483c9748606aca7490aab120b5c06e7bee4a752718743df833057a203d8fe315"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/d1_cpu_profile_result_accept_20261021T134754Z.md",
+  "review_sha256": "9b22aa18968cb59cd20e9d966c1c1a995b0f44e610c391a5417ce3ab3d4c6659",
+  "scope": "Passed CPU workload profile and resource admission prerequisite only; no scientific performance acceptance."
+}

@@ -1,0 +1,11 @@
+{
+  "ast_parse": true,
+  "source_hashes": {
+    "audit_em.py": "b973b27b54da4545d1d980aebd7831a9f27b3f6bf7f4fc4524c7b69b639b8776",
+    "build.py": "7ccc0576b1b2106e68b7ccb8ef89ab2da591cfc50e7a149352e643845bb439ea",
+    "checks.py": "39869173ea946b0fb3f7c083defeeeb191c3a43eb1e8d1a69121312946fa1963",
+    "em.py": "fe1f85547d169c25c3d9cdc547a2038eda6da4c3affdd7475acb16643b66e3d1",
+    "produce.py": "a32bb4990a930dca6f1e75e4408fe748da69082940fcfe579b891ca63787b323"
+  },
+  "no_numerical_execution": true
+}

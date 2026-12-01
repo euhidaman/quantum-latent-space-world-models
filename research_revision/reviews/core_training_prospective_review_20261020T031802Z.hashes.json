@@ -1,0 +1,10 @@
+{
+  "utc": "2026-10-20T03:18:02.289144+00:00",
+  "verdict": "REVISE_PROSPECTIVE_ONLY",
+  "files": {
+    "core_profile_v1/TRAINING_COMPARISON_PROPOSAL.md": "c3e4bcd8ec03a601b0da1e846e78610edb03bce7ba10a52e4dcf89acf75dde76",
+    "core_profile_v1/IMPLEMENTATION_NOTES.md": "9c3700c0a74bc24ab2da4332c967d8be07a8c6edb51f179ab4834cff03bd39ab",
+    "literature/source_notes.md": "79788d227d6cece72a8e2207da6e45b179badeed6579de873a275469a0c45ae5",
+    "literature/claim_ledger.md": "f17ec7d48e2445da2da49c2465aa07d9887acd23df5d1cea8d088ddaad4ced4d"
+  }
+}

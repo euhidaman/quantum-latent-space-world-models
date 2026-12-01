@@ -1,0 +1,14 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-21T05:45:18.349617+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_kraus_reduction_evaluate_20261021T053924Z_e0811635/report.json",
+      "sha256": "6b0151d3bd845e63b743dbb466baefbb18e377d57e446a4f45d9d3122861b20b"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/j6_evaluator_audit_readiness_20261021T054518Z.md",
+  "review_sha256": "1d089ee22bac5139bc343d51611234e9f133a4c6e49f209410dbb772c7fac064",
+  "scope": "Producer readiness prerequisite for separately gated independent J6 audit; not final scientific acceptance",
+  "milestone": "portfolio_kraus_reduction_v2"
+}

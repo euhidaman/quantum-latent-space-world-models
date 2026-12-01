@@ -1,0 +1,17 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T10:04:55.955301+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_filter_profile_20261020T095218Z_e5d57706/report.json",
+      "sha256": "0abd93f5734e034acab7ff0bf7bc671be0f23d3f71b3c5b7fa9a87f24fc328c5"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_filter_audit_20261020T100110Z_d4c7314b/report.json",
+      "sha256": "c7005c7054733ce66ae46f89670839af8c8bf9461c45a32057cf59db6a22ae17"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_filter_profile_result_accept_20261020T100455Z.md",
+  "review_sha256": "3596d2f1a07daf20ffe4e96866a3eb09378327a3954af9fe334bb88b2a94f5e2",
+  "scope": "F1 correctness/profile and independent output audit; no learned-competence or quantum-benefit claim."
+}

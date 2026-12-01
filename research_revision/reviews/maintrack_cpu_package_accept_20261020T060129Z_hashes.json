@@ -1,0 +1,25 @@
+{
+  "utc": "2026-10-20T06:01:29.657818+00:00",
+  "run": "/home/euhid/qiwm_nibi/research_revision/runs/maintrack_cpu_20261020T055940Z_1f16300c",
+  "sha256": {
+    "manifest.json": "9c766c81939b45c8af1b83a6da6968d38e450f3519f84864e07386602840d6e4",
+    "PROTOCOL.md": "1f939ab35812b8e7aaad6e3da45ecdde67129feab5cc47ef2ad264a71cbad4a1",
+    "approved_routing.py": "99a321a67ae7445b08e6f515058da40eb3107ec2807950b53bea4e278d8a0833",
+    "budget_scopes.py": "0f6bb9be33fc874792af77033d8786e00ba102042512cf12244f107c8cb9ecfb",
+    "build_package.py": "d8f976f794e13fa1420b2669c6cbe29219f0c4b01b18626afad1f75728861246",
+    "check_core.py": "8285b989bd6740a339cc79b97e2f5590462c318fbd3394d6e40abc39a9b3a6dd",
+    "config.json": "d69124c5c6efdb913d8aaca798e8b27dc2f7ffc77bc4f461f7fb2d457f177dc8",
+    "data_manifest.json": "2da95b2cb55035bb48ab08016098ed54144f4bdea4030c40f927161f16a63d0f",
+    "diagnose.py": "50ff2db6c696d1d4659ab125e47bffc2b35a6d8cd40ea7ca24bc8a21147759e7",
+    "encoder_cache_report.json": "9ea6630ea35a212baf854e2b262aa95e28b00d2616853751d8952a09edbd157e",
+    "installed_client_evidence.json": "eb148cee0252ec45b383c6ae504327c3a78051c955599a29db862be9843d3523",
+    "interface_checks.py": "06082755278ee24a99c1101c79ca42c9fd15cdc392484ce8dc946d0117630a08",
+    "job.sh": "2731ec04968336b5b80935dc7feec633c11b078fdaf2e68741532ac061734055",
+    "latent_core.py": "2bab171ea597a6e08bdb80413e9b0ad5391cae22b878c9cdc2d3791dc97b81a2",
+    "models.py": "b0b68ab98c2b044c0689d7ebb5b9d92c036090d5ed9fab4df56e2ec372641422",
+    "reconcile_pilot.py": "6f85161dbcd074e3280b5fd401b8b5827ef7590219096865348a9b691264db86",
+    "scheduler_preflight.py": "1399078929cc583845929eddbc90b51d36f3fb152e1ea56f7edcd76bcabf7446",
+    "submit.py": "dc71e26619daf0e25d4216759531989db96d6db3a54f19db6ec66dd2dcf0e128",
+    "verify_allocation.py": "7cdde7707386581cacfd687c1e4cb2d2989564e3aad4ff4f5170b608cf1d3f49"
+  }
+}

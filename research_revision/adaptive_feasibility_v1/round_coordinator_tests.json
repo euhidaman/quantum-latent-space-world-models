@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "parallel_attempts": 8,
+  "accepted": 1,
+  "overspend_prevented": true,
+  "ambiguity_blocks": true,
+  "concurrency_and_resources_checked": true,
+  "utc": "2026-10-20T07:08:14.551218+00:00",
+  "coordinator_sha256": "dbeeb00ef07e7b6d7f85b4ca501baec824b6492c4eeca12e2b63d0fc6c020533",
+  "round_contract_sha256": "f9df353c045ce61e121db82836f0379cb598ae1f9df40d64e7535e859e9f7bad"
+}

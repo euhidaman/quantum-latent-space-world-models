@@ -1,0 +1,13 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T18:22:51.827986+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_visual_interface_checks_profiled_20261020T181832Z_b4456af4/report.json",
+      "sha256": "b836e4d2a6ca4486f7f6ef723bdd08a5efeea51b297fa9a6ec4123e6f89f1487"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_v2_checks_result_accept_20261020T182251Z.md",
+  "review_sha256": "3f481c5fd5ed5d373f303fc4ed8807eef038d419ea43cd586cac6e8f2a738b55",
+  "scope": "Completed V2 CPU checks/profile only; evidence-based prospective audit180s accepted, future executable gates remain"
+}

@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "parallel_attempts": 8,
+  "accepted": 1,
+  "overspend_prevented": true,
+  "ambiguity_blocks": true,
+  "concurrency_and_resources_checked": true,
+  "utc": "2026-10-20T06:49:48.451428+00:00",
+  "coordinator_sha256": "a97a6cbafb613593040c5ef51360f8118c35022e27348da3eca43935a84e7159",
+  "test_sha256": "399f199aaefcf1716efff02545291e6ded8b212c775e52b3f8b93506465b2d77",
+  "additional_checks": [
+    "duplicate",
+    "secondCPU",
+    "aggregateCPU",
+    "aggregateMemory",
+    "globalbudget",
+    "closurereserve",
+    "closedmilestone"
+  ]
+}

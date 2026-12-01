@@ -1,0 +1,18 @@
+# Task-selection card: contact-prediction belief compression
+
+21 October2026. Disposition: **APPLICATION UNSELECTED; no numerical package**. Completes the finite decision gate requested by independent review083244. No asset acquisition or new experiment is proposed from this card.
+
+| Required entry | Evidence available | Decision |
+|---|---|---|
+| Externally specified predictive decision | Published JEPA-WM v4 G.1 PushT action-precision analysis: accurate pusher contact matters to reaching a goal. DINO-WM v2 A.4.2: history/causal masking affect performance. | Valid external motivation. Neither source establishes outcome uncertainty remaining after a competent common history frontend. That central belief-task premise is unsubstantiated, not disproved. |
+| Practical resource requirement | Source control rate is10Hz (100ms period under defaults). A hypothetical online predictor would share that period with perception/control, but these published planning procedures do not establish a100ms end-to-end deadline. No application-specific belief-byte cap is evidenced. | Do not turn simulator frequency into an invented latency requirement. J9's15KB mean K32 state is not itself a bottleneck. |
+| Trusted reference and strongest comparator | Pinned source supports candidate conditional replay routes; neither runtime replay nor an observation-conditioned hidden-state law has been validated. Physics-informed classical particle/mixture and history-based recurrent predictors are relevant controls. | A conditional simulator is not a posterior oracle. Approved Wall assets do not supply the contact-belief contract. No new data request is selected merely to acquire a benchmark. |
+| Concrete adaptation and falsifier | Hypothesis: positive tensor compression trained on owned recurrent inputs with predictive queries could improve a cost/accuracy frontier. Classical factors must get the same objective/tuning; J2d/F3 already limit generic versions of this idea. | No distinct efficient adaptation and operating point is specified tightly enough for an executable comparison. A future candidate would be weakened by no Pareto benefit against objective-matched classical controls across prospectively chosen independent trajectories/seeds. No threshold is invented now. |
+
+## Research decision
+
+Do not run a simulator profile, new fit, friction-randomization or harder sensor just to fill this card. This application is unselected because its comparison is not yet informative enough, not because established mathematics/classical equivalence forbids a useful adaptation. The source audit is complete; no repeated audit loop is selected. J9's accuracy/byte frontier remains untested, J7's fixed recurrence remains negative, F3's failed numerical gate and J2d/J2c records remain unchanged.
+
+The general programme remains authorized and open. A new numerical package should begin from a concrete task/mechanism opportunity with adequate evidence in these four entries, or from a different justified discriminative world-model contract that does not claim posterior uncertainty. No blanket likelihood requirement is imposed on all world models. No new user approval is currently needed or requested; there is no external blocker. With no justified executable selected, preserve funds and consolidate the completed evidence rather than perform another minor variant.
+
+Sources: [JEPA-WM v4](https://arxiv.org/html/2512.24497v4), [DINO-WM v2](https://arxiv.org/html/2411.04983v2); exact source/hash/limits in PUSHT_CAUSAL_REFERENCE_AUDIT.md and PUSHT_SOURCE_CONTRACT_AUDIT.json. This is a decision document, not an experiment or evidence against a representation family.

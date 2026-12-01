@@ -1,0 +1,17 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T14:49:36.683562+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_common_em_produce_20261020T143803Z_22c5537e/report.json",
+      "sha256": "d7ca68fdd0b8f00cc6027b19260ef08973e121ff7398687aa7226191b7c60d65"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_common_em_audit_20261020T144403Z_e0d12815/report.json",
+      "sha256": "c1a0da270d146128e42d6481fcb1b2ad3af89949229c8a34a374e4fed1e71acf"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_common_em_final_result_accept_20261020T144936Z.md",
+  "review_sha256": "e3984607403089cd0a1bc78fe3930c6f7574f2ee48f600abda649de3038f209e",
+  "scope": "F11 verified common-initializer classical competence and accounting closure; F12 exact executable still separately gated."
+}

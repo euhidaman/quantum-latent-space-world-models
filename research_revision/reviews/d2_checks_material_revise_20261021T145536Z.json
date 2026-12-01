@@ -1,0 +1,11 @@
+{
+  "verdict": "REVISE",
+  "utc": "2026-10-21T14:55:36Z",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_checks_20261021T145038Z_baba52f7",
+  "manifest_sha256": "b36d4ac065d052509fb288c861c722897d1b44f8515747315496d9dadfcdfa41",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/d2_checks_material_revise_20261021T145536Z.md",
+  "review_sha256": "bd845c573aa1c292333805ed531e99bb647f150bad8dedd1af8fadd558a73703",
+  "milestone": "portfolio_multiscale_memory_v2",
+  "task": "checks",
+  "scope": "Material and exact checks package require listed construction/reference/precision/diagnostic corrections; no submission acceptance."
+}

@@ -1,0 +1,9 @@
+# D1 CPU execution amendment — prospective21October2026
+
+Approved GPU base partition gpubase_bygpu_b1 reportedDOWN in the1045UTCpreflight; noGPUsubmission/reservation exists. Preserve originalGPUpackages and allCPUcorrectnessoutputs. This amendment changes execution hardware only, under the same approvedLajoieCPUallocation; noGPUaccess, accountcircumvention, newasset or expandedspending.
+
+Scientificprotocol12f4e65... remains fixed:4arms,2LRpilots1024updates,3pairedfinalseeds4096updates,57,344totalupdates, sameFP32 operations,data,splits,metrics,initialization,stopping/tolerance rules andindependentNumPy audit. No comparison mixes GPUtrained andCPUtrained arms. ReportCPU runtime/memory explicitly; noH100throughputclaim. All torch math runs in the existingisolatedenvironment with oneCPUthread.
+
+Newtasks profile_cpu/fit_cpu/audit_cpu remain under SAME portfolio_local_dynamics_v2 milestone and inclusive1.25GPUh/2.75CPUh ceiling. HistoricalCPUchecks27seconds count. ProposedCPUprofile180s1CPU4GiB; fixedfit<=3600s1CPU8GiB admittedby2xcompleteCPUprofile+120s, audit<=600s1CPU8GiB,fullrequestedreservations+closureprotected. No permission for a scientificallyshortenedcomparison. Profile mayreject; preserve it. Noautomaticretry.
+
+The acceptedCPUcorrectness report remains a prerequisite: model.py,data.py,learning.py,independent.py,evidence.py,metrics.py,auditor.py byteidentical to tested/acceptedsource. fit.py/profile_dynamics.py remove CUDAdevice/synchronization/peakmemory calls only; runtime mapsnewtasknames, builder explicitlychecksunchangedscientificdependencies andbinds oldCPUchecksprovenance. Outputaudit recipesunchanged. Source/package review required beforeexecution. Registry addsnewtasknames andbinds thisamendment; originalprotocol/filehashes andcompletedjobrecords retained.

@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T10:54:53.373237+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_capacity_audit_20261020T105403Z_d1bde099",
+  "manifest_sha256": "b5c21c38ba767a4f924d22252325c53636d33bf027c6c9fd99bd4b36d6782c1a",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_capacity_audit_accept_20261020T105453Z.md",
+  "review_sha256": "92a7a50dbca0d0beb454bd047b3e8ea7e444117666553c1f68c8aaf72b778075",
+  "scope": "One F5 independent CPU capacity audit; final result acceptance pending"
+}

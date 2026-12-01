@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T16:09:42.829699+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_observation_interface_audit_20261020T160648Z_80a99ff5",
+  "manifest_sha256": "9a83d2735e71f9d18a8af48150fff7e038e8f41fc0a45ebfa0f7c4de074dacfe",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f2a_audit_accept_20261020T160942Z.md",
+  "review_sha256": "cec27c55adbe5dcea3d079659e0eef395edf36580ddae5c364f3f235e6afe6d2",
+  "scope": "One F2a independent CPU output audit; not final scientific acceptance"
+}

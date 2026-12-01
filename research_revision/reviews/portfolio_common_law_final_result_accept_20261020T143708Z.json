@@ -1,0 +1,17 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T14:37:08.988009+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_common_law_produce_20261020T142651Z_0af6317f/report.json",
+      "sha256": "921265cbe01cc2b249de78e6c6084a828f2ab8665c380e7ab286d865fc26a185"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_common_law_audit_20261020T142947Z_272f57f0/report.json",
+      "sha256": "8cc52930c0ff606e51a53d32ce749747f55bf0ff3b6dba29833bce3d8ab2f30f"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_common_law_final_result_accept_20261020T143708Z.md",
+  "review_sha256": "ad442d11e073b680766fd03268169e326ee61ac7a14f9d16a2ac76019d1f5dd3",
+  "scope": "F10 correctness/profile and accounting closure only; all escape flags passed; no predictive advantage or downstream training acceptance."
+}

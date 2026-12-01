@@ -1,0 +1,14 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-21T04:59:38.242133+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_compression_evaluate_20261021T045335Z_8850ee97/report.json",
+      "sha256": "fe42a549467e55eb4c9f9655a66b6b57f5a6fb780862dacdd149beb577683f80"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/j4_evaluator_audit_readiness_20261021T045938Z.md",
+  "review_sha256": "fcf3586379589b226f1536fcdfcc9bf520475bbe094da8b610c87d10a8443524",
+  "scope": "Producer integrity/audit readiness only; provisional failed primary gate, independent scientific audit pending",
+  "milestone": "portfolio_joint_compression_v2"
+}

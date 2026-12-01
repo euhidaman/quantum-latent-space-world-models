@@ -1,0 +1,17 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T07:08:55.453396+00:00",
+  "scope": "Completed adaptive_head_v1 conditional head diagnosis including failed attempt; result acceptance only",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_head_fit_20261020T065605Z_b5254950/report.json",
+      "sha256": "f3bf5b1044fb5b60016e43e2143dfa834c290bb43bc2db70cd63f909c8cd43ab"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_head_audit_20261020T065958Z_cb93748d/report.json",
+      "sha256": "18bdcdfdba940a5cc7a3b01f76545934713bb18d5ec05804aa262b575200def8"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/adaptive_head_final_result_accept_20261020T070855Z.md",
+  "review_sha256": "e2a055104640025f1e74cce2ac3f20bf1922dcaabb3c925fe33984600546d913"
+}

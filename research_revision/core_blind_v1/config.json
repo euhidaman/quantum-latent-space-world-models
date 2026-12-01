@@ -1,0 +1,30 @@
+{
+  "version": "core-blind-v1",
+  "arms": [
+    "purified",
+    "orthogonal"
+  ],
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "steps": 500,
+  "batch_size": 4,
+  "learning_rate": 0.001,
+  "weight_decay": 0,
+  "gradient_clip_norm": 1.0,
+  "horizon": 3,
+  "stream_seed_offset": 10000,
+  "evaluation_modes": [
+    "recorded",
+    "physical_zero",
+    "time_reversed",
+    "static"
+  ],
+  "checkpoint_selection": "initial and final500 only; no validation selection",
+  "stop": "nonfinite/shape/leakage/hash/checkpoint/causality failure stops entire job; time limit preserves incomplete output; no score-based stop",
+  "intervention": "normalized physical-zero action at every transition during bothtraining/evaluation",
+  "reference_run": "/home/euhid/qiwm_nibi/research_revision/runs/core_train_20261020T040604Z_0ec03226",
+  "reference_report_sha256": "a688de62fee6c6dede4d2e65b736da1b872a8549b67bae81a8dcca074980e235"
+}

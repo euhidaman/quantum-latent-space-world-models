@@ -1,0 +1,17 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T10:57:45.456777+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_capacity_produce_20261020T105124Z_f2c0a1b6/report.json",
+      "sha256": "04b0e7fc4cb66077d1d34e1749f09f3feac79efffb873c0d3a134805c6c3fcfa"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_capacity_audit_20261020T105403Z_d1bde099/report.json",
+      "sha256": "275cf0ccf17ace25e9232ba8e003cc3cc041ac1a71198dc59e3873a0fb06c2fc"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_capacity_final_result_accept_20261020T105745Z.md",
+  "review_sha256": "54e7b8e86b1768f5829e7ef816d6e6bcb5e2a91cb70d59666ded320722a8ebb6",
+  "scope": "Completed F5 exact capacity evidence and limited interpretation; no new experiment"
+}

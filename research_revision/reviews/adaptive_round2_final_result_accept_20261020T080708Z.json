@@ -1,0 +1,18 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T08:07:08.468594+00:00",
+  "scope": "Validated Round2 negative readout evidence; all scientific gates failed; no new job acceptance",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r2_fit_20261020T075154Z_fd7d2963/report.json",
+      "sha256": "13eba2b1588c63f97658876743e79787a711b75f5c113c35eed96ff0fa42fa8e"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r2_audit_20261020T075756Z_5691cc68/report.json",
+      "sha256": "fca1d9ae773f6ca90c358dd2362ec3f68284fee35e55673e793e55ef36fdff72"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/adaptive_round2_final_result_accept_20261020T080708Z.md",
+  "review_sha256": "a447801b6584c705e7cec1196ce75f3bffdbc397523d3ec8d7f175f6b52bd1e8",
+  "scientific_gates_pass": false
+}

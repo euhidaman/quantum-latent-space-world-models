@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T14:58:36.050640+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_cone_learning_audit_20261020T145743Z_ff050d8b",
+  "manifest_sha256": "20ddd8a2a1dcd0033ae22836a0eb28489ae66dd56f305d9993c8ebd8a7f77732",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_cone_learning_audit_accept_20261020T145836Z.md",
+  "review_sha256": "a4c90338f074b1ee0ff48da5116cb44f49806df30eaa80c48031c69a8e62ba6e",
+  "scope": "Exact F12 independent CPU saved-output audit only; final result and branch closure await audit."
+}

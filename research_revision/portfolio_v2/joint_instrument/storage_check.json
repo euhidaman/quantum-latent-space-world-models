@@ -1,0 +1,9 @@
+{
+  "checked_utc": "2026-10-21T05:15:06.055866+00:00",
+  "home_mib": 8777,
+  "home_limit_gib": 50,
+  "scratch_mib": 9536,
+  "scratch_limit_gib": 1024,
+  "per_run_output_cap_mib": 100,
+  "new_assets": false
+}

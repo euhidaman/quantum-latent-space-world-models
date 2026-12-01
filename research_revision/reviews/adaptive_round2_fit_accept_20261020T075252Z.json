@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T07:52:52.886086+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r2_fit_20261020T075154Z_fd7d2963",
+  "manifest_sha256": "9ad9ff25b1dacef894c8649b4ed9c3d71581d934e74838462c48c889f87f5d90",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/adaptive_round2_fit_accept_20261020T075252Z.md",
+  "review_sha256": "62276a11f38a6f66d06dea8f4ee948231330d98ca1ca7931080fee6c8deaccbe",
+  "scope": "One180-second2CPU anchored-readout fit; fresh preflight/reservation required; dependent audit separately gated"
+}

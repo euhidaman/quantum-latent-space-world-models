@@ -1,0 +1,113 @@
+{
+  "source": {
+    "path": "/scratch/euhid/qiwm_nibi/runs/portfolio_dynamic_reference_audit_20261021T081109Z_3f7b27d2/costs.json",
+    "sha256": "f6e0d893c1b5a8ba8fa306f5cfe5775bc1bee28d392ab8f17ceb431e406b351a"
+  },
+  "scope": "Lightweight stdlib reduction of audited scalar cost metadata only; numeric state payload and logical metadata exclude shared buffers/Python/recording. Full timings aggregate arms, no per-K runtime claim.",
+  "by_condition": {
+    "n2_c0": {
+      "reference_numeric_bytes": 10368,
+      "shared_geometry_bytes": 180144,
+      "mixtures": {
+        "8": {
+          "count": 256,
+          "mean_numeric_bytes": 716.3125,
+          "mean_numeric_plus_logical_bytes": 774.125,
+          "max_numeric_plus_logical_bytes": 1824
+        },
+        "32": {
+          "count": 256,
+          "mean_numeric_bytes": 716.3125,
+          "mean_numeric_plus_logical_bytes": 774.125,
+          "max_numeric_plus_logical_bytes": 1824
+        },
+        "128": {
+          "count": 256,
+          "mean_numeric_bytes": 716.3125,
+          "mean_numeric_plus_logical_bytes": 774.125,
+          "max_numeric_plus_logical_bytes": 1824
+        }
+      },
+      "aggregate_history_seconds": 0.06856350519228727,
+      "aggregate_query_seconds": 0.0442711227806285
+    },
+    "n2_c1": {
+      "reference_numeric_bytes": 10368,
+      "shared_geometry_bytes": 180144,
+      "mixtures": {
+        "8": {
+          "count": 256,
+          "mean_numeric_bytes": 1558.09375,
+          "mean_numeric_plus_logical_bytes": 1627.4375,
+          "max_numeric_plus_logical_bytes": 4784
+        },
+        "32": {
+          "count": 256,
+          "mean_numeric_bytes": 2005.21875,
+          "mean_numeric_plus_logical_bytes": 2080.6875,
+          "max_numeric_plus_logical_bytes": 18992
+        },
+        "128": {
+          "count": 256,
+          "mean_numeric_bytes": 2233.34375,
+          "mean_numeric_plus_logical_bytes": 2311.9375,
+          "max_numeric_plus_logical_bytes": 46224
+        }
+      },
+      "aggregate_history_seconds": 0.06952823640313,
+      "aggregate_query_seconds": 0.04729643405880779
+    },
+    "n3_c0": {
+      "reference_numeric_bytes": 373248,
+      "shared_geometry_bytes": 6020784,
+      "mixtures": {
+        "8": {
+          "count": 256,
+          "mean_numeric_bytes": 1835.96875,
+          "mean_numeric_plus_logical_bytes": 1900.8125,
+          "max_numeric_plus_logical_bytes": 7088
+        },
+        "32": {
+          "count": 256,
+          "mean_numeric_bytes": 1856.40625,
+          "mean_numeric_plus_logical_bytes": 1921.4375,
+          "max_numeric_plus_logical_bytes": 9728
+        },
+        "128": {
+          "count": 256,
+          "mean_numeric_bytes": 1856.40625,
+          "mean_numeric_plus_logical_bytes": 1921.4375,
+          "max_numeric_plus_logical_bytes": 9728
+        }
+      },
+      "aggregate_history_seconds": 0.20597531599923968,
+      "aggregate_query_seconds": 0.3169375422876328
+    },
+    "n3_c1": {
+      "reference_numeric_bytes": 373248,
+      "shared_geometry_bytes": 6020784,
+      "mixtures": {
+        "8": {
+          "count": 256,
+          "mean_numeric_bytes": 5398.90625,
+          "mean_numeric_plus_logical_bytes": 5496.4375,
+          "max_numeric_plus_logical_bytes": 7088
+        },
+        "32": {
+          "count": 256,
+          "mean_numeric_bytes": 14660.5,
+          "mean_numeric_plus_logical_bytes": 14843.0,
+          "max_numeric_plus_logical_bytes": 28208
+        },
+        "128": {
+          "count": 256,
+          "mean_numeric_bytes": 32073.25,
+          "mean_numeric_plus_logical_bytes": 32415.5,
+          "max_numeric_plus_logical_bytes": 112688
+        }
+      },
+      "aggregate_history_seconds": 0.23408656136598438,
+      "aggregate_query_seconds": 0.3869046599138528
+    }
+  }
+}

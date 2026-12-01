@@ -1,0 +1,9 @@
+{
+  "ast_parse": true,
+  "source_hashes": {
+    "audit_objective.py": "a9fcc9dd30365d00095fc284ad5bc95229b41d426a9adaa5a5046a2196762af6",
+    "build.py": "68707c87ee18f66dd70af6b940649872f63b5c12b5daa57832f5986cad4fc6d7",
+    "produce.py": "886b46ea307a3133b3a1196e72a5ea12975f2bad4a039fd390374fe2c499aaff"
+  },
+  "no_numerical_execution": true
+}

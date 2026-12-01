@@ -1,0 +1,9 @@
+# ACCEPT — fresh resumed D1 CPU profile
+
+UTC 2026-10-21T13:45:11.567936+00:00. Exact run /home/euhid/qiwm_nibi/research_revision/runs/portfolio_local_dynamics_profile_cpu_20261021T134424Z_9bea8758; manifest SHA c2488e45e097b526d333fc7ff72b9defe2bf80c8d92df1a71fbd9098b2efe4d7.
+
+All26package hashes verified. Compared with accepted104858Z CPUprofile: every scientific/guard/addendum byte identical, only owned wrapper/output paths and manifest identity differ. Wrapper equivalence verified after literal path substitution. Source remains bound to accepted manifest ad87b4e8d0873d281ad233de1535561ffd80f99f6fef4b8c8d2d5b05a463c69a. Allfour target provenance hashes and accepted CPUcheck report hash verified. Ledger task/prerequisite/protocol/request bindings match; CPUchecks24744710 is the prior accepted accounted prerequisite. Old blocked packages preserved; fresh package has no preflight/submission receipt, output directory owned/resolved/empty.
+
+Request180s1CPU4GiB0GPU=.05CPUh, same approved CPU route, CUDA masked, offline environment, one thread. Global totals unchanged: remaining3.568888889GPUh/9.633333333CPUh, zero reservations. Parent reports supported environment/partitions recovered; this reviewer did not query scheduler. Fresh coordinator eligibility/test-only/preflight remains mandatory. Registry execution_status still carries the historical block label; update its current status with new observed evidence while preserving blocker history. It does not change this frozen scientific package.
+
+Acceptance is profile only. Complete57,344-update fit requires measured resource admission, result review, current prerequisite binding and separate exact-fit review; no learning-performance inference from checks/timing. Read alongside104936 exact review and105921 exclusive-receipt addendum.

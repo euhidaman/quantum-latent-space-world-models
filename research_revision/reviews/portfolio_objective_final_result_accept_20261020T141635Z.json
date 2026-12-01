@@ -1,0 +1,17 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T14:16:35.547689+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_objective_produce_20261020T135819Z_87fd4b06/report.json",
+      "sha256": "c09174192d46da6c32c32f584f9ad7a6897370608e5a9ba03586ee24c281ffd3"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_objective_audit_20261020T140331Z_1146313e/report.json",
+      "sha256": "ca11bdfb3a17f9f141bf7439e6f4445fe056415fdcd552ae99f23872df50c530"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_objective_final_result_accept_20261020T141635Z.md",
+  "review_sha256": "f1eff499bb14445d3fa6eb13fe3589d204fdbee2423709184be360a3a1d6e4ed",
+  "scope": "F9 verified negative evidence and accounting closure; competence and objective-improvement gates failed; no further fitting acceptance."
+}

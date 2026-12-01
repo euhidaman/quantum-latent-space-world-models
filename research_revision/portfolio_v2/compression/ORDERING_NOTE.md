@@ -1,0 +1,9 @@
+# Ordering and exact rank — derived calibration, not a new theorem
+
+20 October 2026. Let n=2m and p(x)=product_j P_j(x_j,x_(j+m)), with each normalized nonnegative2x2 table P_j of rank2. Flatten across the firstm versus lastm bits. The matrix is the Kronecker product of the pair tables, up to row/column conventions, so its exact rank is2^m. For u(x)=sqrt(p(x)), the same statement uses elementwise roots S_j. For2x2nonnegative tables, det(S_j)=sqrt(a_j d_j)−sqrt(b_j c_j), which is nonzero exactly when det(P_j) is nonzero. Thus the positive-root tensor has the same exponential middle-cut rank in this family.
+
+Order variables pair-by-pair instead. A cut between pairs factorizes, rank1; a cut inside one pair has rank2. Both direct and positive-root TT representations then have maximum rank2. The ordinary exact pair-factor representation stores four entries per pair and supports pair-local transitions and observations without dense expansion. It is a mandatory strong comparator in such a fixture.
+
+This establishes that coordinate ordering and known conditional independence can dominate compressed coefficient counts. It establishes neither a Born advantage nor a limit for all tensor-network geometries, signed/complex gauges or purifications. Approximate ranks and learned discovery of the pair structure are separate questions. No new numerical run is needed to assert this algebraic identity. A future implementation test could validate contraction/permutation code, but must be labeled calibration.
+
+J2b instead investigates overlapping random contacts, preserving the same causal transition/sensor law across graph conditions. Fixed exposure and selected query coverage remain explicit limitations. The independently specified classical process prevents a quantum-generated-only demonstration, but still is not natural visual prediction.

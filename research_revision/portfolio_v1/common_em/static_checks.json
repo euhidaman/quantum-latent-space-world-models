@@ -1,0 +1,9 @@
+{
+  "status": "passed_static_only",
+  "numerics": false,
+  "sources": {
+    "audit_em.py": "cd94faeaa0df49ec3d25954a73967a215dbef02eadfdf246e4db0b89ac5358f2",
+    "build.py": "668a2518d62673375b01251a7f8f227ac52d46e39d994fe883b0bbc692d4e304",
+    "produce.py": "0960f62d551d299a7cb38f5554b9dc8a4dcf50b8ced844abe56347c6a383ad11"
+  }
+}

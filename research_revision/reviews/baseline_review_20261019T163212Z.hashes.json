@@ -1,0 +1,22 @@
+{
+  "utc": "2026-10-19T16:32:12.230336+00:00",
+  "review": "baseline_review_20261019T163212Z.md",
+  "sha256": {
+    "runs/wall_gpu_baseline_20261019T110055Z_769bc8b8/manifest.json": "e85556654233b6209e2c1396270d5672bd44328f3b7ccb4c8b1a42e62f48fe08",
+    "runs/wall_gpu_baseline_20261019T110055Z_769bc8b8/report.json": "65d984fddac720959b7e6375a70012cffa244fa43e47762dce73da5dd7610cef",
+    "runs/wall_gpu_baseline_20261019T110055Z_769bc8b8/outputs.pt": "ea2bdad69d435476316991bba9d92b33913a1a906e0df7803e2e6d63b08c84c0",
+    "runs/wall_gpu_baseline_20261019T110055Z_769bc8b8/check_wall.py": "a96dac0d12c2a1a78a3f8d8ded40a47184109968ed4d55d401180ab2bfbdfd8c",
+    "runs/wall_gpu_baseline_20261019T110055Z_769bc8b8/offline_wall.py": "f43afe9329e533b5696e23b0c1ebaa61e05937411c669a0db78427c58870aeba",
+    "runs/wall_gpu_baseline_20261019T110055Z_769bc8b8/protocol.md": "a8a1bce133b144c007736a333a1de0141e68485fb6d7c7cad0e4bf8db99ece8c",
+    "runs/wall_gpu_baseline_20261019T110055Z_769bc8b8/postrun_verification.json": "34f1684f099f2dcde0dfcbb4d4ffa72373807fecc17eb225afb43a0c5401e12d",
+    "runs/wall_gpu_baseline_20261019T110055Z_769bc8b8/accounting_20261019T162845089268Z.json": "4f92d9ecd4d0cb76b2b0a235dba64d26d11d60e8015315dc802a7086b48ccb8a",
+    "runs/wall_gpu_baseline_20261019T110055Z_769bc8b8/scheduler_preflight.json": "d0e61fd153acf0548df53f0546d0dff510fb10848c63f9e0c4bf905bb6eac963",
+    "runs/wall_gpu_baseline_20261019T110055Z_769bc8b8/submission.json": "b7eff69dd8b3d8b0508a5cbc5a837e299d17005302831eb80872303aa1f1283e",
+    "runs/wall_gpu_baseline_20261019T110055Z_769bc8b8/slurm.out": "336803c9d39fc54ab1259516e5a00c5f8c188e9e87d8ba57c756ad35abe95825",
+    "pilot_budget.json": "7072089314e9731b7350e0b5efdef229ad4201d26cd0879d1f0c0298e58b0dc0",
+    "BASELINE_PROTOCOL.md": "a0e6ca974187b0e9f2f45e4187160fbe6daa1e595bdb240d57c723366bbd9386",
+    "EXPERIMENT_PROTOCOL.md": "225fb164cbbe9af57e2f11a4ba44d20a8cc093148dec4d0b2c43e86949b293b5",
+    "MATHEMATICAL_SPEC.md": "3024842f2e4728d6b28548bba31969a8922f7f96138c7d7649dd7b60c2586714",
+    "LATENT_CORE_REPLACEMENT.md": "ff357a53c382fd48650c6803eb2cf1ae74f5d7d8c4238ebe7ac6e737dc7cbd9e"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T16:26:58.113077+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_contact_range_produce_20261020T161214Z_6c5b3a56/report.json",
+      "sha256": "3c8e1e277280c3abe87cc232058bb57dbfd4a1110891af3bdbd2ac2c48915e45"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_contact_range_audit_20261020T161859Z_a851c5c1/report.json",
+      "sha256": "a8f7500b5368be5a90e1294068f1f67edee9f584a6531aa755b0b1d3ff504f82"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2b_final_result_accept_20261020T162658Z.md",
+  "review_sha256": "8d8e2edc645e58dd89d6c1be54b14113af2ba61b268601ee4a41901c814f03fe",
+  "scope": "J2b verified contact-range diagnostic; no scalability, quantum advantage or next-job acceptance"
+}

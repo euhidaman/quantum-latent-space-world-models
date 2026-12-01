@@ -1,0 +1,8 @@
+{
+  "utc": "2026-10-21T07:57:25.608353+00:00",
+  "command": "diskusage_report --home --scratch --no-color",
+  "home": "8807MiB/50GiB;127K/500K files",
+  "scratch": "13GiB/1024GiB;1626/1000K files",
+  "planned_run_cap_mib": 256,
+  "scope": "Own quota only; cluster counters can lag. No shared writes or new assets."
+}

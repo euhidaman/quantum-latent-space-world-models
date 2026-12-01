@@ -1,0 +1,536 @@
+{
+  "repository": "https://github.com/facebookresearch/jepa-wms",
+  "commit": "13cf1d9c7e476f53c17714d2e0f1dc239a883ce0",
+  "method": "public HTTPS individual source files; verified Git blob hashes",
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 19337,
+      "git_blob_sha1": "5476dc34ede12e6e7d79e5845f34a7c3b029a963",
+      "sha256": "1b0556efdc7e72b17b706c041002c6cdc1e0aa257f5e5676ea0f887b2f0854ec"
+    },
+    {
+      "path": "README.md",
+      "bytes": 29498,
+      "git_blob_sha1": "27950f442da54418dffa298906607f5c357be9ae",
+      "sha256": "6a506526d12ec42ced7115162ad137dafb5d8ab4253cdbe788754bb300e4c944"
+    },
+    {
+      "path": "THIRD-PARTY-LICENSES.md",
+      "bytes": 1779,
+      "git_blob_sha1": "96caa08898c68db519b825ab700a162afa04e983",
+      "sha256": "0f1abb76162518fa228cbb3cf704f8cd46bab4cff6f4b208fea878bb7c3501bc"
+    },
+    {
+      "path": "app/plan_common/datasets/__init__.py",
+      "bytes": 7181,
+      "git_blob_sha1": "3323529a0f8f681ecc93383d88b0f1f684387061",
+      "sha256": "d242db62989cf8cb9abe3e901473722ccba9d7b1f6d0786d5598ae57c5d6f3ac"
+    },
+    {
+      "path": "app/plan_common/datasets/droid_dset.py",
+      "bytes": 17778,
+      "git_blob_sha1": "59587afc64f3f986fd14c293b77580de2b7f70b7",
+      "sha256": "5601fdd692773ecd41a6a021cd97090639a86af89e2863c75376f9105af6baa4"
+    },
+    {
+      "path": "app/plan_common/datasets/droid_traj_stats.py",
+      "bytes": 6085,
+      "git_blob_sha1": "16a102fc2e0f2abbe88acdf7e0feb587aa473434",
+      "sha256": "2c4f972cd168623dadf595adb6c80888d0910ede3266b2b0a83ed66423b85a01"
+    },
+    {
+      "path": "app/plan_common/datasets/metaworld_hf_dset.py",
+      "bytes": 8861,
+      "git_blob_sha1": "5728adc828431ec128cf9fadb02232abcb067a59",
+      "sha256": "83e5975c90870f316140a3d6db22887b9bb46a673ffbc0fd5cb3c33bcefb19c6"
+    },
+    {
+      "path": "app/plan_common/datasets/point_maze_dset.py",
+      "bytes": 5517,
+      "git_blob_sha1": "e748ae5a42c38c7b867980733986549792983059",
+      "sha256": "ea78143e69840d519a944e3d470301cc21aa5bc540b5397de9207ca8e1d716f7"
+    },
+    {
+      "path": "app/plan_common/datasets/preprocessor.py",
+      "bytes": 2296,
+      "git_blob_sha1": "b69160b482ec095bb2ed7eeceb9c8851181a4fda",
+      "sha256": "b0454c593327230dd29a02fe1de65a54cefecc60d98d59c8830563821cc9574f"
+    },
+    {
+      "path": "app/plan_common/datasets/pusht_dset.py",
+      "bytes": 7539,
+      "git_blob_sha1": "de465bd70da9fd47a71ff85fea815d180186ca81",
+      "sha256": "8a95851fbc2bc8a9ccc1bff2e7043362e36cf4e7a792c7e17fb14509c01fe167"
+    },
+    {
+      "path": "app/plan_common/datasets/robocasa_dset.py",
+      "bytes": 23738,
+      "git_blob_sha1": "b03678747fdacd412f601de3fcb25e6aaed4bdaa",
+      "sha256": "ac4a4c88dd3d7c5d1bf1b0570024e578af9ae1980aac62dd5e27bd1a8e7595f9"
+    },
+    {
+      "path": "app/plan_common/datasets/traj_dset.py",
+      "bytes": 7736,
+      "git_blob_sha1": "ecd00cea72e41ee7b1a30899bdbdae7eab3f6434",
+      "sha256": "865f31178caf99c800b272148f876ab85d2f82ee97e2d7f18946459a80e8c893"
+    },
+    {
+      "path": "app/plan_common/datasets/transforms.py",
+      "bytes": 9036,
+      "git_blob_sha1": "ec99bee8ceb2f9de25857546c82b30076cff83b8",
+      "sha256": "807446c6f944c2c771fdf8269dfac0ecab4a7fc7764e39d80b739eb0bdb13dc5"
+    },
+    {
+      "path": "app/plan_common/datasets/utils.py",
+      "bytes": 12168,
+      "git_blob_sha1": "cf03aa0b41f55bda8e94ba34e649c55538a8c36d",
+      "sha256": "e264c808ebdaa6bcd653538d7a2a53932a6cd985071e204efb5b966c6dff130a"
+    },
+    {
+      "path": "app/plan_common/datasets/wall_dset.py",
+      "bytes": 7093,
+      "git_blob_sha1": "8291cda5e6817173f4d850fc8af2480bfbcf8454",
+      "sha256": "796481642a6be27b5ebc55667d2963486c62b3ef4e9568f0fd8c2b0261c5444b"
+    },
+    {
+      "path": "app/plan_common/models/AdaLN_vit.py",
+      "bytes": 14446,
+      "git_blob_sha1": "ade791dd3bc76f2de2896dfa42c3cd51b52f273f",
+      "sha256": "77e20661849a33199c581b4ab47e2d0417ef2e81571e4998a30cc242b68abe97"
+    },
+    {
+      "path": "app/plan_common/models/decoder.py",
+      "bytes": 7579,
+      "git_blob_sha1": "04853602916f928c5ba77d42996e14506f13a762",
+      "sha256": "9752316a1768f614d7c30761d1f4dd36d61625ea76cfd625d84580fb72d12c96"
+    },
+    {
+      "path": "app/plan_common/models/dino.py",
+      "bytes": 2144,
+      "git_blob_sha1": "a4732f90d282246be8fc50f6816656dc88d5f01e",
+      "sha256": "6994115d43796ceda054509eb6bac9b9ea62ae1115b4d0f9dae25122f7ab0e9f"
+    },
+    {
+      "path": "app/plan_common/models/lpips_loss.py",
+      "bytes": 7385,
+      "git_blob_sha1": "0a3706e6b21007c081cd4969b47c48d1b7ca6443",
+      "sha256": "9496c83f1af2d6ed4222132b19fad8c71237dd126b6904130779bb5a166f4f7e"
+    },
+    {
+      "path": "app/plan_common/models/prop_embedding.py",
+      "bytes": 2913,
+      "git_blob_sha1": "08e26d7c7d0c4ef65f16c297be1249b7264a1a04",
+      "sha256": "22ab8c47b39a906d37e747a342959f9b492f54776ae80bcb675ee738573c7c51"
+    },
+    {
+      "path": "app/plan_common/models/state_decoder.py",
+      "bytes": 5628,
+      "git_blob_sha1": "84f010252524781f60eea13ca890e5cead3fb069",
+      "sha256": "4ed3467c721a7766019e07e060d9e8988714e039dace2e383439bc050666de6d"
+    },
+    {
+      "path": "app/plan_common/models/trainable_model.py",
+      "bytes": 6891,
+      "git_blob_sha1": "7e6f0df7ad41c680a5b8f42c3e3ca3a2fd8b465b",
+      "sha256": "3d753a9b88848ae9fa4ec31c2ccb94da92300d2cf2a2ddd5d37eae440b3acad3"
+    },
+    {
+      "path": "app/plan_common/models/vit.py",
+      "bytes": 9036,
+      "git_blob_sha1": "4e6a6a5d3e14a255b5853ebc53fffc892afc9fae",
+      "sha256": "81d53872f60477ed3191f14ab3c71ee74e914945df3fac1a1ee378b9905d4087"
+    },
+    {
+      "path": "app/plan_common/models/wm_heads.py",
+      "bytes": 7848,
+      "git_blob_sha1": "a31fab819d94934dd0b51afde7b4d48b25f02e42",
+      "sha256": "136e36fd67a321ad0a9df6c5d2c67dcd558ef8a8646f4b627932ce24e9921329"
+    },
+    {
+      "path": "app/vjepa_wm/modelcustom/simu_env_planning/vit_enc_preds.py",
+      "bytes": 20214,
+      "git_blob_sha1": "50d94186040b21e439b0507956b22fcd63d8aae1",
+      "sha256": "2a4e30a3beef4c1168679b08ec12b61a5b51d4a9d3b7a040391bebf9026c61a4"
+    },
+    {
+      "path": "app/vjepa_wm/train.py",
+      "bytes": 89408,
+      "git_blob_sha1": "a9c9378fb937b853f9ec10cd72148b82774fc7c3",
+      "sha256": "c1fc4c57b99cab18df14405236adf463363fa4eef23705635a2a48e5d6e98285"
+    },
+    {
+      "path": "app/vjepa_wm/utils.py",
+      "bytes": 40356,
+      "git_blob_sha1": "af1ad1ca6b5b10631ed0d67ee932be7ee5d9a33c",
+      "sha256": "a81aaa29eaefce406bcd2f7f160b04cf233cd7c1fc21815be234da9f814ed7ef"
+    },
+    {
+      "path": "app/vjepa_wm/video_wm.py",
+      "bytes": 42128,
+      "git_blob_sha1": "0030585367bed37f2bfb52a6103083f8c67a4079",
+      "sha256": "657bd3e9eb2ec35442cc06e208b4632a53503a35a83a96abbbf82608d2fe9154"
+    },
+    {
+      "path": "configs/evals/simu_env_planning/wall/dino-wm/wall_L2_cem_sourcerandstate_H6_nas6_ctxt2_r224_alpha0.1_ep96_decode.yaml",
+      "bytes": 5007,
+      "git_blob_sha1": "ed68bd59ca4f1ead1f8b89a40763c83f5f59ea63",
+      "sha256": "127a1fcbe86d6cfeb4fa62dbf6e9ed4456e1d5cf40fef47129211ebfae0f3262"
+    },
+    {
+      "path": "configs/evals/simu_env_planning/wall/jepa-wm/wall_L2_cem_sourcerandstate_H6_nas6_ctxt2_r224_alpha0.1_ep96_decode.yaml",
+      "bytes": 5026,
+      "git_blob_sha1": "1af35f05a1b08994840bd046b7329f5a37dd671c",
+      "sha256": "850662ad48bdfb4e23e719de3fa6d62f46be0bf42342b5d7a8db2fff61ab8a3a"
+    },
+    {
+      "path": "configs/online_plan_evals/wall/adam/wall_L1_adam_sourcerandstate_H6_nas6_ctxt2.yaml",
+      "bytes": 1194,
+      "git_blob_sha1": "07493535b51d7065c535d1ddb84a568950d54f14",
+      "sha256": "4b7d5c98ff287041263517886e2e57e61b4303044d98bdae6d493cab762e5d6a"
+    },
+    {
+      "path": "configs/online_plan_evals/wall/adam/wall_L2_adam_sourcerandstate_H6_nas6_ctxt2.yaml",
+      "bytes": 1194,
+      "git_blob_sha1": "ac019f3e520b6f3570070a71be205e1bc9a9c420",
+      "sha256": "3410458e4d41b6ac3899ad6e0a8e4832a12f4a201a6b0fc5c3b1994d90097704"
+    },
+    {
+      "path": "configs/online_plan_evals/wall/gd/wall_L1_gd_sourcerandstate_H6_nas6_ctxt2.yaml",
+      "bytes": 1144,
+      "git_blob_sha1": "dc8c8f0794d1124b854708e0f6ed8ad5ad9eac9d",
+      "sha256": "c18656a57783ca90627da179e35610db6818d9717d7afb464c8b25ad64d5761e"
+    },
+    {
+      "path": "configs/online_plan_evals/wall/gd/wall_L2_gd_sourcerandstate_H6_nas6_ctxt2.yaml",
+      "bytes": 1144,
+      "git_blob_sha1": "8cb724d5b0ca753d93557faf8aaab1e12102f2ea",
+      "sha256": "4f9822f6586647845cdd878da1efba9c02492d715c371b7123f2931e093d33bf"
+    },
+    {
+      "path": "configs/online_plan_evals/wall/ng/wall_L1_ng_sourcerandstate_H6_nas6_ctxt2.yaml",
+      "bytes": 1176,
+      "git_blob_sha1": "0ca72cd308e052070e14510a9de01e374cee542e",
+      "sha256": "d60d3819bb83419c29f4946111a44eb3a76073004664c8026b7dc5e3dbce2b8d"
+    },
+    {
+      "path": "configs/online_plan_evals/wall/ng/wall_L2_ng_sourcerandstate_H6_nas6_ctxt2.yaml",
+      "bytes": 1176,
+      "git_blob_sha1": "9ca3de802e35d478f80c02bfcece4e72232ee032",
+      "sha256": "f608108a10b56beb47b968008e2dd98d053626e8b996277d0e91018930b6bcec"
+    },
+    {
+      "path": "configs/online_plan_evals/wall/wall_L1_cem_sourcerandstate_H6_nas6_ctxt2.yaml",
+      "bytes": 1147,
+      "git_blob_sha1": "17838c31fd0dd4b009496d9a21148db258169e4a",
+      "sha256": "5b0097688e96554cfdfb5dd8e049ecc0cdf930e874b236c056396782bcbcceb6"
+    },
+    {
+      "path": "configs/online_plan_evals/wall/wall_L2_cem_sourcerandstate_H6_nas6_ctxt2.yaml",
+      "bytes": 1147,
+      "git_blob_sha1": "496b1f94159b42c0baa9ec26bf15940a8ffb2d45",
+      "sha256": "61667e0dc3a6b155e4c7a4221c98a1f7bca0bdc3f80c307cdb3bf5dd1426149b"
+    },
+    {
+      "path": "configs/vjepa_wm/wall_sweep/wall_4f_fsk5_ask1_frac0.1_r224_vjtranoaug_predAdaLN_ftprop_depth6_repro_2roll.yaml",
+      "bytes": 5614,
+      "git_blob_sha1": "7a0a1b26f38d8827b7e035e18b7a89765b3de6b5",
+      "sha256": "10b2af4aeea377bd74a0678c136eb0bb1d972ecbf67d29db2c11ce814920288b"
+    },
+    {
+      "path": "configs/vjepa_wm/wall_sweep/wall_4f_fsk5_ask1_r224_pred_dino_wm_depth6_noprop_repro_1roll_hist9.yaml",
+      "bytes": 5441,
+      "git_blob_sha1": "cb746a26b6cba1747a5bd18154c06956a447a05a",
+      "sha256": "d2ce917d2d40cc3b21f909a46bd88d78166ca58972122bd5632f2ef35b51881e"
+    },
+    {
+      "path": "configs/vjepa_wm/wall_sweep/wall_4f_fsk5_ask1_r224_pred_dino_wm_depth6_noprop_repro_1roll_save_2n.yaml",
+      "bytes": 5415,
+      "git_blob_sha1": "43b04dea5bda6bd3aacf856d39f0484c7c8f8411",
+      "sha256": "96d45467b09ac3f2af53fc8af015cd5d86b6e589afdfb1c463df87b3b1936c00"
+    },
+    {
+      "path": "configs/vjepa_wm/wall_sweep/wall_4f_fsk5_ask1_r224_pred_dino_wm_depth6_repro_1roll_save_2n.yaml",
+      "bytes": 5455,
+      "git_blob_sha1": "15c824f8a7edf369732566b740b89db669be62d3",
+      "sha256": "c815a50d515d27c32dbc6ace9ae0bc1dc360304f597c51da3b464722d0015f68"
+    },
+    {
+      "path": "configs/vjepa_wm/wall_sweep/wall_4f_fsk5_ask1_r224_vjtranoaug_predAdaLN_ftprop_depth6_repro_2roll_save_2n.yaml",
+      "bytes": 5457,
+      "git_blob_sha1": "a12f60d8c3395e11d78d23119c8cd68bbe841b59",
+      "sha256": "53e593d8ee5a7f49781cadc1debb32e7230afcc1f307a1660e67d831abe14a84"
+    },
+    {
+      "path": "evals/simu_env_planning/envs/wall_env/data/__init__.py",
+      "bytes": 305,
+      "git_blob_sha1": "854460995aed69920c55e9d81f0e0343d603e83b",
+      "sha256": "53657d462f942b8a9d1b37aa8f81d6ac87fb8fa31d76186dfe798cac7b673dc3"
+    },
+    {
+      "path": "evals/simu_env_planning/envs/wall_env/data/configs.py",
+      "bytes": 9001,
+      "git_blob_sha1": "5749be2a1278029ab9bb645981208b91e2cce343",
+      "sha256": "896c93bd1b8c46ed9bd29c4b2564239880ef022cd29847feeb044cffeca0e8c2"
+    },
+    {
+      "path": "evals/simu_env_planning/envs/wall_env/data/single.py",
+      "bytes": 7972,
+      "git_blob_sha1": "2d8538ab4e2c11cc367fdb99510ddbeb4d2eb946",
+      "sha256": "fe20a2b0dce67fb20e390f08bd47cb262afd3163ae42e8179e8e1c5caa2f032a"
+    },
+    {
+      "path": "evals/simu_env_planning/envs/wall_env/data/wall.py",
+      "bytes": 18371,
+      "git_blob_sha1": "bd4d94236692a8b5889d9048f852fed1238e7657",
+      "sha256": "4e37f98d059ac3ab829a58d39c1af94959041cceb84524b172058b5cc4fb7d46"
+    },
+    {
+      "path": "evals/simu_env_planning/envs/wall_env/data/wall_utils.py",
+      "bytes": 5621,
+      "git_blob_sha1": "bbb54f1afec42b77065cba12d0ebefca950f45d5",
+      "sha256": "57f76a1c5674d525506775f30424be534f7a59c78235cf9aa48c670e78d9ba49"
+    },
+    {
+      "path": "evals/simu_env_planning/envs/wall_env/envs/__init__.py",
+      "bytes": 138,
+      "git_blob_sha1": "300ea7231c9428388c15d9e7504f43df1b2b531f",
+      "sha256": "bf2d7f7ac8492c7aa6692e8f2c6d2c07844bc5964d7418bdc85bfa8de74ac595"
+    },
+    {
+      "path": "evals/simu_env_planning/envs/wall_env/envs/utils.py",
+      "bytes": 6670,
+      "git_blob_sha1": "78b81b0c5c0b83e337285b1173d359c89334279e",
+      "sha256": "e3fee112e82fb6ab4da71d45142baefd346aba8b5ab2ee68d6de682fb59f259a"
+    },
+    {
+      "path": "evals/simu_env_planning/envs/wall_env/envs/wall.py",
+      "bytes": 12471,
+      "git_blob_sha1": "fa84528ff1fc149af5977a21ce230f0aa5214934",
+      "sha256": "b7e1ae48a5d3c63497605d4dd7ed63f1f19dcbdbb44574d227b9e268a39ba463"
+    },
+    {
+      "path": "evals/unroll_decode/eval.py",
+      "bytes": 17161,
+      "git_blob_sha1": "9b9188bcb5933475a2be2c0adddfc619408ba6bc",
+      "sha256": "f801e10df1dff4d67b4463248c7f7d504b9556cfc934940442045bb524b930a8"
+    },
+    {
+      "path": "hubconf.py",
+      "bytes": 13406,
+      "git_blob_sha1": "09e72ee2e32c3243fd7abf968c65bfd0d9ade158",
+      "sha256": "b7493e1a55eaa0c64444dc8940387471a2c81db7822d1db86090c759df70688a"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 2769,
+      "git_blob_sha1": "0ebd821d840228a042bc28dc2cbce571e2eb69b8",
+      "sha256": "d0f8a2c19ac191f8ccf8e3d7a325277dd93927a5421b9a2a5c87f0ffdfbcf8ba"
+    },
+    {
+      "path": "src/datasets/data_manager.py",
+      "bytes": 3455,
+      "git_blob_sha1": "33939b49eff7c838bad94e0658e6a247193e53d1",
+      "sha256": "d3a61db1d5c0b250b265b371bcc98afd55eb0052f329fece9aa935d424af6250"
+    },
+    {
+      "path": "src/datasets/imagenet1k.py",
+      "bytes": 6965,
+      "git_blob_sha1": "4d894f2887ef7d47e28784ddbea590dacbc1abd1",
+      "sha256": "154c9f4a84adfe921c6ea455dbc8b75f86a970abe7a08741d08a7052ed1573d1"
+    },
+    {
+      "path": "src/datasets/utils/dataloader.py",
+      "bytes": 8564,
+      "git_blob_sha1": "5a1b03071a1e6c898cb5c2de4e0059b7a429719d",
+      "sha256": "a59bf2c0bc1b1a6013ec1556699658bdf9f1eeb1e45d3755823abd0d73c9c60a"
+    },
+    {
+      "path": "src/datasets/utils/utils.py",
+      "bytes": 623,
+      "git_blob_sha1": "e2eec4120a49084901832285c39063c22783de7c",
+      "sha256": "7189f66225c8d7b46613c75d3447f4dd5f85c58c2c51e226cc0666f8951c2e1f"
+    },
+    {
+      "path": "src/datasets/utils/video/functional.py",
+      "bytes": 3942,
+      "git_blob_sha1": "b574cbe8ce846dea9e0fbebd3b658eca62875d7c",
+      "sha256": "16e6fa06e2d27001ce7d2aab861a6014e62b33ab027ed1598a759d44d36a5e31"
+    },
+    {
+      "path": "src/datasets/utils/video/randaugment.py",
+      "bytes": 17997,
+      "git_blob_sha1": "5a767207cdfcc52bcdbc26640ef5a92aef23f09d",
+      "sha256": "d57ca1adaa21428479b1adb019630029eefdd883b4fee40bfb7caa537ea8a3f0"
+    },
+    {
+      "path": "src/datasets/utils/video/randerase.py",
+      "bytes": 7125,
+      "git_blob_sha1": "c08abf645387439fd562426fb7dc7df4594f094f",
+      "sha256": "3ec9a33d143162a62fe6467330cd96c12e8b2e144cc32feac620338ad14e3327"
+    },
+    {
+      "path": "src/datasets/utils/video/transforms.py",
+      "bytes": 40903,
+      "git_blob_sha1": "560828f4b6446c4b60fb0c16318dac9e5af233f0",
+      "sha256": "61fd92a11e788e2b34e2d121ee45376044802544a076ecdc7c571e834cccdf3c"
+    },
+    {
+      "path": "src/datasets/utils/weighted_sampler.py",
+      "bytes": 14764,
+      "git_blob_sha1": "5370740cf73f92226bf1da4d13b7f76a93829925",
+      "sha256": "0fc573c4c0ef23088cacff7c48c5b515ccdf40dc4d569f32ecbeb5c67f61cde7"
+    },
+    {
+      "path": "src/datasets/video_dataset.py",
+      "bytes": 13685,
+      "git_blob_sha1": "4d2ef55da99ea64d87c2f6db8c8903899380f051",
+      "sha256": "cef5b179e8c058acb857c0404c9db6ca91c5569e10a7f96fbff5657b8d032219"
+    },
+    {
+      "path": "src/masks/utils.py",
+      "bytes": 678,
+      "git_blob_sha1": "58d9b71106111efcc8e0e0bdfca03f371f462d92",
+      "sha256": "ce0608c69376733b560c060d97e854e283b072c2b916431c91e09c143a93910c"
+    },
+    {
+      "path": "src/models/ac_predictor.py",
+      "bytes": 12270,
+      "git_blob_sha1": "7a4ecf410a73a5f276cc904e529477b7197dcd76",
+      "sha256": "80ca6c22ea68702e19ea47f52d89b395a4dd07e62cba81ba626d4bfe265ae87d"
+    },
+    {
+      "path": "src/models/utils/modules.py",
+      "bytes": 16234,
+      "git_blob_sha1": "d691645d5063a15fd29726760fd8bacbf29f89b5",
+      "sha256": "aabc4baa04036c05142a4e314d1712141a38e31611121d56d21674750f303fe8"
+    },
+    {
+      "path": "src/models/utils/patch_embed.py",
+      "bytes": 1333,
+      "git_blob_sha1": "ac2a9b2bc82300f2bf5b32c4c1df8c26d9ae0b10",
+      "sha256": "486aa52b2279086f4e48a69e3aff5c62ac729049b18875129fd4bcec989a8fc1"
+    },
+    {
+      "path": "src/models/utils/pos_embs.py",
+      "bytes": 3572,
+      "git_blob_sha1": "85036dd31af9ddfdf059cddaed1afea360bf2ff5",
+      "sha256": "bc0c2f1ef55a7b8511efa4c4724249eccdbb850d7c26bf6082bd780cb15a8bd3"
+    },
+    {
+      "path": "src/models/vision_transformer.py",
+      "bytes": 11819,
+      "git_blob_sha1": "66c23209816ffe7f008b498810885f7003f30276",
+      "sha256": "d9b04503af9b451241704836b1934ac26b80395dddf7b3a8218f613db5364f1d"
+    },
+    {
+      "path": "src/models/vision_transformer_v2.py",
+      "bytes": 17461,
+      "git_blob_sha1": "108a0f05ee626f832922e65e11952897afb6dda2",
+      "sha256": "c9d5867e6583d6de03508d270153545422ce7f0fa5557c0a9af869e037548b9f"
+    },
+    {
+      "path": "src/scripts/download_data.py",
+      "bytes": 7508,
+      "git_blob_sha1": "6f4c162ade596cf4180c1c17c8ae338a4dadece8",
+      "sha256": "f267dc7bd10aa881cbdcbe30706f8d8ebfc90ee69ff28fac659f2439335a5d5f"
+    },
+    {
+      "path": "src/scripts/generate_droid_paths.py",
+      "bytes": 7247,
+      "git_blob_sha1": "dd16b84dff304ac570e2388f16c22f0829b45960",
+      "sha256": "166358ef51ddde060de7205d8d69eb62d51aa57e691c32022d3e77e939c9dee9"
+    },
+    {
+      "path": "src/utils/adamw.py",
+      "bytes": 21862,
+      "git_blob_sha1": "1307519357bcfff74659957c1f26d81a684be355",
+      "sha256": "7de50dd7bb960d80b01e799c19b5b363a8568a7b7e0647fb84e5cfd66e0450b0"
+    },
+    {
+      "path": "src/utils/cluster.py",
+      "bytes": 5758,
+      "git_blob_sha1": "3f1be4caa1590b9ab9944e3dca8de85c7e47e796",
+      "sha256": "7d0a1da72eff5fe381311a4811e4291a2c2de59aee4a68d1df23814f6a7f621e"
+    },
+    {
+      "path": "src/utils/distributed.py",
+      "bytes": 6250,
+      "git_blob_sha1": "36116248fb612cfb03fafd302f4056dcc6342fee",
+      "sha256": "1becffeb5c6f679b4d8ff776a554489b5b9c385c3dbc7a42a2f98187a4046c4c"
+    },
+    {
+      "path": "src/utils/logging.py",
+      "bytes": 7277,
+      "git_blob_sha1": "5f7f74468918c94ee2c9d2949764d3b0aa324d04",
+      "sha256": "ed71caf9e9c1219894223647926fc8116fe31991d22e9c272c435e947b0ebe79"
+    },
+    {
+      "path": "src/utils/monitoring.py",
+      "bytes": 5923,
+      "git_blob_sha1": "8ac3db72133f1c71a68d8e7d2d055ec051dac16a",
+      "sha256": "a1573242507164157d75766fd757083e1e950067c508f88f24f0163df7ccdcc1"
+    },
+    {
+      "path": "src/utils/schedulers.py",
+      "bytes": 3794,
+      "git_blob_sha1": "65f52f4f59a19613420e814098bf3d803142cb22",
+      "sha256": "7d006141e10fd260850bd0e6d67deb1f4dfb23f6fe4d253f07df2f8971fdee48"
+    },
+    {
+      "path": "src/utils/tensors.py",
+      "bytes": 2245,
+      "git_blob_sha1": "92b525529f3147a114507968c5055f861aa02208",
+      "sha256": "a19ba8e3494b801394352d18f565befeed9a7e47d3e3ea72b20a050cfab66c1a"
+    },
+    {
+      "path": "src/utils/yaml_utils.py",
+      "bytes": 4190,
+      "git_blob_sha1": "074f8ebe9c7419619178fd122628420e31aef200",
+      "sha256": "b2a56897a8c55dd591ac7c69d6320eaafdbc2f7ebe632501d0114193b722d9ce"
+    },
+    {
+      "path": "tests/datasets/__init__.py",
+      "bytes": 104,
+      "git_blob_sha1": "770de615257ae6de89a5bf7434e6a270b7d73ca6",
+      "sha256": "4e9770dbc4800859b92e4560b8f878202403d7db3b44e507dd8f812ee3a2e2f1"
+    },
+    {
+      "path": "tests/datasets/test_dataloader.py",
+      "bytes": 2267,
+      "git_blob_sha1": "4da7942752a3992e02b62ffd9e1c06c7d79e5933",
+      "sha256": "b4c3c4e8ed43dfade0243fbbb57399677100e1b2d2a2fba6634039b5f4ff0569"
+    },
+    {
+      "path": "tests/datasets/test_plan_common_transforms.py",
+      "bytes": 13418,
+      "git_blob_sha1": "1a37bf49c6dec78d499e9b05735a22f50f2b5760",
+      "sha256": "0948897074808343c00d2968536d591825be0094f52eb3d0091455ada47f1e71"
+    },
+    {
+      "path": "tests/models/__init__.py",
+      "bytes": 104,
+      "git_blob_sha1": "770de615257ae6de89a5bf7434e6a270b7d73ca6",
+      "sha256": "4e9770dbc4800859b92e4560b8f878202403d7db3b44e507dd8f812ee3a2e2f1"
+    },
+    {
+      "path": "tests/models/test_encoders.py",
+      "bytes": 11828,
+      "git_blob_sha1": "1bb113713be672eb9bc9ee20aa94fd872c32bae6",
+      "sha256": "0dcf08afdacdd2dd9376a9a03c36c20c44c8967430dbb3331736a1f53b86865c"
+    },
+    {
+      "path": "tests/models/test_predictor.py",
+      "bytes": 8768,
+      "git_blob_sha1": "be59af73d5e04477bf265fc312d0cb8ba9939fb3",
+      "sha256": "ad556badec51c2ee350f79bfe87571233adb4302c429f8bbfca97c4d73ccd06e"
+    }
+  ],
+  "errors": [],
+  "excluded": "all model/data/media payloads including evals/unroll_decode/demo_data.npz",
+  "license_files": [
+    "LICENSE",
+    "THIRD-PARTY-LICENSES.md"
+  ],
+  "executed": false
+}

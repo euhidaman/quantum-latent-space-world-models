@@ -1,0 +1,16 @@
+# REVISE narrowly — useful J4 screen, specify constructive controls before freeze
+
+UTC: 2026-10-21T04:39:30.019017+00:00; candidate SHA256 `9e0cb6d4edf6a5b0347db756a098202bb4478871e47558ad08fb26b6fd85108d`. Design only; no executable acceptance, numerical work or new reservation.
+
+The single comparison is justified by accepted J3 prediction-relevant errors and stronger classical-control need. Reusing all conditions, reporting all seeds and fixing n4/rank2 primary prevents favorable condition/rank selection. A positive or negative result can guide integration; established tensor mathematics is neither a novelty claim nor a family veto. Keep this one bounded screen rather than add a tuning sweep.
+
+Before implementation/freeze:
+
+1. State the explicit root-rank r to direct-probability rank at most r² double-core construction, and use already-planned direct4 as a contextual capacity control for root2. Equal root2/direct2 rank or72 raw coefficients does not equal probability expressivity. Even direct4 TT-SVD failing to match root2 does not refute representability: objectives and constructive algorithms differ. No additional optimization arm is required for this screen.
+2. Clipping a signed probability TT generally destroys its rank bound. Label this arm a signed-TT decoder plus dense clipping/normalization; the reported TT coefficient count describes preclip storage, not a postclip nonnegative TT representation. Save preclip norm/mass, negative mass, clipping change and final projection errors. Compare state Hellinger and Euclidean errors for both methods alongside future TV, so a later attribution does not quietly erase objective mismatch.
+3. Freeze identity-site ordering, SVD tie/degeneracy treatment, truncation rule, zero/nonfinite norm behavior, and normalization order. For Chow–Liu define zero singleton rows with arbitrary fixed normalized conditional rows on impossible parent events, zero-mass MI convention, deterministic tree/root orientation. Verify positive-support normalization and exact source tree-edge marginals; do not smooth zeros after outcomes. Audit local spectral optimality/orthonormal subspaces without demanding arbitrary vector signs or unique tied vectors.
+4. Explicitly report raw coefficients versus normalization/gauge degrees of freedom and actual dense clipping/query workspace. The stated n4 counts72/240 and114 tree table entries are raw counts, not equivalent parameter capacities. Correct the workload wording: early TT unfoldings can be6x216, so 'largest SVD36x36' is not literally all matrix shapes; give actual bounded unfoldings/ranks rather than a misleading maximum. Fixed1e-10-style correctness thresholds must be declared before execution.
+
+No observed J3 score is an independent confirmation set; paired seed effects and threshold are exploratory on development trajectories. A root2 failure closes this constructive recipe in this declared regime, not positivity-based inference or learned compression broadly. A pass supports only the frozen constructive comparison; objective/clipping/order/classical topology remain explanations until separately addressed.
+
+Priority remains this one screen after the above definitions and exact resource gate. No amplitude learner, recurrent training or new assets recommended here.

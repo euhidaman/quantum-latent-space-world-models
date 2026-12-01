@@ -1,0 +1,23 @@
+{
+  "status": "source_implementation_difference_not_verified_archive_provenance",
+  "commit": "13cf1d9c7e476f53c17714d2e0f1dc239a883ce0",
+  "files": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/sources/jepa-wms-13cf1d9c7e476f53c17714d2e0f1dc239a883ce0/evals/simu_env_planning/envs/wall_env/data/single.py",
+      "sha256": "fe20a2b0dce67fb20e390f08bd47cb262afd3163ae42e8179e8e1c5caa2f032a"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/sources/jepa-wms-13cf1d9c7e476f53c17714d2e0f1dc239a883ce0/evals/simu_env_planning/envs/wall_env/data/wall.py",
+      "sha256": "4e37f98d059ac3ab829a58d39c1af94959041cceb84524b172058b5cc4fb7d46"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/sources/jepa-wms-13cf1d9c7e476f53c17714d2e0f1dc239a883ce0/evals/simu_env_planning/envs/wall_env/envs/wall.py",
+      "sha256": "b7e1ae48a5d3c63497605d4dd7ed63f1f19dcbdbb44574d227b9e268a39ba463"
+    }
+  ],
+  "facts": {
+    "data/single.py:175": "next_location = location + action",
+    "envs/wall.py:119": "next_location = location + action * 2"
+  },
+  "hypothesis": "approved archive states and images may use different action gains/collision handling; unverified"
+}

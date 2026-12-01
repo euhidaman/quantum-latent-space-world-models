@@ -1,0 +1,12 @@
+{
+  "implementation": "qiwm_nibi_new",
+  "purpose": "engineering_validation_only",
+  "arms": ["PSCr-2-1", "TT-2", "IND", "TABLE"],
+  "seeds": [0, 1],
+  "rows": {"train": 4096, "validation": 4096},
+  "steps": 2000,
+  "batch_size": 256,
+  "learning_rate": 0.01,
+  "eval_every": 250,
+  "request": {"tasks": 1, "gpus": 1, "cpus": 2, "walltime": "00:30:00", "gpu_hours": 0.5, "cpu_core_hours": 1.0}
+}

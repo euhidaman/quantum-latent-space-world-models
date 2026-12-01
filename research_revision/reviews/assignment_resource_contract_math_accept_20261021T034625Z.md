@@ -1,0 +1,17 @@
+# Assignment resource contract: mathematical review
+
+UTC: 2026-10-21T03:46:25.024831+00:00
+
+**Verdict: ACCEPT the stated static construction and prospective narrowing. No numerical campaign is accepted.** Document SHA256 `61157a9d31658a02e2b1860ab6fb5ea50e2cb24eae4c42063d5ec3379e26dd7b`. This review is an independent derivation, not a literature-priority claim.
+
+The posterior formula holds for a uniform permutation prior, one-to-one complete association, and conditionally independent measurements whose joint likelihood factors as the stated product. Missing/spurious detections, correlated likelihood factors, nonuniform assignment priors or uncertain continuous states require additional terms. L may incorporate identity-conditioned motion predictions as well as appearance, but identical appearance alone does not create arbitrary identity-discriminating L. These assumptions should remain explicit in any simulator.
+
+The subset recurrence is correct with one-based identity indices: F(S) assigns identities1 through|S|, and its last factor is L[|S|,j]. Summing |S| over all subsets gives n2^(n−1) transitions, hence O(n2^n) work and O(2^n) workspace plus n² input storage. Exact samples/marginals can use backward/forward messages; arbitrary future joint query costs are additional and not automatically O(n²). Compact stored weights must not be confused with cheap inference.
+
+The sparse TT construction is correct: at identityi, a bond state has |S|=i−1 and transitions to S∪{j} with factor L_ij or sqrt(L_ij). Divide the direct tensor by perm(L), or amplitude by sqrt(perm(L)), for normalization. A given assignment has one accepting path, so squaring the amplitude gives exactly the same law; there are no interfering alternative paths.
+
+A useful strengthening is available **under strictly positive L and this identity-site tensorization**. At cutk, group left sequences by their used set S and right sequences by the complementary set. Each feasible block is a nonzero outer product (rank1), and different subsets occupy disjoint row/column blocks. Consequently both direct-probability and positive-square-root tensors have exact matricization rank binomial(n,k), not merely that common upper bound. This says nothing about other encodings, approximate ranks, purified mixed representations, or dynamic reachable posteriors. Keep the static no-advantage statement confined to this construction rather than treating it as a family lower bound.
+
+For n sites of local dimension n and generic rankr, O(n²r²) stored dense-core coefficients and O(n²r³) double-layer amplitude normalization work are valid conventional upper-order counts. Sparse subset transitions share only n² underlying L weights; counting every sparse edge as an unrelated trainable parameter would inflate their intrinsic description. Nonnegative direct cores normalize with a single-layer contraction, whereas signed/clipped direct approximations may lose that simplicity.
+
+The proposed decision is appropriate: do not launch tensor learning merely to rediscover the static assignment factorization. The unresolved practical dependency is a declared bounded dynamic/history model whose predictive posterior cannot be adequately handled by a few explicit hypotheses or a mixture/conditional motion representation at the relevant resource budget. This remains one design action, not an automatic harder-task experiment or rejection of quantum-inspired families. Parent continues F3 adjudication independently.

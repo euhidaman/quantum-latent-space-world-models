@@ -1,0 +1,18 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-21T05:03:15.091444+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_compression_evaluate_20261021T045335Z_8850ee97/report.json",
+      "sha256": "fe42a549467e55eb4c9f9655a66b6b57f5a6fb780862dacdd149beb577683f80"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_compression_audit_20261021T050001Z_4958b094/report.json",
+      "sha256": "388ad139ac8794d6724b42daa019554fd85d370ff4185de5e8d2a232b4907dbf"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/j4_final_result_accept_20261021T050315Z.md",
+  "review_sha256": "4a0cf80050f232076e98fc8330d5e257caa2b26507780901e154f811b64044d1",
+  "scope": "Final independent J4 result acceptance: valid audited evidence, frozen primary screen false; no quantum or recurrent deployment claim",
+  "milestone": "portfolio_joint_compression_v2"
+}

@@ -1,0 +1,17 @@
+# V2 prospective common visual-observation interface — design, not yet an executable experiment
+
+20October2026. Independent of J2d numerical outcome. Decision dependency: can the approved frozen encoder provide a competent common position observation for a future belief-state comparison when image/action provenance is known? This supports F2/J2 integration, does not test a quantum advantage, and must not be advertised as a new world-model method. Historical Wall data is untouched and not relabeled.
+
+## Proposed smallest question
+Generate fresh controlled free-motion trajectories using the pinned official DotWall renderer and explicitly specified dynamics/configuration. Compare a train-only linear position probe on complete DINO patch features versus pooled features, with an image-centroid classical reference. Use independently generated train/calibration/development trajectories; all remain exploratory. No protected tests or new downloads. Position labels may supervise the common observation probe; this is disclosed supervised calibration, not unsupervised learning.
+
+A common scalar action gain is estimated from training transitions. Starting from an inferred position, predict held-out action-conditioned displacement without future images; compare persistence and centroid-plus-same-dynamics. Restrict this initial interface check prospectively to free motion, before collisions, so a linear predictor is a competent simple control. Wall layout/context remains present in images. Never use future position labels to initialize or update inference. Report initial reconstruction error separately from incremental dynamics error, absolute position errors, per-horizon/per-trajectory errors, and frozen encoder hashes. Feature regression alone is not planning.
+
+## Why this dependency
+Current accepted representation tests supply known binary sensors; F2 continuous-instrument correctness does not establish visual information access. Prior failed visual cores pooled/compressed features and the historical exporter remains unresolved. Newly generated provenance and a matched strong classical centroid control separate the interface from quantum structure. A positive result would establish only a reusable observation/rollout diagnostic; later uncertainty needs actual hidden information and an explicit stochastic outcome law, not arbitrary normalized weights.
+
+## Integration decision and limits
+If an appropriate spatial probe is competent, use it as the common observation module for a separately frozen passive-observation belief task with action noise/occlusion and a matched exact/particle filter. Count retained patch context and probe parameters. If it fails, do not launch density training; inspect rendering/preprocessing and only one specifically diagnosed remedy before changing task. No old Wall threshold is retroactively passed. A recognized benchmark remains necessary for a paper.
+
+## Preliminary cost envelope, not reserved
+One60s1CPU correctness check; one240s1H100/2CPU16GiB feature/probe/rollout producer; one120s1CPU saved-output audit: requested.066667GPUh/.183334CPUh, inside a proposed.10GPUh/.25CPUh inclusivecap. Actual source/dependency compatibility, profiling, trajectory counts, split seeds, numerical metrics and acceptance criteria must be frozen and independently reviewed before submission. Quota check before assets >200MiB. No new checkpoint/dataset. This design alone does not authorize or reserve a job.

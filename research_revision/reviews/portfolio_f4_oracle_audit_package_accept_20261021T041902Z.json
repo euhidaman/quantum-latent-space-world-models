@@ -1,0 +1,21 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-21T04:19:02.113416+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_oracle_audit_20261021T041818Z_96cff7c9",
+  "manifest_sha256": "0f113f003dec45f48d9575bfb43d3863092cd3a622567a04053ca512be1e3924",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f4_oracle_audit_package_accept_20261021T041902Z.md",
+  "review_sha256": "8175bb84fa503a4f12b9f3248747534c5aa2ba4d93f6df5c42a99d6936b8dbfd",
+  "scope": "Exact independent F4 saved-output audit only; scientific result pending",
+  "milestone": "portfolio_fourier_oracle_v2",
+  "task": "audit",
+  "protocol_sha256": "bb19d19acb45b1d7d5334089b0746463568def4f8aef858ab0761768e7e03371",
+  "authorization_sha256": "f30d81fb6b71e1218ca2c69a3dd1485fc8d79f87907ce929e0667722ef74e8d5",
+  "request": {
+    "account": "rrg-lajoiepy_cpu",
+    "partition": "cpubase_bycore_b1",
+    "cpus": 1,
+    "gpus": 0,
+    "wall_seconds": 120,
+    "memory_gib": 4
+  }
+}

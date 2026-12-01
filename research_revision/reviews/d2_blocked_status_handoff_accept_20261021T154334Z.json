@@ -1,0 +1,21 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-21T15:43:34.222063+00:00",
+  "scope": "Incomplete/external-blocked status and resumable handoff only; no numerical or submission acceptance",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/d2_blocked_status_handoff_accept_20261021T154334Z.md",
+  "review_sha256": "f2dce49f157cdb35249f31d4c5ba51f13cfdd2814c0049979c7bf39926d51c66",
+  "document_sha256": {
+    "portfolio_v2/multiscale_memory/REPORT.md": "fbbf50056fe15f7f2893eea1e227245a56218c8c8714ae22591c5fd46ebb420a",
+    "D2_RESUMABLE_HANDOFF.md": "19d9ee07f91f728a77101d8cd713db737a7a64f50709f471de07945ff8544979",
+    "STATUS.md": "a9d3af1b7af5a00dd9e8769e0ca664d9f94e44550af155e8c3e83881be243203",
+    "RESULTS.md": "0128819bc5a3e5a60c20b38f1952ad0e042cbf9e2e0a72c02e8b49f8ce5c7e9f",
+    "CLAIM_EVIDENCE.md": "4c6c0aea8b9158e943d9a5264995b6032d8fd474dd59764c9225b55ac9d2362e",
+    "DIRECTION_PORTFOLIO.md": "6498e1049832f38f08cb4bc482ab5701df2c0c178149b3b6344a30c156cfb1cd",
+    "pilot_budget.json": "a02f1334d9bf589232464c1f68d2a487369a65070a8eec592975c4b03aaebb57",
+    "portfolio_v1/experiment_registry.json": "a5bc680f4377cc7ec494432e07461c960719e2e4b839153c0ea2c733669aebe7",
+    "portfolio_v2/multiscale_memory/SOURCE_MANIFEST.json": "677eca36f88dbd0dffcf696ba27487b1008bd0dbfebe348e1e4f262fa17c4bcf",
+    "portfolio_v2/multiscale_memory/PROTOCOL.md": "09ef7392d3fab74a9adf335300c1e0c49ddaed8ff95ef245751bae0ba301ec4d",
+    "portfolio_v2/multiscale_memory/ELIGIBILITY_RECHECK_20261021T153819Z.json": "e24d6554954e529520fb8f9af103d30d2c2e0574a24fba3ce2241d98708fa4d9",
+    "portfolio_v2/multiscale_memory/ACCOUNTING_SNAPSHOT_20261021T153910Z.json": "53c23ae575c51ca65682e8771da090d9b5ddae26a17321b882c640884973ae64"
+  }
+}

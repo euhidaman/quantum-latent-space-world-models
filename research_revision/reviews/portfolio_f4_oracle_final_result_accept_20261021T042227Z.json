@@ -1,0 +1,18 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-21T04:22:27.397833+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_oracle_fit_20261021T041105Z_12d1f4b9/report.json",
+      "sha256": "2a229bc9ba74762b3065d3960d6f032beb611a78f90107b24806e83a30eba5f7"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_fourier_oracle_audit_20261021T041818Z_96cff7c9/report.json",
+      "sha256": "dc4a52fb91e3eda1c30d78983d87550060a09016d247bc7af8746506562c0d94"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_f4_oracle_final_result_accept_20261021T042227Z.md",
+  "review_sha256": "2e6ba8e15480df7ad978f2e7b03a98f009814734d446f8af6400d5f7e2a2dbbf",
+  "scope": "Audited F4 TRAIN-only constructive coefficient diagnostic; no global-optimum, recurrence, quantum-benefit or F3 numerical-pass claim",
+  "milestone": "portfolio_fourier_oracle_v2"
+}

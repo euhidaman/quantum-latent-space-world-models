@@ -1,0 +1,19 @@
+# Initialization and observable-memory probes
+
+Status: derived diagnostic explanation, independently accepted in ../../reviews/portfolio_initialization_clarification_accept_20261020T111752Z.md; not a fitted result or selected follow-up. Written while F4 is queued, before its results. No thresholds or historical conclusions change.
+
+## A joint softmax near zero logits is nearly a reset map
+
+For n classical states and m outcomes, write the joint instrument at small logit scale s as L_y=J/(mn)+s A_y+O(s²), where J is the all-ones n-by-n matrix. Column normalization gives sum_y 1ᵀ A_y=0. The unobserved transition is T=sum_y L_y=J/n+s B+O(s²). For any difference of normalized beliefs delta with 1ᵀdelta=0, T delta=s B delta+O(s²||delta||): the uniform term annihilates the difference. At exactly zero logits, all histories reset to a uniform belief and every outcome probability is1/m. This is an ordinary classical initialization property, not a representational limitation of the family.
+
+For the saved probe (two histories differ in only the first observed outcome, followed by missing observations), their first posterior difference is O(s), assuming probabilities remain near1/m. The next predictive output difference is O(s²), because the constant row of 1ᵀ L_y cancels on a zero-sum belief difference. With further missing steps the difference is O(s^(t+1)) at prediction index t>=1 for fixed t, with dimension-dependent constants. This is a local small-s expansion, not a numerical bound at s=.1, a uniform-in-time theorem, or an explanation of the entire fitted performance gap.
+
+## Output memory is not the same as hidden memory
+
+The reported probe measures total variation between output distributions. It combines (i) encoding the first observation into state, (ii) transporting that state difference, and (iii) reading it out. A tiny response can arise from a weak observation/readout direction even if hidden state differences persist. Conversely, hidden differences invisible to every future output are not useful predictive memory. Matching one summed output-response scalar cannot establish equal state retention or equal controllability/observability. The earlier numerical probe remains valid as an observable-history sensitivity diagnostic; it should not be renamed an information-capacity measurement.
+
+## Conditional follow-up candidate, not yet chosen
+
+If F4 leaves a learning/initialization confound, a single initialization-only intervention can preserve the joint-softmax architecture/objective and alter its initial mixing. At noiseless logits beta*1[j=i] shared across outcomes/actions, T=(exp(beta)I+(J-I))/(exp(beta)+n-1), whose zero-sum eigenvalue is lambda=(exp(beta)-1)/(exp(beta)+n-1). Thus beta=log((1+lambda*(n-1))/(1-lambda)) sets a desired positive retention factor for 0<=lambda<1. This construction supplies no true transition, parity, action labels or hidden-state alignment. It is only a lazy-state prior; that prior may itself be inappropriate for an alternating process. Small random perturbations break the symmetry and change its exact contraction. At the symmetric point the output is uniform. Observing any outcome produces the same predicted state Tb as marginalizing that outcome; the transition is still active and need not be the identity. With a uniform initial belief, exact symmetry excites no observable-history difference. A nonzero zero-sum eigenvalue alone is therefore not evidence of measured memory.
+
+Before any experiment, select a data-independent criterion and bounded initialization procedure, report both transition contraction and observation/output sensitivity, retain the random baseline and exactly matched batches/optimization, and account for changed gradient scale. Do not call a sticky prior a fair match to oscillatory quantum dynamics or infer causality from a single scalar. F4 must be audited first; this note creates no run reservation.

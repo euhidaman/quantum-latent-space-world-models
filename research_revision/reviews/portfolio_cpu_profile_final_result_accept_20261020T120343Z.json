@@ -1,0 +1,17 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T12:03:43.267899+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_cpu_profile_produce_20261020T115315Z_4d25340e/report.json",
+      "sha256": "144e56c6a67563d952afebe66f59f30fea70cb16fd89db68332806c788d37b3b"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_cpu_profile_audit_20261020T115607Z_e25e35c6/report.json",
+      "sha256": "64d35fa1c16ce9f98f90ed950a5f979d62e4eecbac33293aa593ce79fa35b115"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_cpu_profile_final_result_accept_20261020T120343Z.md",
+  "review_sha256": "86d1debbe4b9477bf2e6f8053ef3a0806519108d8ceae8a4d1a1f3a9fba8741c",
+  "scope": "F6 completed CPU fixture numerical and resource-routing evidence only; no scientific superiority or F4 change"
+}

@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T10:25:47.990609+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_parity_audit_20261020T102503Z_a7f7aada",
+  "manifest_sha256": "6c75f61a4f725196c659e4988b4d3569ac59299d284f3278a28ff33853877543",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_parity_audit_accept_20261020T102547Z.md",
+  "review_sha256": "d0fd35799f81f096f7295d09a4de30042ed27d286a6007d7b0b37270a92f9c8b",
+  "scope": "Exact 60-second CPU independent F3 parity audit only."
+}

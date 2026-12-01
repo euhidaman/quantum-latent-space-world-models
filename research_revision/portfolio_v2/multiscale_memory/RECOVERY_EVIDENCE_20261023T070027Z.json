@@ -1,0 +1,104 @@
+{
+  "utc": "2026-10-23T07:00:59.580438+00:00",
+  "archive": "/home/euhid/qiwm_nibi/research_revision/archive/d2_recovery_20261023T070027Z",
+  "scheduler_receipt": {
+    "path": "/home/euhid/qiwm_nibi/research_revision/portfolio_v2/multiscale_memory/RECOVERY_SCHEDULER_20261023T065917Z.json",
+    "sha256": "e98111f4b90d89ae671d8b2948918da2e5b274005f9d7044cbf8b80e69c2c54c"
+  },
+  "source_manifest_sha256": "677eca36f88dbd0dffcf696ba27487b1008bd0dbfebe348e1e4f262fa17c4bcf",
+  "source_checks": {
+    "AUTHORIZATION_ADDENDUM.md": true,
+    "PROTOCOL.md": true,
+    "audit.py": true,
+    "audit_schema.py": true,
+    "build.py": true,
+    "check_evidence.py": true,
+    "checkpoint_validation.py": true,
+    "checks.py": true,
+    "data.py": true,
+    "fit.py": true,
+    "independent.py": true,
+    "learning.py": true,
+    "metrics.py": true,
+    "model.py": true,
+    "profile_study.py": true,
+    "profile_worker.py": true,
+    "register.py": true,
+    "runtime.py": true,
+    "workload_profile.py": true
+  },
+  "D1": {
+    "fit": {
+      "report_path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_local_dynamics_fit_cpu_20261021T134808Z_e0bcb7e9/report.json",
+      "report_sha256": "bf7731604065e8ef419e222979dd1ac684e8edf2189354be0438ac1a462b44d5",
+      "scratch_report_matches": true,
+      "artifacts_verified": 293,
+      "all_artifact_hashes_match": true,
+      "numerical_audit_repeated": false
+    },
+    "audit": {
+      "report_path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_local_dynamics_audit_cpu_20261021T140747Z_e200523e/report.json",
+      "report_sha256": "472d6d87019ed6355390a305461c96b251997ee0b5511a732ff83e2b253dc276",
+      "scratch_report_matches": true,
+      "artifacts_verified": 2,
+      "all_artifact_hashes_match": true,
+      "numerical_audit_repeated": false
+    }
+  },
+  "historical_receipt_hashes_verified": 13,
+  "ledger": {
+    "sha256": "2a7c3ad73a54b75054b7935fe845db51018f737f0ee131988ac5d3bda69f7ec3",
+    "unchanged_after_local_reconcile": true,
+    "recorded_jobs": 111,
+    "all_recorded_jobs_accounted": true,
+    "totals": {
+      "cpu_core_hours": {
+        "spent": 2.6600000000000006,
+        "reserved": 0,
+        "remaining_unreserved": 9.34
+      },
+      "gpu_hours": {
+        "spent": 0.43111111111111117,
+        "reserved": 0,
+        "remaining_unreserved": 3.568888888888889
+      }
+    },
+    "D2_totals": {
+      "cpu_core_hours": {
+        "spent": 0,
+        "reserved": 0,
+        "remaining_unreserved": 6.0
+      },
+      "gpu_hours": {
+        "spent": 0,
+        "reserved": 0,
+        "remaining_unreserved": 2.5
+      }
+    },
+    "closure_allowance": {
+      "cpu_core_hours": 0.1,
+      "gpu_hours": 0.02
+    },
+    "live_scheduler_reconciliation": false,
+    "note": "Existing reconcile_pilot.py recomputed recorded totals; all jobs were already accounted, so it queried no scheduler job. Recent scheduler activity cannot be excluded by the failed live query."
+  },
+  "run_directories": {
+    "/home/euhid/qiwm_nibi/research_revision/runs": {
+      "newer_than_historical_closure": [],
+      "D2_directories": [
+        "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_checks_20261021T145038Z_baba52f7",
+        "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_multiscale_memory_v2_checks_20261021T150021Z_82c3bc33"
+      ],
+      "D2_submission_or_report_files": []
+    },
+    "/scratch/euhid/qiwm_nibi/runs": {
+      "newer_than_historical_closure": [],
+      "D2_directories": [
+        "/scratch/euhid/qiwm_nibi/runs/portfolio_multiscale_memory_v2_checks_20261021T145038Z_baba52f7",
+        "/scratch/euhid/qiwm_nibi/runs/portfolio_multiscale_memory_v2_checks_20261021T150021Z_82c3bc33"
+      ],
+      "D2_submission_or_report_files": []
+    }
+  },
+  "disposition": "D2 incomplete; current scheduler connectivity/permission blocker before first numerical task gate. No package or job created in recovery."
+}

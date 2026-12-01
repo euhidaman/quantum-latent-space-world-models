@@ -1,0 +1,18 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-21T05:26:47.973493+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_instrument_evaluate_20261021T051843Z_7b64af65/report.json",
+      "sha256": "04b51d97aee2acef4bb7d95c5abe7ddb55a496b2c2119a16c5008bc2d8dd227b"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_joint_instrument_audit_20261021T052310Z_8f05ff27/report.json",
+      "sha256": "c408af31c750799816c90b215258c08a95439c60236639ab4d58d67aedb5d363"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/j5_final_result_accept_20261021T052647Z.md",
+  "review_sha256": "8622d92c9102f02d9aef78b5a5cc1def500b9c93ae0556266c828d8de9511286",
+  "scope": "Final J5 finite exact-interface correctness acceptance; no compressed/learned/quantum advantage claim",
+  "milestone": "portfolio_joint_instrument_v2"
+}

@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T15:57:12.073715+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_compression_regime_audit_20261020T155616Z_d3c093a5",
+  "manifest_sha256": "9f4ad21a3102ec932a5a5adf0f5684ed67f1683ab82ba51265734137c5592685",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2a_audit_accept_20261020T155712Z.md",
+  "review_sha256": "09627a9c9b15765b036fa3b599f1083017db29a878583b340b3483329505e6cd",
+  "scope": "One exact dependent J2a audit; fresh preflight/reservation required; final scientific interpretation pending."
+}

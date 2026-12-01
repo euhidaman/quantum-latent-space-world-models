@@ -1,0 +1,17 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T16:04:40.076559+00:00",
+  "reports": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_compression_regime_produce_20261020T154719Z_076f0946/report.json",
+      "sha256": "5dad3bdbb8844e1e6bf5bb75a7e5e9cfc822703bd81abebf8a27c8379efdad31"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_compression_regime_audit_20261020T155616Z_d3c093a5/report.json",
+      "sha256": "916334a83cb6133454994122299165761ee31482dea48ff09f35752e6797bccd"
+    }
+  ],
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_j2a_final_result_accept_20261020T160440Z.md",
+  "review_sha256": "90f222cd0f801240e2b568dee159577e17cf3ac26a2f94e21a9cfa095d9207e9",
+  "scope": "J2a verified recurrent-compression diagnostic and bounded interpretation; no next executable accepted."
+}

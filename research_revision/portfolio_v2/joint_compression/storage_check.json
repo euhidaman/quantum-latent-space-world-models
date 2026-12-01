@@ -1,0 +1,7 @@
+{
+  "utc": "2026-10-21T04:43:00Z",
+  "command": "diskusage_report --home --scratch --no-color",
+  "home": "8772MiB/50GiB,126K/500K files",
+  "scratch": "9490MiB/1024GiB,1161/1000K files",
+  "planned_per_run_output_cap_mib": 100
+}

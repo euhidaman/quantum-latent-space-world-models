@@ -1,0 +1,47 @@
+{
+  "run": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_continuation_train_20261020T103302Z_debada98",
+  "manifest_sha256": "cfa537a7e27821cc1ca882ea226abc8c0dd8ecb702477678c22ec68e8992cb74",
+  "checks": "AST and local import closure only; no numerical execution",
+  "imports": {
+    "adaptive_coordinator.py": [
+      "budget_scopes",
+      "scheduler_preflight",
+      "adaptive_round_contract",
+      "portfolio_contract"
+    ],
+    "adaptive_round_contract.py": [],
+    "approved_routing.py": [],
+    "audit.py": [
+      "models",
+      "profile_filter",
+      "process"
+    ],
+    "audit_continuation.py": [
+      "models",
+      "audit",
+      "diagnose_parity"
+    ],
+    "budget_scopes.py": [],
+    "build.py": [],
+    "diagnose_parity.py": [],
+    "models.py": [],
+    "portfolio_contract.py": [],
+    "process.py": [
+      "models"
+    ],
+    "profile_filter.py": [
+      "models",
+      "process"
+    ],
+    "scheduler_preflight.py": [
+      "approved_routing"
+    ],
+    "train_continuation.py": [
+      "models",
+      "diagnose_parity"
+    ],
+    "verify_allocation.py": [
+      "approved_routing"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "ast_passed": true,
+  "executed_numerics": false,
+  "sha256": {
+    "audit.py": "b45a86fb5be401965926d27d499b63727287dd27eea84a0255519249fd1038b4",
+    "build.py": "9b7a47b69bdc061a7913a060713c1465400399e575021c4be80fb931d225b165",
+    "produce.py": "46d794df1047f2cc1459bc1121bbfdc5d00e111e9733a4c059504c0db80ea361"
+  }
+}

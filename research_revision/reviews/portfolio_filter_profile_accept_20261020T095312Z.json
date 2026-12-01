@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T09:53:12.790858+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_filter_profile_20261020T095218Z_e5d57706",
+  "manifest_sha256": "06a11503a84f3901a9853cda3c679c994ec6bf3f09ab1d7cd610b4d76df9dd7e",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_filter_profile_accept_20261020T095312Z.md",
+  "review_sha256": "64719784f7c69021cf546899a2ca72f74e8616bead73fdf3827d41236b3a59db",
+  "scope": "Exact F1 combined CPU correctness and 4-arm GPU profile only; dependent audit and scientific learning not accepted here."
+}

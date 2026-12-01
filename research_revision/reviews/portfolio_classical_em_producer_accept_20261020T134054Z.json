@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T13:40:54.918262+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_classical_em_produce_20261020T133923Z_0f0e9613",
+  "manifest_sha256": "72a2c2a40c731d12a634ba1287eab67ebd52d4c3957e6d7b91c97da1db778f6e",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_classical_em_producer_accept_20261020T134054Z.md",
+  "review_sha256": "663e50ed1655134745f0cfd358c75322b58458df1d5285d28a03af255fa7f097",
+  "scope": "F8 exact controlled-EM producer only; correctness executes within allocation and dependent audit/result gates remain"
+}

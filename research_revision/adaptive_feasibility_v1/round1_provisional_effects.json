@@ -1,0 +1,131 @@
+{
+  "status": "producer_metrics_only_pending_saved_output_audit",
+  "positive_effect_favors_recorded": true,
+  "independent_units": 4,
+  "seeds": 3,
+  "warning": "descriptive; reused development; no independence of windows or seed\u00d7trajectory Cartesian products",
+  "sources": [
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r1_recorded_retry1_20261020T072145Z_7b6117d1/report.json",
+      "sha256": "bcd71c8a0294a615e4e863a799b51209a5210644b2bde7d2b984d13c790f441c"
+    },
+    {
+      "path": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r1_blind_retry1_20261020T072146Z_8bcdfc9d/report.json",
+      "sha256": "5d8211d5f15615e1ec5251ea444666f22240c645ca99a53f978027e5c7ac45de"
+    }
+  ],
+  "effects": [
+    {
+      "metric": "feature_mse",
+      "horizon": 1,
+      "paired_trajectory_effects": [
+        {
+          "episode": 1119,
+          "blind_minus_recorded": -0.0014403501975720767
+        },
+        {
+          "episode": 1232,
+          "blind_minus_recorded": -0.02261625848719334
+        },
+        {
+          "episode": 772,
+          "blind_minus_recorded": -0.013309663772800073
+        },
+        {
+          "episode": 858,
+          "blind_minus_recorded": -0.0115488696126336
+        }
+      ],
+      "mean": -0.012228785517549773,
+      "sample_sd": 0.00867795127106333,
+      "range": [
+        -0.02261625848719334,
+        -0.0014403501975720767
+      ]
+    },
+    {
+      "metric": "feature_mse",
+      "horizon": 3,
+      "paired_trajectory_effects": [
+        {
+          "episode": 1119,
+          "blind_minus_recorded": 0.011643891347435598
+        },
+        {
+          "episode": 1232,
+          "blind_minus_recorded": 0.030989871135219282
+        },
+        {
+          "episode": 772,
+          "blind_minus_recorded": -0.021908933060159175
+        },
+        {
+          "episode": 858,
+          "blind_minus_recorded": 0.010189515962048423
+        }
+      ],
+      "mean": 0.007728586346136032,
+      "sample_sd": 0.02191541097359753,
+      "range": [
+        -0.021908933060159175,
+        0.030989871135219282
+      ]
+    },
+    {
+      "metric": "proprio_mse",
+      "horizon": 1,
+      "paired_trajectory_effects": [
+        {
+          "episode": 1119,
+          "blind_minus_recorded": 0.026716149164374838
+        },
+        {
+          "episode": 1232,
+          "blind_minus_recorded": 0.029936880376885567
+        },
+        {
+          "episode": 772,
+          "blind_minus_recorded": 0.13558907690313876
+        },
+        {
+          "episode": 858,
+          "blind_minus_recorded": 0.02771474474551886
+        }
+      ],
+      "mean": 0.05498921279747951,
+      "sample_sd": 0.05375010135891742,
+      "range": [
+        0.026716149164374838,
+        0.13558907690313876
+      ]
+    },
+    {
+      "metric": "proprio_mse",
+      "horizon": 3,
+      "paired_trajectory_effects": [
+        {
+          "episode": 1119,
+          "blind_minus_recorded": 0.09659103764703465
+        },
+        {
+          "episode": 1232,
+          "blind_minus_recorded": 0.05627505497021371
+        },
+        {
+          "episode": 772,
+          "blind_minus_recorded": 0.4404423852008931
+        },
+        {
+          "episode": 858,
+          "blind_minus_recorded": 0.12212925928259696
+        }
+      ],
+      "mean": 0.1788594342751846,
+      "sample_sd": 0.1764832117634638,
+      "range": [
+        0.05627505497021371,
+        0.4404423852008931
+      ]
+    }
+  ]
+}

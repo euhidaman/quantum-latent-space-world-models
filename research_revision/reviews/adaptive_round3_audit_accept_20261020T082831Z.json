@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T08:28:31.776796+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/adaptive_r3_audit_20261020T082724Z_9f078113",
+  "manifest_sha256": "f0a9d50394799dc6419e4123df67031b1747ad8b2fc6bd0ada1bb87bb34434ba",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/adaptive_round3_audit_accept_20261020T082831Z.md",
+  "review_sha256": "db867e1118cc89db2784cea9b19467054f119aed41675061c97109bf000a38fa",
+  "scope": "One final-round 60-second CPU independent audit only."
+}

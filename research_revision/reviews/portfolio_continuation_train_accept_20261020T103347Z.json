@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T10:33:47.181449+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_continuation_train_20261020T103302Z_debada98",
+  "manifest_sha256": "cfa537a7e27821cc1ca882ea226abc8c0dd8ecb702477678c22ec68e8992cb74",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_continuation_train_accept_20261020T103347Z.md",
+  "review_sha256": "b50a5ab912d1d4b17317147f67e2cd3dc3d5d33b62d8bc5e04a99ed1052f856b",
+  "scope": "One fixed F4 classical continuation producer; separate dependent audit and result review required"
+}

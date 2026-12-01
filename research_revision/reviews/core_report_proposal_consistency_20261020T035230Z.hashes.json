@@ -1,0 +1,10 @@
+{
+  "utc": "2026-10-20T03:52:30.425463+00:00",
+  "verdict": "ACCEPT_UNAPPROVED_PROPOSAL_AND_REPORT_WITH_WORDING_CORRECTIONS",
+  "files": {
+    "CORE_PROFILE_REPORT.md": "a7d4728cd4670b473bf04d647c9508f8e3141dcd2f341f3ba633f4d9047b7d0d",
+    "core_profile_v1/TRAINING_COMPARISON_PROPOSAL.md": "a87e9a4a4b0e086ac72d0a39032e61da838efa7fe35918bba4b3a717d931250c"
+  },
+  "stale_pending_present": true,
+  "whole_process_peak_phrase_present": true
+}

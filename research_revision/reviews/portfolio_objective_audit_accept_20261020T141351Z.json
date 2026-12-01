@@ -1,0 +1,9 @@
+{
+  "verdict": "ACCEPT",
+  "utc": "2026-10-20T14:13:51.316578+00:00",
+  "run_directory": "/home/euhid/qiwm_nibi/research_revision/runs/portfolio_objective_audit_20261020T140331Z_1146313e",
+  "manifest_sha256": "42aa4d47f674335d5de214630a2523765c2f04830dc32c2426d4f83b8281b921",
+  "review_file": "/home/euhid/qiwm_nibi/research_revision/reviews/portfolio_objective_audit_accept_20261020T141351Z.md",
+  "review_sha256": "b1611ffe294de33be0acd7c8df9c811c71e1881cb7f44e16f9cd058830b1f9f5",
+  "scope": "Exact F9 dependent CPU audit only; no final scientific acceptance or further fitting."
+}
